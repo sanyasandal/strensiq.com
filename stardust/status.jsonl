@@ -35,3 +35,27 @@
 {"ts":"2026-12-07T11:47:13Z","skill":"stardust:replica","phase":"first-page","event":"end","track":"first-page","detail":"Track A at Phase 4 boundary: home prototype gated + approved; Phase 5 (deploy) after RECONCILE"}
 {"ts":"2026-12-07T11:47:28Z","skill":"stardust:replica","phase":"reconcile-first-page","event":"start","detail":"Track B done; Track A at Phase 4 boundary"}
 {"ts":"2026-12-07T11:49:07Z","skill":"stardust:replica","phase":"reconcile-first-page","event":"end","detail":"spec promoted; 7 checks (2 corrected, 1 deferred to E2); index approved hands-off","artifact":"stardust/reconcile-first-page.md"}
+{"ts":"2026-12-07T11:51:31Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"important-safety-information"}
+{"ts":"2026-12-07T11:51:32Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"getting-started-on-strensiq-request-a-starter-kit"}
+{"ts":"2026-12-07T11:51:36Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"getting-started-on-strensiq-strensiq-videos"}
+{"ts":"2026-12-07T11:51:36Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"what-is-hpp"}
+{"ts":"2026-12-07T11:51:42Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"page-404","detail":"slug 404"}
+{"ts":"2026-12-07T11:52:48Z","skill":"stardust:replica","phase":"recreate","event":"start","track":"what-is-strensiq-how-strensiq-works"}
+{"ts":"2026-12-07T12:02:41Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"page-404","detail":"404-proposed.html + 404.css authored (canon chrome + pushdown 404 module; float model, page inline style, non-anniversary mobile header, nav nowrap)","artifact":"stardust/prototypes/404-proposed.html"}
+{"ts":"2026-12-07T12:02:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"page-404"}
+{"ts":"2026-12-07T12:06:21Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"important-safety-information","detail":"prototype authored: chrome (cookie bar, white header template), ISI body verbatim"}
+{"ts":"2026-12-07T12:06:21Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"important-safety-information"}
+{"ts":"2026-12-07T12:14:56Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"getting-started-on-strensiq-strensiq-videos","detail":"prototype authored: hero-split, page-subnav, video-grid (15 Wistia embeds same-src), chrome from canon"}
+{"ts":"2026-12-07T12:14:56Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"getting-started-on-strensiq-strensiq-videos"}
+{"ts":"2026-12-07T12:22:34Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"important-safety-information","detail":"1440: 4.22% dh0 content 0/0 clip0 cap PASS iter3; 360: 6.04% dh0 content 0/0 clip0 iter3"}
+{"ts":"2026-12-07T12:22:41Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"what-is-strensiq-how-strensiq-works","detail":"prototype authored: 11 sections, shared chrome from canon, cascade lifted via CDP matched rules"}
+{"ts":"2026-12-07T12:22:41Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"what-is-strensiq-how-strensiq-works"}
+{"ts":"2026-12-07T12:23:16Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"getting-started-on-strensiq-request-a-starter-kit","detail":"prototype + css + js authored; 6 modules; form UI rebuilt, submission blocked"}
+{"ts":"2026-12-07T12:23:16Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"getting-started-on-strensiq-request-a-starter-kit"}
+{"ts":"2026-12-07T12:23:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"page-404","detail":"404: 1440 6.01% dh 26 / 360 8.23% dh -26; content 0/0; clip 0; cap PASS; residual = canon ISI font wrap","artifact":"stardust/replica/progress-404.json"}
+{"ts":"2026-12-07T12:23:32Z","skill":"stardust:replica","phase":"recreate","event":"end","track":"what-is-hpp"}
+{"ts":"2026-12-07T12:23:32Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"what-is-hpp"}
+{"ts":"2026-12-07T12:43:48Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"what-is-strensiq-how-strensiq-works","detail":"1440: pixel 3.19% Δh 26 (ISI font wrap, permanent) content 0/0 clip 0 cap PASS; 360: pixel 4.54% Δh 0 content 0/0 clip 0 cap PASS; 3 iterations + motion1 confirmation"}
+{"ts":"2026-12-07T12:45:07Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"getting-started-on-strensiq-request-a-starter-kit","detail":"1440: pixel 3.56% dh 26 content 0/0 clip 0 cap PASS iter 3; 360: pixel 5.58% dh -26 content 0/0 clip 0 cap PASS iter 3; residual ISI font wrap (canon)"}
+{"ts":"2026-12-07T13:19:37Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"what-is-hpp","detail":"1440 3.03% Δh-26 content0 clip0 cap PASS; 360 11.20% Δh-8 content0 clip0 (font-wrap offset residual)"}
+{"ts":"2026-12-07T13:23:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"getting-started-on-strensiq-strensiq-videos","detail":"1440: 6.16% Δh -2 content 0/0 clip 0 cap PASS (manual procedure, pagesubnav hidden: live stitch stalls); 360: 4.25% Δh 0 content 0/0 clip 0 cap PASS; chrome crops 1440 hdr 6.25% ftr 1.95%, 360 hdr 3.17% ftr 2.95% (canon)"}

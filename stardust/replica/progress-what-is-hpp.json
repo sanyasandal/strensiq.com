@@ -1,0 +1,227 @@
+{
+ "_provenance": {
+  "writtenBy": "what-is-hpp archetype agent",
+  "writtenAt": "2026-12-07T13:19:37.143785Z"
+ },
+ "types": {
+  "what-is-hpp": {
+   "pageType": "article",
+   "archetype": "what-is-hpp",
+   "url": "https://strensiq.com/what-is-hpp",
+   "track": "fanout",
+   "prototype": "stardust/prototypes/what-is-hpp-proposed.html",
+   "contentRoot": "div:has(> #hppandalp)",
+   "breakpoints": {
+    "1440": {
+     "iterations": 3,
+     "confirmationRound": "confirm (after a chrome-crop finding: desktop nav wrapping on the substitute font)",
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "16 advisory (font substitution)",
+      "pixelPct": 3.03,
+      "heightDelta": -26,
+      "clipped": 0,
+      "overflow": 0,
+      "capProbe": "PASS (2560, 0/14 rows failed)",
+      "chromeCrop": {
+       "header": 5.15,
+       "footer": 1.88
+      },
+      "pass": false
+     },
+     "justified": [
+      {
+       "probe": "content",
+       "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish; Druk → League Gothic; cubano → Lilita One; A750-Sans → Public Sans)",
+       "why": "licensed faces substituted with metric-matched OFL faces, brand family first",
+       "permanent": true
+      },
+      {
+       "probe": "visual",
+       "flag": "16 × FONT MISMATCH headings",
+       "why": "same licensed-font substitution",
+       "permanent": true
+      }
+     ],
+     "residuals": [
+      {
+       "band": "y 8268–9778 (ISI)",
+       "heightPx": -26,
+       "cause": "canon font residual shared with home: one ISI paragraph wraps one line fewer on Mulish",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "region": "header",
+       "pct": 5.15,
+       "cause": "glyph texture of the substituted body face in nav/top-menu text (geometry matches after the nowrap guard)",
+       "flaggedFor": "user"
+      }
+     ],
+     "captureState": [
+      {
+       "what": "page sub-nav active link: live shows SPECIALISTS WHO CAN HELP active after the capture settle (in-view enter at the middle line); build capture starts at the server state (HPP AND ALP)",
+       "where": "pagesubnav",
+       "restoreAtDelivery": "in-view active-link state machine ported in what-is-hpp.js (100 ms leading+trailing throttle)"
+      },
+      {
+       "what": "live overflow: skeleton modal × legend (right:-85%) reaches x 1495 at 1440 and the hero row is 371 px at 360; the source clips both with html{overflow-y:scroll} + body{overflow-x:hidden} (lifted; build scrollWidth = viewport)",
+       "where": "skeletonarea, hero",
+       "restoreAtDelivery": null
+      },
+      {
+       "what": "ISI tray collapsed at the viewport bottom in chunk 1",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon tray hide/expand"
+      },
+      {
+       "what": "Wistia popover closed (static link)",
+       "where": "video band",
+       "restoreAtDelivery": "click opens the media 1ydl2nws1m popover (overlay rgba(0,0,0,.5), 1280×720 player, × close, Esc)"
+      }
+     ]
+    },
+    "360": {
+     "iterations": 3,
+     "confirmationRound": "confirm (clip-edge fix)",
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "16 advisory (font substitution)",
+      "pixelPct": 11.2,
+      "heightDelta": -8,
+      "clipped": 0,
+      "overflow": 0,
+      "chromeCrop": {
+       "header": 3.17,
+       "footer": 2.95
+      },
+      "pass": false
+     },
+     "justified": [
+      {
+       "probe": "content",
+       "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish; Druk → League Gothic; cubano → Lilita One; A750-Sans → Public Sans)",
+       "why": "licensed faces substituted with metric-matched OFL faces, brand family first",
+       "permanent": true
+      },
+      {
+       "probe": "visual",
+       "flag": "16 × FONT MISMATCH headings",
+       "why": "same licensed-font substitution",
+       "permanent": true
+      }
+     ],
+     "residuals": [
+      {
+       "band": "y 10000–11000 (video band) and 13000–14000 (patient support → resources → ISI start)",
+       "pct": [
+        38.7,
+        16.5,
+        33.7,
+        20.1
+       ],
+       "cause": "offset contamination (−34 px) from three substitute-font wraps above: hero h3 min-content (League Gothic at size-adjust 102 % is +5 px on HYPOPHOSPHATASIA → hero p 4 lines vs 5, −26), diagnose h3 6 lines vs 5 (+32), conditions 'Rickets…' one line fewer on Mulish (−40). Content aligns when shifted. Re-declaring League Gothic at 100 % reproduces live hero 721 / diagnose 1342 exactly (canon request what-is-hpp #6).",
+       "flaggedFor": "user (canon)",
+       "permanent": false
+      },
+      {
+       "band": "ISI",
+       "heightPx": 26,
+       "cause": "canon ISI wrap residual shared with home",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "region": "header/footer",
+       "pct": [
+        3.17,
+        2.95
+       ],
+       "cause": "glyph texture of the substituted faces; header parity quiet after page fixes",
+       "flaggedFor": "user"
+      }
+     ],
+     "captureState": [
+      {
+       "what": "page sub-nav active link: live shows SPECIALISTS WHO CAN HELP active after the capture settle (in-view enter at the middle line); build capture starts at the server state (HPP AND ALP)",
+       "where": "pagesubnav",
+       "restoreAtDelivery": "in-view active-link state machine ported in what-is-hpp.js (100 ms leading+trailing throttle)"
+      },
+      {
+       "what": "live overflow: skeleton modal × legend (right:-85%) reaches x 1495 at 1440 and the hero row is 371 px at 360; the source clips both with html{overflow-y:scroll} + body{overflow-x:hidden} (lifted; build scrollWidth = viewport)",
+       "where": "skeletonarea, hero",
+       "restoreAtDelivery": null
+      },
+      {
+       "what": "ISI tray collapsed at the viewport bottom in chunk 1",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon tray hide/expand"
+      },
+      {
+       "what": "Wistia popover closed (static link)",
+       "where": "video band",
+       "restoreAtDelivery": "click opens the media 1ydl2nws1m popover (overlay rgba(0,0,0,.5), 1280×720 player, × close, Esc)"
+      }
+     ]
+    }
+   },
+   "fontSubstitution": {
+    "body": "canon Mulish Azo",
+    "display": "canon League Gothic Druk (102 %; 100 % requested)",
+    "cubano": "Lilita One as 'Lilita Cubano' (uppercase width ratio 1.002)",
+    "A750-Sans": "Public Sans 700 as 'Public Sans A750' (ratio 1.030, size-adjust 97.1 %)"
+   },
+   "portations": [
+    {
+     "what": "Wistia popover replaced by an on-click overlay + fast.wistia.net iframe (same media id)",
+     "why": "E-v1.js on a non-strensiq origin falls back to an inline iframe that replaces the link content (content lost)",
+     "scope": ".live-with-confidence-hero .video-link-container"
+    },
+    {
+     "what": "page CSS lifted from the used-rule cascade (global → core → main → what-is-hpp.css → css_main) under @scope (.page-content) to (.isi)",
+     "why": "bootstrap .container/.col cascade on mixed-class elements is order-sensitive",
+     "scope": "main root"
+    }
+   ],
+   "chromeCompensations": [
+    "non-anniversary mobile header (transparent fade, no border, right gutter 0)",
+    "mobile logo width 102px",
+    "ISI tray header z-index 111",
+    "desktop nav nowrap",
+    "nav .activeli underline",
+    "floating sub-nav a.active colour",
+    "html/body overflow clip"
+   ],
+   "dynamics": {
+    "built": [
+     "skeleton hotspots (#12)",
+     "page sub-nav jump links + mobile 'Jump to' list + animated scroll (#11)",
+     "desktop sticky sub-nav .scrolled",
+     "floating sub-nav via .subnav-intersected",
+     "Wistia popover (#13, iframe portation)"
+    ],
+    "blocked": []
+   },
+   "motion": {
+    "observed": "stardust/replica/motion/what-is-hpp.json, what-is-hpp-360.json (+ -build)",
+    "compare": "1440: 15 parity, 2 missing (border-top-color / outline-width incidental transitions, rules added after); 360: 17 parity, 1 missing, 3 advisory",
+    "implemented": [
+     "skeleton .active scrim/modal (opacity .3s)",
+     "sub-nav in-view .active + floating menu mirror",
+     "sticky .scrolled ≥1024",
+     "floating-subnav--opened <1024",
+     "video-btn hover scale(1.2) .3s",
+     "CTA / cta__white / sub-nav link / callout hovers",
+     "Wistia popover on click"
+    ],
+    "dead": [
+     "jumpbtn hover",
+     "video-link-container hover (container itself)",
+     "header scroll-morph on desktop"
+    ]
+   }
+  }
+ }
+}

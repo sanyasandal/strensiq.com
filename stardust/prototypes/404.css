@@ -1,0 +1,102 @@
+/*
+ * strensiq.com replica — 404 page layer (on top of canon.css).
+ * The live /404 loads the site sheets (bootstrap 4.5, styles/global, core, main, what-is-hpp, css/animate, owl,
+ * main?v=6, tablet) but not anniversary.css, and its body is `hpp-dtc-p-what-is-hpp body-reset` (no .anniversary).
+ * Values lifted from styles_core.css / styles_global.css and the computed styles of the live page at 1440 / 360
+ * (stardust/.work/replica/404/measure-live.json).
+ */
+
+/* the page's own inline <style> in <head> (verbatim) */
+.isi-header { z-index: initial; }
+.isi-sticky.isi-fullHome { bottom: -40vh; }
+
+/* mobile header: without body.anniversary the bar keeps the default black → transparent gradient, no rule */
+@media (max-width: 1023px) {
+  .mobile-header:not(.mobile-header--visible) {
+    background: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%);
+    border-bottom: 0;
+  }
+  .mobile-header .right-content { padding-right: 0; }
+}
+/* the source img carries width="167" (max-width 102px caps it); height follows the aspect (core.css img) */
+.mobile-header__logo { height: auto; }
+
+/* ---------- section.pushdown[data-module=404] ---------- */
+.pushdown { padding-top: 140px; }
+.pushdown .u-py-5 { padding-top: calc(5 * 1rem + .25vw); padding-bottom: calc(5 * 1rem + .25vw); }
+
+/* the source grid column floats: the section's height excludes it and the in-page ISI bar (a flex BFC) clears it */
+.pushdown .l-col { position: relative; float: left; min-height: 1px; padding-right: 20px; padding-left: 20px; }
+.pushdown .l-col-12 { width: 100%; }
+.pushdown .t-center { text-align: center; }
+.pushdown .mb-5 { margin-bottom: 3rem !important; }
+
+.pushdown .t-display3 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: calc(18px + 2 * ((100vw - 320px) / 880));
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 2.25px;
+}
+.pushdown .t-accent { color: var(--dark-green); }
+
+.pushdown p {
+  font-family: var(--font-body);
+  font-size: calc(16px + 2 * ((100vw - 320px) / 880));
+  font-weight: 400;
+  line-height: 1.65;
+}
+.pushdown .u-my-3 { margin-top: calc(3 * 1rem + .25vw); margin-bottom: calc(3 * 1rem + .25vw); }
+
+.pushdown .btn {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  min-height: 42px;
+  padding: 10px 20px;
+  border: 1px solid var(--cyan);
+  border-radius: 0;
+  background: transparent;
+  color: var(--cyan);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: .1em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  transition: all .3s ease-out;
+}
+.pushdown .btn:hover { background-color: var(--dark-green); color: var(--white); }
+
+@media (max-width: 767px) {
+  .pushdown .u-py-0--sm { padding-top: 0; padding-bottom: 0; }
+  .pushdown .l-col { padding-right: 10px; padding-left: 10px; }
+}
+
+@media (min-width: 1200px) {
+  .pushdown .t-display3 { font-size: 20px; }
+  .pushdown p { font-size: 18px; }
+}
+
+/* desktop nav: Mulish runs ~0.5% wider than Azo Sans, which overflows the 844 px nav row by a few px; the
+   flex items then shrink and every label wraps to two 65 px lines (header 169 px vs 132 px live). Keep the
+   labels on one line as they render live (canon request filed). */
+@media (min-width: 1024px) {
+  .site-header .nav > li > a { white-space: nowrap; }
+  /* css/main.css `.navbar-collapse .nav li { line-height: 65px }` with an inline label: the 18 px strut and the
+     14 px label share one 65 px line box → the row is 67 px tall live (canon 65) and the CTAs centre 1 px lower */
+  .site-header .nav > li { line-height: 65px; }
+  .site-header .nav > li > a { display: inline; }
+  /* css/main.css `.hasSubNav .subnav { right: 0; width: 100%; min-width: 315px }` — the dropdown hangs from the
+     item's RIGHT edge (live x 290 under WHAT IS STRENSIQ?; canon left:-7px put it at 440) */
+  .site-header .subnav { right: 0; left: auto; width: 100%; min-width: 315px; }
+  /* css/main.css: .get-cta a { white-space: nowrap } and .hcp-site .fa (cyan 16 px chevron, 7 px gap, top 2px) */
+  .get-cta a { white-space: nowrap; }
+  .topmenu .hcp-site .fa { position: relative; top: 2px; padding-left: 7px; color: var(--cyan); font-size: 16px; }
+}

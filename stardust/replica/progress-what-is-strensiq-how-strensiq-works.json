@@ -1,0 +1,254 @@
+{
+ "_provenance": {
+  "writtenBy": "replica fan-out agent (what-is-strensiq-how-strensiq-works)",
+  "writtenAt": "2026-12-07T12:43:32.786037Z"
+ },
+ "types": {
+  "what-is-strensiq-how-strensiq-works": {
+   "pageType": "program",
+   "archetype": "what-is-strensiq-how-strensiq-works",
+   "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+   "track": "fanout",
+   "prototype": "stardust/prototypes/what-is-strensiq-how-strensiq-works-proposed.html",
+   "css": [
+    "stardust/prototypes/canon.css",
+    "stardust/prototypes/what-is-strensiq-how-strensiq-works.css"
+   ],
+   "js": [
+    "stardust/prototypes/canon.js",
+    "stardust/prototypes/what-is-strensiq-how-strensiq-works.js"
+   ],
+   "contentRoot": "div[role=main]",
+   "modules": [
+    "hero-split (section.hpp-dtc-m-hero.internal-hero.how-sq-helps[data-module=HeroModule])",
+    "page-subnav (section.pagesubnav[data-module=PageSubnav])",
+    "section-heading + two-up (#howhealthybonesareformed .twoup[data-module=FullStack])",
+    "iq-callout ×2 (section.iq[data-module=CalloutBlock])",
+    "centred stacks (#howstrensiqworksinthebody.grey, CenteredFullStack ×2)",
+    "video-promo-band (section.rwm-hero, Wistia)",
+    "patient-support-promo (section.hpp-dtc-m-hpp-patient-support)",
+    "next-step band (div.looking-for-strensiq)"
+   ],
+   "breakpoints": {
+    "1440": {
+     "iterations": 3,
+     "rounds": [
+      "iter1 --full 12.58% Δh 207",
+      "iter2 3.40% Δh 26",
+      "iter3 --full 3.84% Δh 26 (Wistia experiment, reverted)",
+      "motion1 --full 3.19% Δh 26"
+     ],
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "8 advisory (font substitution)",
+      "pixelPct": 3.19,
+      "heightDelta": 26,
+      "clipped": 0,
+      "overflow": 0,
+      "cap": "PASS",
+      "pass": false
+     },
+     "justified": [
+      {
+       "probe": "content",
+       "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish Azo; cubano → Lilita Cubano; Druk → League Gothic Druk)",
+       "why": "licensed faces substituted with metric-matched OFL faces, brand family first (recreation-procedure § Fonts policy)",
+       "permanent": true
+      },
+      {
+       "probe": "visual",
+       "flag": "8 advisory FONT MISMATCH (headings want druk-bold / Druk Web / azo-sans-web)",
+       "why": "same licensed-font substitution",
+       "permanent": true
+      },
+      {
+       "probe": "content",
+       "flag": "🟡 advisory EXTRA ARIA-LABEL ×3 (ISI tray, ISI toggle, header nav) + ICON MOVED jump-btn",
+       "why": "canon chrome semantics (look-neutral, not counted by the tiers); jump-btn pairs by order on the same anchor"
+      },
+      {
+       "probe": "cap",
+       "flag": "cap-probe PASS at 2560 (0 of 13 rows failed)",
+       "evidence": "stardust/replica/gates/what-is-strensiq-how-strensiq-works-2560/cap-iter.json"
+      }
+     ],
+     "residuals": [
+      {
+       "band": "y 5617–7101 (in-page ISI)",
+       "pct": null,
+       "heightPx": -26,
+       "cause": "font substitution: ISI paragraph 'The most common side effects…' wraps 3 lines on Mulish vs 4 on Azo Sans (identical to the home residual; canon markup/CSS). Every section above the ISI is Δy 0 / Δh 0 (anchor probe)",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "region": "header band (0–128)",
+       "pct": 5.32,
+       "cause": "canon chrome: top-menu labels sit Δx +7…+11 px (Mulish wider than Azo Sans, right-aligned row) over the hero photo — thick texture is the photo under the transparent bar; no chrome-parity text pairs at 1440 (header 0/0)",
+       "flaggedFor": "canon"
+      },
+      {
+       "region": "footer band",
+       "pct": 1.88,
+       "cause": "passes (≤ 2 %); chrome-parity 'Contact Us' Δx −3 / 'Cookie Policy' Δx −4 Δw −2 = canon font residual (same as index)",
+       "flaggedFor": "canon"
+      },
+      {
+       "probe": "motion",
+       "cause": "outline-width transitions on probed links (9 events live, 0 build) — focus-ring style change after pointer pokes, invisible; not implemented",
+       "flaggedFor": "user"
+      }
+     ],
+     "captureState": [
+      {
+       "what": "Wistia popover video (media ob77y2e82u) on the REPLACE WHAT’S MISSING promo: live click opens the Wistia popover overlay and plays (wistia-click probe: overlay 1440×7468, video t 0→1.11 s); the prototype renders the CTA as the live t=0 DOM (div.wistia_click_to_play) but does not open the popover — the same-src E-v1.js embed is domain-restricted and on localhost replaces the CTA with an iframe fallback (iter3 regression, reverted)",
+       "where": "section.rwm-hero .video-link-container",
+       "restoreAtDelivery": "Wistia popover embed on the production origin: <div class=\"video-link-container wistia_embed wistia_async_ob77y2e82u popover=true resumable=false popoverContent=link\"> + fast.wistia.com/assets/external/E-v1.js (EDS: widget, no authored content beyond the CTA copy)"
+      },
+      {
+       "what": "ISI tray shown collapsed at the viewport bottom in chunk 1 (covers the subnav, so the scroll-spy active link is not visible in the capture)",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon.js: tray hides at the in-page ISI header; +/- expands"
+      }
+     ]
+    },
+    "360": {
+     "iterations": 3,
+     "rounds": [
+      "iter1 --full 17.75% Δh 305",
+      "iter2 4.77% Δh 0",
+      "iter3 --full 11.33% Δh −72 (Wistia experiment, reverted)",
+      "motion1 --full 4.54% Δh 0"
+     ],
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "8 advisory (font substitution)",
+      "pixelPct": 4.54,
+      "heightDelta": 0,
+      "clipped": 0,
+      "overflow": 0,
+      "cap": "PASS",
+      "pass": true
+     },
+     "justified": [
+      {
+       "probe": "content",
+       "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish Azo; cubano → Lilita Cubano; Druk → League Gothic Druk)",
+       "why": "licensed faces substituted with metric-matched OFL faces, brand family first (recreation-procedure § Fonts policy)",
+       "permanent": true
+      },
+      {
+       "probe": "visual",
+       "flag": "8 advisory FONT MISMATCH (headings want druk-bold / Druk Web / azo-sans-web)",
+       "why": "same licensed-font substitution",
+       "permanent": true
+      },
+      {
+       "probe": "content",
+       "flag": "🟡 advisory EXTRA ARIA-LABEL ×3 (ISI tray, ISI toggle, header nav) + ICON MOVED jump-btn",
+       "why": "canon chrome semantics (look-neutral, not counted by the tiers); jump-btn pairs by order on the same anchor"
+      },
+      {
+       "probe": "clip",
+       "flag": "patient-support h2 content area (League Gothic ascent/descent) overhung the overflow:hidden box by 3 px",
+       "why": "clip edge raised 4 px (padding-top 4px / margin-top −4px on __content < 768; no box moves) — substitute-metric compensation, remove when the licensed Druk face is used"
+      }
+     ],
+     "residuals": [
+      {
+       "region": "header band (0–132)",
+       "pct": 3.17,
+       "cause": "canon mobile header: logo/labels font widths (Mulish), mixed texture",
+       "flaggedFor": "canon"
+      },
+      {
+       "region": "footer band",
+       "pct": 2.95,
+       "cause": "canon footer glyph widths (Mulish vs Azo Sans), thick texture from link-row shifts — canon residual shared with index",
+       "flaggedFor": "canon"
+      },
+      {
+       "probe": "motion",
+       "cause": "outline-width focus-ring transitions (8 live, 0 build) — invisible, not implemented",
+       "flaggedFor": "user"
+      }
+     ],
+     "captureState": [
+      {
+       "what": "Wistia popover video (media ob77y2e82u) on the REPLACE WHAT’S MISSING promo: live click opens the Wistia popover overlay and plays (wistia-click probe: overlay 1440×7468, video t 0→1.11 s); the prototype renders the CTA as the live t=0 DOM (div.wistia_click_to_play) but does not open the popover — the same-src E-v1.js embed is domain-restricted and on localhost replaces the CTA with an iframe fallback (iter3 regression, reverted)",
+       "where": "section.rwm-hero .video-link-container",
+       "restoreAtDelivery": "Wistia popover embed on the production origin: <div class=\"video-link-container wistia_embed wistia_async_ob77y2e82u popover=true resumable=false popoverContent=link\"> + fast.wistia.com/assets/external/E-v1.js (EDS: widget, no authored content beyond the CTA copy)"
+      },
+      {
+       "what": "ISI tray shown collapsed at the viewport bottom in chunk 1 (covers the subnav, so the scroll-spy active link is not visible in the capture)",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon.js: tray hides at the in-page ISI header; +/- expands"
+      }
+     ]
+    }
+   },
+   "fontSubstitution": {
+    "body": "azo-sans-web / Azo Sans → Mulish Azo (canon)",
+    "display": "druk-bold / Druk Web / Druk-bold → League Gothic Druk (canon)",
+    "cubano": "cubano / Cubano → \"Lilita Cubano\" (Lilita One OFL, assets/fonts/lilita-one-latin.woff2; quote-string width ratio 1.011 → size-adjust 98.9 %, ascent/descent 101.1/20.2 %)",
+    "a750": "A750-Sans (Jump to, < 1024) → \"Public Sans A750\" (Public Sans 700 OFL, assets/fonts/public-sans-700-latin.woff2; ratio 1.023 → size-adjust 97.7 %)"
+   },
+   "assets": {
+    "added": [
+     "Header_Img_How_STRENSIQ_Works_1920.jpg",
+     "Header_Img_How_STRENSIQ_Works_375.jpg",
+     "Header_Img_How_STRENSIQ_Works_tablet.jpg",
+     "jump-btn.svg",
+     "ALP-Helps-Form-Healthy-Bones.svg",
+     "icon_iq.svg",
+     "missing-alkaline-phosphate-alp.svg",
+     "strensiq-replaces-the-alp.svg",
+     "strensiq-free-phosphate.svg",
+     "Calcium-and-phosphate-workB.png (the source .svg URL serves PNG bytes)",
+     "replace-whats-hero-bg.png",
+     "strensiq-helps-chart.svg",
+     "strensiq-helps-chart-mobile.svg",
+     "patient-support-manager.png",
+     "one-source-logo.png",
+     "strensiq-logo.png"
+    ],
+    "fonts": [
+     "lilita-one-latin.woff2",
+     "public-sans-700-latin.woff2"
+    ]
+   },
+   "portations": [],
+   "dynamicFeatures": [
+    {
+     "feature": "Wistia popover video (ob77y2e82u)",
+     "status": "UI rebuilt (CTA, play disc + hover), playback blocked on the prototype origin (domain-restricted embed) — restoreAtDelivery"
+    },
+    {
+     "feature": "forms",
+     "status": "none on this page"
+    }
+   ],
+   "motion": {
+    "observed": "stardust/replica/motion/what-is-strensiq-how-strensiq-works.json, -360.json (+ -build.json, -360-build.json); motion-compare 1440: 11 parity / 1 missing (outline-width) / 0 extra; 360: 14 parity / 1 missing / 1 extra (header 0 px, canon)",
+    "implemented": [
+     "scroll-spy .active on subnav + floating sub-nav links (in-view half-window offset → IntersectionObserver rootMargin −50%)",
+     "sticky subnav ≥ 1024: .pagesubnavstickpoint.scrolled from subnav top + 60 px to the in-page ISI header, display:none past it (core.bundle 'Sticky Header Nav')",
+     "subnav min-height pinned < 1024 (inline, as live)",
+     "side rail height = first .hero-box outerHeight (scripts/main.js resizeFloatingMenu)",
+     "CTA hovers: patient-support .cta (#005d55 fill / white) and .cta__white (white fill / #005d55), 500 ms",
+     "video play disc hover scale(1.2) 300 ms",
+     "subnav a.active::after border-top-color transition 300 ms",
+     "canon chrome reused: mobile header morph, floating sub-nav, ISI tray hide, exit modal"
+    ],
+    "dead": [
+     "subnav link / jump button / tel link / video container hover (no measured diff)",
+     "desktop header scroll-morph (static on live)",
+     "Wistia popover: fired on live, blocked on the prototype origin (captureState)"
+    ]
+   },
+   "canonRequests": "stardust/replica/canon-requests.md § what-is-strensiq-how-strensiq-works (9 items)"
+  }
+ }
+}

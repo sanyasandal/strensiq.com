@@ -1,0 +1,696 @@
+{
+  "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 3600,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 4800,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 4108,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2608,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 800,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 500,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 300,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 150,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 120,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 90,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 60,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 30,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".starter-kit-btns",
+      "frames": [
+        {
+          "t": 20522.80000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 20725.400000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 20928.400000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 21132.80000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".hpp-dtc-m-starter-kit__content__area__modal .close",
+      "frames": [
+        {
+          "t": 22161.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 22364.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 22567.200000047684,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 22769.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".starter-kit-btns",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 168, 225)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".video-link-container",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".hpp-dtc-callout-fill a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#howtorequest .instructions a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "blob:https://strensiq.com/545856ef-38de-4649-b6a3-543f38fecd89",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 0,
+        "inViewport": true,
+        "currentTimeAfter": 0,
+        "playing": false
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "border-top-color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 1600,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1600,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 3600,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.isi > div.isi-sticky.isi-fullHome",
+        "y": 2608,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-m-starter-kit > div.hpp-dtc-m-starter-kit__content.container > div.row > div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area.active",
+        "y": 963,
+        "dur": "0s"
+      },
+      {
+        "prop": "z-index",
+        "el": "div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area.active > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal.active",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area.active > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal.active",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-m-starter-kit > div.hpp-dtc-m-starter-kit__content.container > div.row > div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area",
+        "y": 749,
+        "dur": "0s"
+      },
+      {
+        "prop": "z-index",
+        "el": "div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal",
+        "y": 749,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal",
+        "y": 749,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.container.hpp-dtc-m-starter-kit__content__area > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.col-12.col-md-5.col-lg-12 > a.starter-kit-btns.left-btn.link",
+        "y": 938,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.container.hpp-dtc-m-starter-kit__content__area > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.col-12.col-md-5.col-lg-12 > a.starter-kit-btns.left-btn.link",
+        "y": 3047,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.col-12.content > div.hero-box.request-a-starter-kit-hero-box > div.video-link-container.wistia_embed.wistia_async_nbtg3apoiz > div.wistia_click_to_play > span.d-flex.justify-content-center.align-items-center",
+        "y": 3047,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1256,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1256,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.hpp-dtc-m-starter-kit__content.container > section.hpp-dtc-callout-fill-block > div.hpp-dtc-callout-fill > p.hpp-dtc-callout-fill_description.font-azo-sans > a",
+        "y": 1256,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.hpp-dtc-m-starter-kit__content.container > section.hpp-dtc-callout-fill-block > div.hpp-dtc-callout-fill > p.hpp-dtc-callout-fill_description.font-azo-sans > a",
+        "y": 1713,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 1713,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1713,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.container > div.row > form.col-12.col-lg-6.hpp-dtc-m-next-steps-form_form > p.body.instructions.font-azo-sans > a",
+        "y": 1713,
+        "dur": "0.5s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 400
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1600
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 3600
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 4108
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2608
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-getting-started-on-strensiq.body-reset > div > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 963
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 963
+      },
+      {
+        "added": [
+          "boxActive"
+        ],
+        "el": "div.container.hpp-dtc-m-starter-kit__content__area.active > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.col-12.col-md-5.col-lg-12 > a.starter-kit-btns.left-btn.link",
+        "y": 963
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.container.hpp-dtc-m-starter-kit__content__area.active > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal.active > div.modal-patient-brochure-content.active",
+        "y": 963
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area.active > div.hpp-dtc-m-starter-kit__content__area__btns > div.row.starter-kit__dialog-container > div.hpp-dtc-m-starter-kit__content__area__modal.active",
+        "y": 963
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.hpp-dtc-m-starter-kit > div.hpp-dtc-m-starter-kit__content.container > div.row > div.col-12 > div.container.hpp-dtc-m-starter-kit__content__area.active",
+        "y": 963
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1256
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1713
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_provenance": { "writtenBy": "replica archetype agent (getting-started-on-strensiq-strensiq-videos)", "writtenAt": "2026-12-07T13:30:00Z" },
+  "types": {
+    "getting-started-on-strensiq-strensiq-videos": {
+      "pageType": "listing",
+      "archetype": "getting-started-on-strensiq-strensiq-videos",
+      "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+      "prototype": "stardust/prototypes/getting-started-on-strensiq-strensiq-videos-proposed.html",
+      "files": ["stardust/prototypes/getting-started-on-strensiq-strensiq-videos.css", "stardust/prototypes/getting-started-on-strensiq-strensiq-videos.js"],
+      "contentRoot": "div:has(> #patient-stories)",
+      "regime": "prototype",
+      "breakpoints": {
+        "1440": {
+          "iterations": 3,
+          "procedure": "manual per-breakpoint procedure (stitch-shot ×2 + pixel-compare + content-diff/visual-diff/chrome-parity/clip-probe as separate run-bg jobs). gate.sh could not run: the live page's sticky sub-nav (core.bundle.min.js: .pagesubnavstickpoint.scrolled → position:fixed / display:none past subnav top + 60) shortens the document by 70px once scrolled, and live stitch-shot exits 1 twice ('scroll stall at chunk target 6304px'). Both sides were stitched with --hide \"section.pagesubnav\"; the sub-nav band is out of the pixel number and covered by content-diff and measure.mjs (Δ ≤ 2px).",
+          "result": { "structuralRed": 0, "nothingLost": 0, "visualFlags": "0 red (advisory only)", "pixelPct": 6.16, "heightDelta": -2, "clipped": 0, "overflow": 0, "capProbe": "PASS", "pass": true },
+          "chromeCrop": { "header": { "pct": 6.25, "pass": false }, "footer": { "pct": 1.95, "pass": true } },
+          "justified": [
+            { "probe": "content", "flag": "🟠 FONT FORK (Azo Sans/azo-sans-web → Mulish Azo; Druk → League Gothic Druk)", "why": "licensed faces substituted per fonts policy", "permanent": true },
+            { "probe": "content", "flag": "🟡 EXTRA ARIA-LABEL ×15 'Play video: <title>' on the thumbnail buttons", "why": "look-neutral accessible name on the role=button thumbnail (the live div has tabindex only); owner may drop it" }
+          ],
+          "residuals": [
+            { "band": "y 4000–5500 (faqs, ISI)", "pct": 20.8, "heightPx": 28, "cause": "font substitution: os-videos card 4's paragraph wraps 7 lines vs 6 on Azo at 355px (+28px). The bands below are offset by it until the ISI, which wraps 26px shorter (the home ISI residual), so the net is Δh −2", "flaggedFor": "user", "permanent": true },
+            { "region": "header", "pct": 6.25, "cause": "canon desktop header: the top-menu row sits about 11px right of live and the nav row 2px low; the HCP chevron is white vs cyan. chrome-parity pairs 0 desktop-header texts (instrument blind spot), so it is unmeasured there. Inherited from canon.css → canon request", "flaggedFor": "coordinator" }
+          ],
+          "captureState": [
+            { "what": "sub-nav hidden in both stitched captures (--hide section.pagesubnav)", "where": "page-subnav", "restoreAtDelivery": "sticky .scrolled state, scroll-spy and smooth anchors ported in the page JS" },
+            { "what": "Wistia thumbnails static (harvested E-v1 renders, play mark baked in)", "where": "video-grid", "restoreAtDelivery": "popover lightbox around fast.wistia.net/embed/iframe/<id>; plays only once the delivery domain is on the Wistia account allowlist" }
+          ]
+        },
+        "360": {
+          "iterations": 3,
+          "confirmationRound": "final (--full) — after iter3 failed the hard overflow assert (scrollWidth 552, from the mirrored stray script text). That fix plus the glyph-level metric faces (®/™/—/’) were confirmed in one round",
+          "result": { "structuralRed": 0, "nothingLost": 0, "visualFlags": "5 advisory (FONT MISMATCH on substituted headings)", "pixelPct": 4.25, "heightDelta": 0, "clipped": 0, "overflow": 0, "capProbe": "PASS", "pass": true },
+          "chromeCrop": { "header": { "pct": 3.17, "pass": false }, "footer": { "pct": 2.95, "pass": false } },
+          "justified": [
+            { "probe": "content", "flag": "🟠 FONT FORK", "why": "licensed faces substituted", "permanent": true },
+            { "probe": "visual", "flag": "FONT MISMATCH ×5 headings", "why": "Druk → League Gothic Druk substitution", "permanent": true }
+          ],
+          "residuals": [
+            { "region": "header", "pct": 3.17, "cause": "chrome-parity is quiet (22/22 texts, 1/1 icons). The remaining difference is glyph rendering of the substituted face over the hero photo", "flaggedFor": "user" },
+            { "region": "footer", "pct": 2.95, "cause": "canon footer: font-metric Δx −2 'Contact Us', Δw −3 'Cookie Policy' (same deltas on the home gate)", "flaggedFor": "coordinator" }
+          ],
+          "captureState": [
+            { "what": "Wistia thumbnails static (cover-fit as E-v1 renders at 300px cards)", "where": "video-grid", "restoreAtDelivery": "as 1440" }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "inherited": "canon Mulish Azo / League Gothic Druk",
+        "added": "per-glyph Mulish Azo faces (unicode-range) for ® ™ — ’ with measured size-adjust (400: 55.0/68.1/77.8/117.5 %, 700: 54.1/67.8/77.5/107.3 %). The canon face renders these 30–85 % wider than Azo"
+      },
+      "portations": [
+        { "what": "PageSubnav scroll behaviour (sticky .scrolled, inView scroll-spy at ½ vh, 1000 ms swing anchor scroll −130/−56) and the .subnav-intersected floating-subnav flag", "why": "JS-driven state, lifted from core.bundle.min.js and scripts/main.js", "scope": "section.pagesubnav, .floating-subnav" },
+        { "what": "Wistia popover lightbox (overlay rgba(0,0,0,.5), 1280×720 at 1440, close ×)", "why": "the account refuses non-allowlisted origins ('not authorized to be embedded here'), so E-v1 cannot render; Wistia's own iframe player is used and not re-implemented", "scope": ".story__video, dialog.wistia-popover" }
+      ],
+      "sourceDefectsMirrored": [
+        "stray text 'integrity=\"sha384-w1Q4…\" crossorigin=\"anonymous\">' after the footer (the server HTML closes its bootstrap@5.0.1 script tag early); clipped at the viewport edge as live does",
+        "empty <title> and meta description"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/getting-started-on-strensiq-strensiq-videos.json, -360.json (build: -build.json, -360-build.json)",
+        "implemented": [
+          "scroll-spy .active on sub-nav links", "sticky .pagesubnavstickpoint.scrolled (>=1024)", "anchor smooth scroll 1000 ms",
+          "floating sub-nav opens after the page sub-nav is passed (<1024)", "card hover scale(1.02) .3s", ".link hover #69be28 .2s ease-out",
+          "sub-nav link hover #d0d023 .3s", "Wistia popover open/close", "chrome via canon.js (mobile header morph, ISI tray)"
+        ],
+        "dead": [
+          "wistia_mouseover class (Wistia-internal, no measured visual change)",
+          "border-top-color / outline-width / background-color transitions (currentcolor on zero-width borders and focus outline; non-visual)",
+          "toggleHiddenText Read More (no .story__paragraph-hidden on the page)"
+        ],
+        "compare": "1440: 24 parity / 4 missing (all non-visual, above); 360: 24 parity / 1 missing (wistia_mouseover)"
+      }
+    }
+  }
+}

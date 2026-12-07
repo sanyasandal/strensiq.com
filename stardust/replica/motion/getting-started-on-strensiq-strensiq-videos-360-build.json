@@ -1,0 +1,2107 @@
+{
+  "url": "http://localhost:8791/getting-started-on-strensiq-strensiq-videos-proposed.html",
+  "width": 360,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 3600,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 4800,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 6000,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 7200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 8400,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 9600,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 10800,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 12000,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 13200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 13087,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 11587,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 800,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 500,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 300,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 200,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 150,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 120,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 90,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 60,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 30,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".accordion__panel a[href='#injection-videos']",
+      "frames": [
+        {
+          "t": 14597,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 14799.599999964237,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 15002.399999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 15205,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".story__video .wistia_click_to_play",
+      "frames": [
+        {
+          "t": 16211.799999952316,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 16416,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 16619.299999952316,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 16822.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".story__grid",
+      "changed": [
+        "self.transform",
+        "self.transition"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "rgba(0, 0, 0, 0.25) 0px 2px 24px 0px",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.wistia_thumbnail_img",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.story__title",
+            "transform": "none",
+            "color": "rgb(0, 93, 85)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1.02, 0, 0, 1.02, 0, 0)",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "rgba(0, 0, 0, 0.25) 0px 2px 24px 0px",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": [
+          {
+            "el": "img.wistia_thumbnail_img",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h4.story__title",
+            "transform": "none",
+            "color": "rgb(0, 93, 85)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".wrapper .link",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 168, 225)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 168, 225)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 3200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 3200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 4800,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 4800,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 7200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 7200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8000,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9200,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.strensiq-videos > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 9600,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav",
+        "y": 10800,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 13087,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 13087,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 13087,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 13087,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 13087,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 13087,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 2400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 2400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 641,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1322,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1387,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1387,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1453,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1453,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1521,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1521,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1591,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1591,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1661,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1661,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1733,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1733,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1805,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1805,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1879,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1879,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1952,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1952,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2026,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2026,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2101,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2101,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2174,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2174,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2248,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2248,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2321,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2321,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2394,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2394,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2465,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2465,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2536,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2536,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2605,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2605,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2672,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2672,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2738,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2738,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2802,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2802,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2864,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2864,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2924,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2924,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2981,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2981,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3036,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3036,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 3088,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 3088,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3088,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3088,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3138,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3138,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3184,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3184,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1169,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1169,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1169,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1169,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1169,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1169,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav",
+        "y": 1169,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3268,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3268,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3268,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3268,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3304,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3304,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3338,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3338,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3368,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3368,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3394,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3394,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3417,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3417,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3435,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3435,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3450,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3450,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3462,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3462,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3469,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3469,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3473,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3473,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1211,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1211,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1211,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > section.floating-subnav",
+        "y": 1211,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "section.patient-stories > div.wrapper > div.stories__grid > div.story.story-card > div.story__grid.story-card__container",
+        "y": 1211,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3022,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3022,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 3022,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022,
+        "dur": "0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 400
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 400
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 400
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2000
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2400
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2800
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 3200
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3600
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4000
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4400
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 4800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 4800
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5200
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 5600
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6000
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6400
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 6800
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 7200
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 7600
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8000
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8400
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 8800
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9200
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 9600
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.strensiq-videos > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 9600
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 13087
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 13087
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 2400
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 641
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 641
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 641
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1322
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1387
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1453
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1521
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1591
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1661
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1733
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1805
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1879
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 1952
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2026
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2101
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2174
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2248
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2321
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2394
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2465
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2536
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2605
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2672
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2738
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2802
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2864
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2924
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 2981
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3036
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 3088
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3088
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3138
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3184
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1169
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1169
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3268
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3268
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3304
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3338
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3368
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3394
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3417
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3435
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3450
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3462
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3469
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.strensiq-videos > section.floating-subnav.floating-subnav--opened",
+        "y": 3473
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1211
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--visible",
+        "y": 1211
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-grid > div.pagesubnavcntr > div.pagesubnavlinks.accordion > div.accordion__panel > a.active",
+        "y": 1211
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.strensiq-videos > header.mobile-header.mobile-header--hidden",
+        "y": 3022
+      }
+    ]
+  }
+}

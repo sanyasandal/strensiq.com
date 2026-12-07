@@ -120,3 +120,98 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
 - 7 checks in `stardust/reconcile-first-page.md` (blocks mapped to catalog modules; dynamics rows merged/added:
   #9→#10, #21 header chrome, #22 floating sub-nav).
 - `index` → approved (approvedBy hands-off), prototype `stardust/prototypes/index-proposed.html`.
+
+## important-safety-information — prototype authored and gated, passes 1440 + 360 (2026-12-07)
+- `stardust/prototypes/important-safety-information-proposed.html` + `.css` + `.js` on top of canon. Content root
+  `div[role=main]` (live structure: `section[data-fullwidth] > div(padding-top 140) > .l-grid > .l-row > .l-col-12 >
+  .isi-body`). ISI copy verbatim from the rendered DOM; title kept verbatim.
+- Live shows NO ISI tray and NO in-page #ISI on this page — mirrored. Canon `.isi .isi-block > :nth-child` margins
+  do not apply (no `.isi` ancestor): children carry 0 margins, spacing is the authored `<br>` lines (kept).
+- Chrome differs from home: cookie-disclaimer bar in both headers (main.js shows it, sets main margin-top), white
+  desktop header with `logo-alt` (a PNG under a .svg name) + green links + wrapping nav, transparent mobile header,
+  page inline `a { color:#113dcb; underline }`, side rail 366 px, footer padding-inline 2.15rem. Carried in the page
+  CSS; 7 canon requests appended.
+- Gate (3 iterations each): 1440 4.22 % Δh 0, 360 6.04 % Δh 0; content 0 🔴 / 0 nothing-lost; clip 0; overflow ok;
+  cap-probe PASS at 2560; anchors identical. Residuals are font-substitution only, plus the canon's missing
+  `.hcp-site .fa` chevron (top menu Δx +7…10 px, left for the canon fix).
+- Motion: observed live + build at 1440/360; added `a:hover/focus` colour (css_main.css) for element-coloured links;
+  everything else is canon behaviour; dead: outline-width/bottom no-op transitions, bootstrap collapse on hidden nav.
+
+## getting-started-on-strensiq-request-a-starter-kit — Recreate — form archetype prototype authored (2026-12-07)
+- `stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit-proposed.html` + `.css` + `.js`, linking canon.css/canon.js (chrome, ISI, footer, exit modal reused verbatim; nav active states set per page).
+- Modules: internal hero (hero-split), page sub-nav (sticky >= 1024, scroll-spy), starter-kit hotspot image + item modal + pill callout, Sitecore Experience Forms block, video promo band, CTA band. Values from styles_main.css, styles_core.css, the page stylesheet request-for-starterkit.css, the page inline `<style>` (submit padding, field-validation hidden) and computed styles at 1440/360.
+- Form (dynamics row #5, regulated PII): labels, messages, opt-in copy and field order verbatim; `data-submission="blocked"`, no action, submit always prevented. The empty-submit validation state observed on live (motion click) is mirrored; validation is data-driven (`data-validate`) so the three sibling forms reuse it.
+- Font: "Jump to" (< 1024) renders licensed A750-Sans → Roboto 900 (OFL, width ratio 0.974, size-adjust 102.7 %), brand family first.
+
+## 404 — prototype authored and gated, pixel PASS at 1440/360, ISI font residual inherited (2026-12-07)
+- `stardust/prototypes/404-proposed.html` + `404.css` on top of canon.css/canon.js. Content verbatim from
+  `current/pages/404.json` (h1 "Page Not Found", body line, HOMEPAGE → /Strensiq-Home); source `<title>` "STRENSIQ®
+  (asfotase alfa) | About the Disease" kept verbatim. Live `/404` answers HTTP 200 (soft-404); a real missing URL
+  answers 404 with a byte-identical body — EDS 404.html should keep this page's content.
+- Lifted model: the `.l-col` grid column FLOATS, so `section.pushdown` is only 247/140 px tall and the in-page ISI bar
+  (flex BFC) clears the float — reproduced as-is (anchor: pushdown Δ0 at both widths). The page's inline head style
+  (`.isi-sticky.isi-fullHome {bottom:-40vh}`) keeps the ISI tray below the viewport — ported.
+- Canon chrome defects found by measure.mjs (affect index too) → 5 canon requests: desktop nav labels wrap (header
+  169 vs 132 px), nav row 65 vs 67 px, dropdown anchored left (Δx +150), SIGN UP wraps + HCP chevron unstyled
+  (css/main.css rules missing), mobile logo 0×0 (dropped width="167"), anniversary-only mobile header bg/padding.
+  All carried in 404.css until the coordinator back-ports them.
+- Gate: 1440 6.01 % · 360 8.23 %; content 0 🔴 / 0 nothing-lost; clip 0; overflow ok; cap-probe PASS (2560).
+  |Δh| 26 px both widths = the canon's permanent ISI font-wrap residual (same paragraphs as index).
+- Motion: observed live+build at 1440/360; only page-specific behaviour is the HOMEPAGE button hover (CSS);
+  every other fired behaviour is canon; post-motion pixel round returned to the gated numbers.
+
+## what-is-hpp — Recreate — article archetype prototype authored (2026-12-07)
+- `stardust/prototypes/what-is-hpp-proposed.html` + `what-is-hpp.css` + `what-is-hpp.js`; chrome, ISI and footer
+  are the home canon verbatim (the live server HTML of header/ISI/footer is byte-identical to home) with this
+  page's active states (sidenav `menu-item--active`, desktop nav `activeli` underline).
+- Content verbatim from the server HTML (11 sections: hero, page sub-nav, HPP and ALP + IQ callout, signs and
+  symptoms + skeleton hotspots, symptoms icon columns + pill callout, diagnose, quote band, conditions, video band,
+  specialists, patient support, resources). Rules lifted from the cascade actually used on this page
+  (bootstrap-derived globals → core → main → what-is-hpp.css → css_main, order kept), scoped `@scope (.page-content)
+  to (.isi)` so the canon ISI is untouched.
+- Fonts added: cubano → Lilita One (uppercase width ratio 1.002), A750-Sans Bold → Public Sans 700 (1.030, size-adjust
+  97.1%). Live overflow: the skeleton modal's × legend (right:-85%) reaches x 1495 at 1440; the source clips it with
+  html{overflow-y:scroll} + body{overflow-x:hidden}, lifted here (no build overflow).
+
+## what-is-strensiq-how-strensiq-works — program archetype recreated and gated, 1440 3.19 % / 360 4.54 % (2026-12-07)
+- Prototype `stardust/prototypes/what-is-strensiq-how-strensiq-works-proposed.html` + `.css` + `.js` on top of canon
+  (chrome/ISI/footer copied from index — server HTML diffed identical for header, ISI and footer). Content root
+  `div[role=main]` on both sides. Values lifted from the CDP matched-rule cascade per element at 1440/360
+  (`.work/replica/what-is-strensiq-how-strensiq-works/matched.mjs`) — faster and exact vs reading 180 hero rules by hand.
+- Gate (3 iterations + post-motion confirmation): 1440 12.58 % Δ207 → 3.40 % Δ26 → 3.19 % Δ26; 360 17.75 % Δ305 →
+  4.77 % Δ0 → 4.54 % Δ0. content-diff 0 🔴 / 0 nothing-lost, clip 0, overflow ok, cap-probe PASS (2560, 13 rows).
+  Fixes off the instruments: the source's `Calcium-and-phosphate-workB.svg` URL serves PNG bytes (rehosted as .png;
+  −155/−227 px), a `.page-content`-scoped `.l-grid` reached the canon ISI grids (−52 px) — grid/utilities now `:where()`
+  so specificity stays the source's, ISI tray header z-index 111, `.get-cta a` nowrap, side rail = hero-box height.
+- Residual (permanent, font): 1440 |Δh| 26 — the same ISI paragraph wrap as home; everything above the ISI is Δ0.
+- Lesson: loading the same-src Wistia E-v1.js on localhost swaps the CTA for an iframe fallback (domain-restricted
+  media) — iter3 regressed to 11.33 % at 360; reverted to the live t=0 DOM and logged the popover as captureState.
+- Fonts added: cubano → "Lilita Cubano" (Lilita One), A750-Sans → "Public Sans A750" (same names what-is-hpp chose).
+- 9 canon requests appended (side-rail mechanism, ISI tray z-index/padding, CTA nowrap, activeli, module CSS, faces, hovers).
+
+## getting-started-on-strensiq-request-a-starter-kit — Source-fidelity gate — pixel/content/cap pass at 1440 + 360, |Δh| 26 inherited ISI residual (2026-12-07)
+- 3 iterations per width. 1440: 6.19 % → 5.03 % → **3.56 %**; 360: 11.19 % → 5.58 % → **5.58 %** (post-motion rounds return the same numbers). content-diff 0 🔴 / 0 nothing-lost; clip 0; overflow ok; cap-probe PASS at 2560 (8 rows).
+- Fixes off the instruments: desktop nav labels wrapping (chrome-parity `--region` on `header.site-header` — the default probe never sees it), mobile header fade/logo/padding, ISI tray header z-index 111, rail height 413 px, label line-box strut (+2/+4 px), age label pr-5, one hotspot label's line break, form title wrap by 0.1 px (League Gothic size-adjust).
+- Residual (permanent, canon): in-page ISI ±26 px wrap flip at both widths (same as home) — fails the 8 px bar like home; canon request #10. Chrome crops: header 4.48 % (1440) / 3.17 % (360), footer 1.95 % / 2.95 % — glyph widths after parity fixes.
+- Interaction parity: 3 live observations (1440, 360, hover-first rerun) vs build: 0 missing / 0 extra. Empty-submit validation mirrored (4 invalid fields + 18+ label); submission blocked. 10 canon requests filed under `## getting-started-on-strensiq-request-a-starter-kit`.
+
+## what-is-hpp — Source-fidelity gate — 1440 passes pixel, 360 11.2 % on font-wrap offsets (2026-12-07)
+- 1440: 3.33 → 3.16 → 3.16 → confirm **3.03 %**, Δh −26 (shared ISI font residual), content 0 🔴 / 0 nothing-lost, clip 0,
+  overflow ok, cap-probe PASS (2560, 0/14). 360: 11.61 → 11.20 → 11.20 → confirm **11.20 %**, Δh −8, content 0/0, clip 0.
+- Fixes off the instruments: HeroModule attribute specificity, utility order (px-lg-0 after px-5), css_main .container last,
+  enzyme_level is a PNG, html/body overflow clip, non-anniversary mobile header, logo width, ISI tray z-index, desktop nav
+  nowrap (header 169 → 132 px), diagnose h2 clip edge.
+- 360 residual: −34 px offset from three substitute-font wraps (hero h3 min-content, diagnose h3, conditions body);
+  League Gothic at size-adjust 100 % reproduces the live geometry — canon request what-is-hpp #6.
+- Motion: observed live + build at both widths; parity on every fired behaviour. 9 canon requests filed.
+
+## getting-started-on-strensiq-strensiq-videos — listing archetype recreated and gated, 1440 6.16% / 360 4.25% (2026-12-07)
+- **Prototype.** `stardust/prototypes/getting-started-on-strensiq-strensiq-videos-proposed.html` + `.css` + `.js`, with the chrome from canon. The modules are hero-split (`HeroModule .internal-hero`, including the `.row.mx-0::after` curve), page-subnav (desktop links, the "Jump to" list below 1024, sticky `.scrolled`, scroll-spy, smooth anchors) and video-grid (4 sections, 15 cards). The values were lifted from `styles/main.css` `.strensiq-videos …`, `core.css` PageSubnav/HeroModule and `how-strensiq-helps.css`.
+- **Wistia (dynamics row #13).** E-v1 answers "This video is not authorized to be embedded here" on any non-allowlisted origin. The thumbnails are therefore the harvested E-v1 deliveries (play mark baked in; stretched at 1440, cover at 360, as E-v1 renders them). A click opens the observed popover (overlay rgba(0,0,0,.5), 1280×720) around Wistia's own iframe player, using the same ids. Playback on the new host needs the owner to add the domain to the Wistia allowlist.
+- **1440 gate.** gate.sh cannot capture the live page. Its sticky sub-nav goes fixed / `display:none` once scrolled, which makes the document 70 px shorter, so stitch-shot stalls twice. I ran the documented per-breakpoint procedure with `--hide "section.pagesubnav"` on both sides, and ran content-diff, visual-diff, chrome-parity and clip-probe separately.
+- **Fixes taken off the instruments.**
+  - chrome: the anniversary-only mobile header variants, the 0×0 logo, the ISI header z-index (111) and the nav label wrap;
+  - layout: the absolute `.hero-bg` static position;
+  - mirrored source defect: the stray script text after the footer, clipped as on live;
+  - fonts: per-glyph Mulish faces for ® ™ — ’.
+- **Results.** 1440: 6.16%, Δh −2. 360: 4.25%, Δh 0. Both widths: content 0 🔴 / 0 nothing-lost, clip 0, overflow ok, cap-probe PASS at 2560. Residuals are logged in `stardust/replica/progress-getting-started-on-strensiq-strensiq-videos.json`. There are 10 canon requests.

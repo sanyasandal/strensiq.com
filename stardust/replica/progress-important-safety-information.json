@@ -1,0 +1,186 @@
+{
+  "_provenance": {
+    "writtenBy": "replica archetype agent important-safety-information",
+    "writtenAt": "2026-12-07T12:22:22.201Z"
+  },
+  "types": {
+    "important-safety-information": {
+      "pageType": "static",
+      "archetype": "important-safety-information",
+      "url": "https://strensiq.com/important-safety-information",
+      "track": "fanout",
+      "prototype": "stardust/prototypes/important-safety-information-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/important-safety-information.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/important-safety-information.js"
+      ],
+      "contentRoot": "div[role=main]",
+      "notes": [
+        "live renders NO sticky ISI tray and NO in-page #ISI block on this page (DOM has neither) — mirrored: none",
+        "canon .isi .isi-block > :nth-child margins do not apply (no .isi ancestor); re-measured: block children carry 0 margins, spacing comes from the authored <br> lines between them (kept), .isi-block margin-bottom 1em, .isi-indication margin-top 15/20 px",
+        "<title> kept verbatim from source",
+        "regulatory copy verbatim from the rendered DOM (bold runs, both links, rounded 2-column list + .isi-graph lists incl. their trailing <br>, mobile-only <br>s); parser-artifact empty <p></p> dropped (0 px)"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (h2 font mismatch — substitution)",
+            "pixelPct": 6.04,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "chromeParity": "2 header + 2 footer font deltas",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content/visual",
+              "flag": "🟠 FONT MISMATCH h2 (druk-bold → League Gothic Druk); Azo Sans → Mulish Azo",
+              "why": "licensed faces substituted per canon fonts policy; brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\" (advisory)",
+              "why": "inherited canon chrome markup, same as index",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header cookie bar",
+              "pct": null,
+              "cause": "font substitution: \"cookie policy\" Δw −2 px, \"×\" glyph box 33 vs 30 px",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "footer",
+              "pct": null,
+              "cause": "font substitution: \"Contact Us\" Δx −2 px, \"Cookie Policy\" Δw −3 px (same as index)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "body",
+              "pct": 6.04,
+              "cause": "uniform glyph-raster differences (font substitution); bands 5.6–8.5 %, none hot",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "cookie-disclaimer bar shown (fresh visit, no cookieDisclaimer cookie) — as captured on live",
+              "where": "both headers",
+              "restoreAtDelivery": "bar dismisses on × ([data-cookie]) and stays hidden via cookieDisclaimer=true cookie; [role=main] margin-top = first bar height (important-safety-information.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (h2 font mismatch — substitution)",
+            "pixelPct": 4.22,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "chromeParity": "2 footer font deltas",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content/visual",
+              "flag": "🟠 FONT MISMATCH h2 (druk-bold → League Gothic Druk); Azo Sans → Mulish Azo",
+              "why": "licensed faces substituted per canon fonts policy; brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\" (advisory)",
+              "why": "inherited canon chrome markup, same as index",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header top menu",
+              "pct": null,
+              "cause": "canon lacks the .hcp-site .fa chevron styles (padding-left 7px, 16px, cyan, top 2px): five top-menu links sit Δx +7…+10 px; canon request co-signed (/404 #4)",
+              "flaggedFor": "canon",
+              "permanent": false
+            },
+            {
+              "region": "footer",
+              "pct": null,
+              "cause": "font substitution: \"Contact Us\" Δx −3 px, \"Cookie Policy\" Δw −2 px (same as index)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "body",
+              "pct": 4.22,
+              "cause": "uniform glyph-raster differences (Mulish/League Gothic vs Azo/Druk); no band > 6 %; h2 renders ~40 px wider on League Gothic",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "cookie-disclaimer bar shown (fresh visit, no cookieDisclaimer cookie) — as captured on live",
+              "where": "both headers",
+              "restoreAtDelivery": "bar dismisses on × ([data-cookie]) and stays hidden via cookieDisclaimer=true cookie; [role=main] margin-top = first bar height (important-safety-information.js)"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 4 rows failed (gates/important-safety-information-2560/cap-iter.json)",
+      "anchors": "1440: live section[0] [0,1811] + footer [1811,416] = build — identical",
+      "fontSubstitution": {
+        "body": "inherited canon (Azo Sans → Mulish Azo)",
+        "display": "inherited canon (Druk → League Gothic Druk)",
+        "added": "none"
+      },
+      "portations": [
+        {
+          "what": "cookie-disclaimer show/hide + [role=main] margin-top (scripts/main.js \"Cookie Code\")",
+          "why": "initial state requires computing (margin = first bar height) and the × control must work",
+          "scope": ".cookie-disclaimer, [role=main]"
+        }
+      ],
+      "assets": [
+        "assets/media/logo-alt.png (live logo-alt.svg is a PNG 572×281; rehosted from stardust/current/assets/media/logo-alt-32187f24.svg)"
+      ],
+      "dynamic": {
+        "forms": "none on this page",
+        "cookieBar": "built (show/dismiss/cookie)",
+        "exitModal": "canon (external https links)"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/important-safety-information.json, important-safety-information-360.json (+ -build / -360-build)",
+        "implemented": [
+          "canon: mobile header --hidden/--visible morph, menu toggle + sidenav, desktop sub-nav hover (max-height/opacity/translateX .5s), Sign Up/Events hover bg, side-rail icon colour",
+          "page: a:hover/focus colour #343434 over .5s on element-coloured links (.isi__link, side rail a) + hover underline removal (css_main.css)",
+          "page: cookie bar dismiss (source main.js; inline display toggle not sampled by motion-observe)"
+        ],
+        "dead": [
+          "topmenu / footer quick-link hovers (no measured diff)",
+          "desktop header scroll-morph (static)",
+          "bootstrap collapse/show on the hidden .navbar-collapse at 360 (non-visual)",
+          "outline-width + 0 ms bottom transitions (invisible no-ops)",
+          ".mobile-header__signup hover (no diff)"
+        ],
+        "compare": "1440: 9 parity, 2 missing (outline-width, bottom 0ms — invisible); 360: 12 parity, 4 missing (bootstrap collapse classes on hidden desktop nav, outline-width)"
+      }
+    }
+  }
+}

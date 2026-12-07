@@ -1,0 +1,2041 @@
+{
+  "url": "https://strensiq.com/what-is-hpp",
+  "width": 360,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 3600,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 4800,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 6000,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 7200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 8400,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 9600,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 10800,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 12000,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 13200,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 14400,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 15600,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 16800,
+      "cls": "mobile-header mobile-header--hidden",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 16645,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 15145,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 800,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 500,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 300,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 200,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 150,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 120,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 90,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 60,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 30,
+      "cls": "mobile-header mobile-header--visible",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "132px",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(1)",
+      "frames": [
+        {
+          "t": 27592,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 27794.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 27995.899999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 28198.30000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonmodal > legend",
+      "frames": [
+        {
+          "t": 29216.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 29421.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 29624.399999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 29827.19999998808,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(5)",
+      "frames": [
+        {
+          "t": 30843.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 31045.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 31248.30000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 31451.19999998808,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonmodal > legend",
+      "frames": [
+        {
+          "t": 32463.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 32666.69999998808,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 32870.30000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 33073.10000002384,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".pagesubnavcntr .accordion__panel > a:nth-of-type(2)",
+      "frames": [
+        {
+          "t": 34091.60000002384,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 34293.89999997616,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 34495.89999997616,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 34698.30000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(2)",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".pagesubnavcntr .accordion__panel > a:nth-of-type(3)",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".hpp-how-sterensiq-works > .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(237, 243, 243)",
+          "background": "rgba(0, 93, 85, 0.93)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".button-holder > .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".hpp-dtc-m-hpp-patient-support__content_container .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(237, 243, 243)",
+          "background": "rgba(0, 93, 85, 0.93)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".jumpbtn",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".live-with-confidence-hero .video-link-container",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".live-with-confidence-hero .video-btn",
+      "changed": [
+        "self.transform",
+        "self.transition"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 168, 225)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1.2, 0, 0, 1.2, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 168, 225)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "blob:https://strensiq.com/7f12a672-caac-40b9-8a21-774cf63552c2",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 0,
+        "inViewport": true,
+        "currentTimeAfter": 0,
+        "playing": false
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 800,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1600,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 2000,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a",
+        "y": 2000,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a",
+        "y": 6000,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 6000,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a",
+        "y": 10400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 10400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 13200,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav",
+        "y": 14400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 16645,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 16645,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 16645,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 16645,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 16645,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 16645,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a",
+        "y": 2400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome",
+        "y": 2400,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header",
+        "y": 0,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 0,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 2402,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2402,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a",
+        "y": 2402,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 2402,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 2402,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 2556,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea",
+        "y": 2556,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.skeletonmodal",
+        "y": 2556,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 2725,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 2725,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 2571,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 2571,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 2571,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 2571,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 2571,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 2571,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav",
+        "y": 2571,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea",
+        "y": 2571,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.skeletonmodal",
+        "y": 2571,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 423,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 423,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 423,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 423,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 423,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 423,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a",
+        "y": 808,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 808,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1081,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 1746,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a",
+        "y": 1746,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 1904,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 1904,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 1904,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1904,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1904,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1904,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav",
+        "y": 1904,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1927,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1927,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1927,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1927,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1927,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1927,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1927,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 493,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 493,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 493,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 493,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 493,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 493,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav",
+        "y": 493,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 493,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1233,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1233,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1233,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1233,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 1233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 1233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 1233,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 13388,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 13388,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.row > div.col-12.col-md-12 > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 13388,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 13388,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 13388,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-looking-for-resources__content.container > div.row > div.l-ten.green-bar-section > div.button-holder > a.link.cta.cta__white",
+        "y": 13388,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-looking-for-resources__content.container > div.row > div.l-ten.green-bar-section > div.button-holder > a.link.cta.cta__white",
+        "y": 12273,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 12273,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 12273,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 12273,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 12273,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 12273,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 12273,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav",
+        "y": 12273,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome",
+        "y": 12273,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 12273,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 12273,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 12273,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 202,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 202,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 202,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.pagesubnav.subnav-intersected > a.jumpbtn",
+        "y": 202,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "outline-width",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.pagesubnav.subnav-intersected > a.jumpbtn",
+        "y": 10112,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 10112,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 10112,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 10112,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10112,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10112,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--hidden > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10112,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.container.col-12.content > div.hero-box.hero-md > div.video-link-container.wistia_embed.wistia_async_1ydl2nws1m > div.wistia_click_to_play > span.d-flex.justify-content-center.align-items-center",
+        "y": 10112,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "box-shadow",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 10097,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 10097,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 10097,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10097,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10097,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
+        "y": 10097,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.container.col-12.content > div.hero-box.hero-md > div.video-link-container.wistia_embed.wistia_async_1ydl2nws1m > div.wistia_click_to_play > span.d-flex.justify-content-center.align-items-center",
+        "y": 10097,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 400
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1600
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 2000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 2000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 6000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 6000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 6000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 6000
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 10400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 10400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 10400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 10400
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 13200
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 16645
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 2402
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 2402
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 2556
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 2725
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 2725
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 2571
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 423
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 423
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 808
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 808
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 808
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 808
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1081
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1746
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 1746
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1746
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened > div.floating-subnav__menu > a.active",
+        "y": 1746
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 1904
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1927
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1927
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 1927
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 493
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1233
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 1233
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1233
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1233
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks.js-accordion.accordion > div.js-accordion__panel.accordion__panel > a.active",
+        "y": 1233
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1233
+      },
+      {
+        "added": [
+          "floating-subnav--opened"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav.floating-subnav--opened",
+        "y": 13388
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div > section.isi > div.isi-sticky.isi-fullHome.isi-sticky--hidden",
+        "y": 13388
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 12273
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 10112
+      },
+      {
+        "added": [
+          "mobile-header--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--hidden",
+        "y": 10112
+      },
+      {
+        "added": [
+          "mobile-header--visible"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > header.mobile-header.mobile-header--visible",
+        "y": 10097
+      }
+    ]
+  }
+}

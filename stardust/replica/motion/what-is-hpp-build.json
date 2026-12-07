@@ -1,0 +1,1138 @@
+{
+  "url": "http://localhost:8791/what-is-hpp-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 3600,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 4800,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 6000,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 7200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 8400,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 8168,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 6668,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 2400,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 800,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 500,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 300,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 200,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 150,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 120,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 90,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 60,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 30,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "mobile-header",
+      "position": "fixed",
+      "height": "auto",
+      "transform": "none",
+      "transition": "0.2s ease-in-out",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 2
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(1)",
+      "frames": [
+        {
+          "t": 12414.300000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 12616.699999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 12821.400000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 13025.300000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonmodal > legend",
+      "frames": [
+        {
+          "t": 14030.699999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 14232.800000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 14434.900000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 14637.199999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(5)",
+      "frames": [
+        {
+          "t": 15648.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 15851.699999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16053.900000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16256.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".skeletonmodal > legend",
+      "frames": [
+        {
+          "t": 17261.400000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 17463.400000035763,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 17665.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 17868.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".pagesubnavcntr .accordion__panel > a:nth-of-type(2)",
+      "frames": [
+        {
+          "t": 18876.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19079.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19281.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 19484,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".skeletonarea > .spancallout:nth-of-type(2)",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 168, 225)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".pagesubnavcntr .accordion__panel > a:nth-of-type(3)",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(208, 208, 35)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".hpp-how-sterensiq-works > .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(240, 246, 245)",
+          "background": "rgba(0, 93, 85, 0.94)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".button-holder > .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgb(255, 255, 255)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-out"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".hpp-dtc-m-hpp-patient-support__content_container .cta",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 93, 85)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(237, 243, 243)",
+          "background": "rgba(0, 93, 85, 0.93)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".jumpbtn",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(52, 52, 52)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+        },
+        "subs": [
+          {
+            "el": "img.",
+            "transform": "none",
+            "color": "rgb(52, 52, 52)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".live-with-confidence-hero .video-link-container",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".live-with-confidence-hero .video-btn",
+      "changed": [
+        "self.transform",
+        "self.transition"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 168, 225)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "matrix(1.2, 0, 0, 1.2, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(0, 168, 225)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.3s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 3200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 3200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 6400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 6400,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 7600,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky",
+        "y": 6668,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1200,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 800,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 800,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 1052,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1052,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 1052,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 1052,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.skeletonmodal",
+        "y": 1131,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea",
+        "y": 1131,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 1300,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 1300,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.skeletonmodal",
+        "y": 1146,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea",
+        "y": 1146,
+        "dur": "0s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 1146,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.spancallout.spanright",
+        "y": 1189,
+        "dur": "0s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea > div.spancallout.spanright",
+        "y": 1189,
+        "dur": "0s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 1189,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a",
+        "y": 613,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 613,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.row > div.col-12.col-md-12.alp-col > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 613,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.row > div.col-12.col-md-12.alp-col > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 613,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.row > div.col-12.col-md-12.alp-col > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 7717,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.row > div.col-12.col-md-12.alp-col > div.content-holder > div.hpp-how-sterensiq-works.pt-5 > a.cta",
+        "y": 7717,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 7717,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-looking-for-resources__content.container > div.row > div.l-ten.green-bar-section > div.button-holder > a.link.cta.cta__white",
+        "y": 7717,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-looking-for-resources__content.container > div.row > div.l-ten.green-bar-section > div.button-holder > a.link.cta.cta__white",
+        "y": 7109,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "bottom",
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky",
+        "y": 7109,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 7109,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 7109,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "background-color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 198,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "color",
+        "el": "div.hpp-dtc-m-hpp-patient-support__content.container > div.row.px-4.flex-column-reverse > div.hpp-dtc-m-hpp-patient-support__content_container > div.col-12.col-lg-5.text-center > a.cta.ignore-popup",
+        "y": 198,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.row.mx-0 > div.container.col-12.content > div.hero-box.hero-md > div.video-link-container.wistia_embed.wistia_async_1ydl2nws1m > span.video-btn",
+        "y": 5975,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.row.mx-0 > div.container.col-12.content > div.hero-box.hero-md > div.video-link-container.wistia_embed.wistia_async_1ydl2nws1m > span.video-btn",
+        "y": 5899,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 400
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 3200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 3200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 6400
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 6400
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 7600
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 8168
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1200
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 800
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 1052
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 1052
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 1052
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 1052
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 1052
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.hpp-dtc-hpp-signs-panel.container-fluid > div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active",
+        "y": 1300
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.container > div.row > div.container.col-lg-5.col-md-12 > div.skeletonarea.active > div.skeletonmodal.active",
+        "y": 1300
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > section.floating-subnav > div.floating-subnav__menu > a.active",
+        "y": 613
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.l-col.l-col-12 > div.pagesubnavcntr > div.pagesubnavlinks > div.accordion__panel > a.active",
+        "y": 613
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 7717
+      },
+      {
+        "added": [
+          "isi-sticky--hidden"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.isi > div.isi-sticky.isi-sticky--hidden",
+        "y": 7717
+      },
+      {
+        "added": [
+          "scrolled"
+        ],
+        "el": "html > body.hpp-dtc-p-what-is-hpp.body-reset > div.page-content > section.pagesubnav.subnav-intersected > div.pagesubnavstickpoint.scrolled",
+        "y": 5975
+      }
+    ]
+  }
+}

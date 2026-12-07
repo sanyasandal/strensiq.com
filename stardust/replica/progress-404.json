@@ -1,0 +1,186 @@
+{
+ "_provenance": {
+  "writtenBy": "replica archetype agent (page-404)",
+  "writtenAt": "2026-12-07T12:23:09Z"
+ },
+ "types": {
+  "404": {
+   "pageType": "unique",
+   "archetype": "404",
+   "url": "https://strensiq.com/404",
+   "track": "page-404",
+   "prototype": "stardust/prototypes/404-proposed.html",
+   "css": "stardust/prototypes/404.css",
+   "liveHttpStatus": {
+    "/404": 200,
+    "/<any missing path>": 404,
+    "note": "/404 itself answers 200 (soft-404 page); a real missing URL answers 404 with a byte-identical body. Source <title> 'STRENSIQ® (asfotase alfa) | About the Disease' kept verbatim. Delivered as EDS 404.html."
+   },
+   "contentRoot": "div:has(> section.pushdown)",
+   "breakpoints": {
+    "1440": {
+     "iterations": 3,
+     "rounds": [
+      "iter1 --full",
+      "iter2 --full",
+      "iter3 --full",
+      "motion1 --full (post-motion confirmation)"
+     ],
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "1 advisory (font substitution)",
+      "pixelPct": 6.01,
+      "heightDelta": 26,
+      "clipped": 0,
+      "overflow": 0,
+      "capProbe": "PASS at 2560 (0/3 rows failed)",
+      "pass": false
+     },
+     "justified": [
+      {
+       "probe": "content+visual",
+       "flag": "🟠 FONT FORK / FONT MISMATCH (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+       "why": "licensed Adobe Fonts kit substituted with the canon's metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+       "permanent": true
+      },
+      {
+       "probe": "content",
+       "flag": "🟡 EXTRA ARIA-LABEL ×3 (ISI tray div, ISI expand button, header nav)",
+       "why": "canon chrome markup — role parity allows improved semantics; advisory only",
+       "permanent": true
+      }
+     ],
+     "residuals": [
+      {
+       "band": "y 247–1902 (ISI)",
+       "pct": null,
+       "heightPx": -26,
+       "cause": "font substitution: the canon ISI wraps one paragraph 3 vs 4 lines on Mulish vs Azo Sans at 1109 px (identical to index); every section above matches Δh 0 (anchor: pushdown 0/247 = 0/247)",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "band": "y 0–132 (header crop)",
+       "pct": 3.66,
+       "cause": "glyph antialiasing / per-label width of Mulish vs Azo Sans (texture thick on glyph edges; all boxes Δ ≤ 2 px by measure.mjs)",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "band": "y 1500–2000 (9.5 %)",
+       "pct": 9.5,
+       "cause": "ISI text texture + 26 px offset of the footer below the wrapped paragraph",
+       "flaggedFor": "user",
+       "permanent": true
+      }
+     ],
+     "captureState": [
+      {
+       "what": "ISI tray off-screen (inline head style .isi-sticky.isi-fullHome {bottom:-40vh}) and --hidden once the in-page ISI is in view",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon.js tray state machine (--hidden / --full + u-lockPage); the 404-only inline rule ported verbatim in 404.css"
+      }
+     ]
+    },
+    "360": {
+     "iterations": 2,
+     "rounds": [
+      "iter1 --full",
+      "iter2 --full",
+      "motion1 --full (post-motion confirmation)"
+     ],
+     "result": {
+      "structuralRed": 0,
+      "nothingLost": 0,
+      "visualFlags": "1 advisory (font substitution)",
+      "pixelPct": 8.23,
+      "heightDelta": -26,
+      "clipped": 0,
+      "overflow": 0,
+      "pass": false
+     },
+     "justified": [
+      {
+       "probe": "content+visual",
+       "flag": "🟠 FONT FORK / FONT MISMATCH (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+       "why": "licensed Adobe Fonts kit substituted with the canon's metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+       "permanent": true
+      },
+      {
+       "probe": "content",
+       "flag": "🟡 EXTRA ARIA-LABEL ×3 (ISI tray div, ISI expand button, header nav)",
+       "why": "canon chrome markup — role parity allows improved semantics; advisory only",
+       "permanent": true
+      }
+     ],
+     "residuals": [
+      {
+       "band": "y 140–3944 (ISI)",
+       "pct": null,
+       "heightPx": 26,
+       "cause": "font substitution: three canon ISI list items in the 254 px column wrap −1/+1/+1 lines (identical to index); pushdown matches Δh 0",
+       "flaggedFor": "user",
+       "permanent": true
+      },
+      {
+       "band": "y 500–4000 (8–12.4 % per band)",
+       "pct": 12.4,
+       "cause": "glyph texture of the dense ISI copy (Mulish vs Azo Sans) plus the +26 px offset below the wrapped items",
+       "flaggedFor": "user",
+       "permanent": true
+      }
+     ],
+     "captureState": [
+      {
+       "what": "ISI tray off-screen (inline head style .isi-sticky.isi-fullHome {bottom:-40vh}) and --hidden once the in-page ISI is in view",
+       "where": "isi-sticky",
+       "restoreAtDelivery": "canon.js tray state machine (--hidden / --full + u-lockPage); the 404-only inline rule ported verbatim in 404.css"
+      }
+     ]
+    }
+   },
+   "fontSubstitution": {
+    "body": "canon (azo-sans-web / Azo Sans → Mulish Azo)",
+    "display": "canon (unused on this page)",
+    "added": []
+   },
+   "portations": [
+    {
+     "what": "the page's inline <head> style `.isi-header {z-index: initial;}.isi-sticky.isi-fullHome {bottom: -40vh;}`",
+     "why": "page-level source rule that keeps the ISI tray permanently below the viewport on /404",
+     "scope": "404.css (+ isi-fullHome class on the tray)"
+    }
+   ],
+   "pageOverrides": "404.css carries the chrome fixes filed as canon requests 1–5 (nav nowrap + 65 px inline labels, dropdown right-anchor, get-cta nowrap, cyan HCP chevron, non-anniversary mobile header bg/padding) and the mobile logo width=167 markup fix",
+   "canonRequests": 5,
+   "dynamic": {
+    "built": [
+     "HOMEPAGE CTA (/Strensiq-Home, verbatim href)",
+     "chrome behaviours via canon.js"
+    ],
+    "blocked": []
+   },
+   "motion": {
+    "observed": "stardust/replica/motion/404.json, 404-360.json (build: 404-build.json, 404-360-build.json)",
+    "implemented": [
+     "HOMEPAGE .btn hover: transparent/#00a8e1 → #005d55/#fff, transition all .3s ease-out (404.css)",
+     "desktop sub-nav hover (canon)",
+     "Sign Up/Events hover (canon)",
+     "side-rail icon hover (canon)",
+     "mobile header --hidden/--visible morph, menu toggle, floating sub-nav (canon.js)",
+     "ISI tray --hidden / --full + u-lockPage (canon.js)"
+    ],
+    "dead": [
+     "li.hasSubNav `bottom`/background 0 s transitions (zero-duration, no visible motion)",
+     "outline-width .5 s transitions on links (focus-ring property, outline style none — invisible)",
+     "Bootstrap collapse/collapsing/show on the desktop navbar-collapse at 360 (element display:none below 1024)",
+     "isi-sticky--hidden mutation: build adds it at load via IntersectionObserver, live on first scroll; tray is off-screen (bottom:-40vh) in both states",
+     "footer quick-links hover (no diff on live)"
+    ],
+    "compare": "1440: 12 parity, 3 missing (all dead above), 0 extra; 360: 13 parity, 5 missing (dead above), 1 extra (header scroll-morph 0 px), 2 advisory"
+   },
+   "approvedBy": null
+  }
+ }
+}

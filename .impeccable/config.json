@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/index.css"
+        ],
+        "createdAt": "2026-12-07T12:26:21.016Z",
+        "reason": "agent: 0x0 ::after CSS border-triangle play icon (video button), lifted verbatim from source styles_anniversary.css .video-btn::after — not a card accent; replica fidelity"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/index.css"
+        ],
+        "createdAt": "2026-12-07T12:26:21.060Z",
+        "reason": "agent: 0x0 ::after CSS border-triangle play icon (video button), lifted verbatim from source styles_anniversary.css .video-btn::after — not a card accent; replica fidelity"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit.css"
+        ],
+        "createdAt": "2026-12-07T12:26:21.099Z",
+        "reason": "agent: 0x0 ::after CSS border-triangle play icon (video button), lifted verbatim from source styles_anniversary.css .video-btn::after — not a card accent; replica fidelity"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit.css"
+        ],
+        "createdAt": "2026-12-07T12:26:21.152Z",
+        "reason": "agent: 0x0 ::after CSS border-triangle play icon (video button), lifted verbatim from source styles_anniversary.css .video-btn::after — not a card accent; replica fidelity"
+      }
+    ]
+  }
+}

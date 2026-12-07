@@ -1,0 +1,146 @@
+/*
+ * strensiq.com replica — /important-safety-information (static archetype). Loaded after canon.css.
+ * Sources: important-safety-information.css + what-is-hpp.css (this page's own sheets), styles_core.css /
+ * styles_main.css / styles_global.css rules for .l-grid, [data-module], .isi-*, p, .cookie-*, and the page's
+ * inline <style> (`a { color: #113dcb; text-decoration: underline }`, served after the section). Computed
+ * values measured on live at 1440/360 (stardust/.work/replica/important-safety-information/live-*.json).
+ * No ISI tray and no in-page #ISI on this page (live renders neither) — the page body IS the ISI.
+ * Box model: border-box everywhere (canon reset = the source's Bootstrap reboot).
+ */
+
+/* the page's inline <style> — global on live, so global here (class rules still win) */
+a { color: #113dcb; text-decoration: underline; }
+/* css_main.css `a:focus, a:hover { color: #343434 }` + `a:hover { text-decoration: none }` — observed live on the
+   links coloured only by the rule above (ISI links, side rail); kept at element specificity so the canon's class
+   rules (nav, CTAs, footer) hold, as their (more specific) live counterparts do */
+a:where(:hover, :focus) { color: #343434; }
+a:where(:hover) { text-decoration: none; }
+
+/* ---------- cookie disclaimer bar (inside both headers; shown by JS until dismissed) ---------- */
+.cookie-disclaimer { display: none; width: 100%; background: #00a8e1; }
+.cookie-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px;
+  color: var(--white);
+  font-family: "Azo Sans", "Mulish Azo", arial, sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+}
+.cookie-banner .t-white { color: var(--white); }
+.cookie-banner .link { color: var(--white) !important; text-decoration: underline !important; }
+.cookie-closer { min-width: 35px; margin-left: 5px; text-align: center; }
+.cookie-closer a { color: var(--white); font-size: 25px; line-height: 32px; }
+
+/* ---------- mobile header on this template: transparent, green logo, green bars ---------- */
+.mobile-header { border-bottom: 0; background: none; }
+.mobile-header .mobile-header__logo.white,
+.mobile-header.mobile-header--menu-opened .mobile-header__logo.green { display: none; }
+.mobile-header .mobile-header__logo.green,
+.mobile-header.mobile-header--menu-opened .mobile-header__logo.white { display: block; }
+.mobile-header .icon-bar { background-color: var(--dark-green); }
+.mobile-header .right-content { padding-right: 0; }
+.sidenav__menu-group > a { text-decoration: none; }
+.mobile-header.mobile-header--menu-opened .icon-bar { background-color: var(--white); }
+
+/* ---------- desktop header on this template: white, green logo + links, nav wraps ---------- */
+@media (min-width: 1024px) {
+  .site-header { background: none; background-color: var(--white); }
+  /* logo-alt at 167px shrinks to 165.64px beside the hedright row (flex shrink on live) */
+  .site-header .logo { width: 165.64px; margin-left: 0; }
+  .site-header .logo img { width: 100%; }
+  .topmenu li a, .navbar-collapse .nav li a { color: var(--dark-green); }
+  .site-header .navrow { justify-content: space-around; }
+  .site-header .navbar-collapse { flex: 0 1 auto; min-width: 0; text-align: right; }
+  .site-header .nav { flex-wrap: wrap; }
+  .site-header .nav > li { height: 67px; }
+  .site-header .get-cta { flex: 0 0 auto; }
+  /* Mulish sets "SIGN UP" ~1 px wider than Azo Sans: keep the live single line in the 62 px content box */
+  .get-cta a { white-space: nowrap; }
+}
+
+/* footer on this template: important-safety-information.css ≥1024 padding-inline 2.15rem; logo capped at 175px */
+@media (min-width: 992px) {
+  .hpp-dtc-footer .alexion-logo { max-width: 175px; }
+}
+@media (min-width: 1024px) {
+  .hpp-dtc-footer__content { padding: 0 2.15rem; }
+}
+
+/* side rail: styles_main.css ≥992 height 36.6rem (the home's 548px comes from anniversary.css) */
+@media (min-width: 1366px) {
+  .hpp-dtc-m-sidebar { height: 366px; }
+}
+
+/* ---------- page body: section[data-fullwidth] > div > .l-grid > .l-row > .l-col-12 ---------- */
+.isi-page__inner { position: relative; z-index: 1; padding-top: 140px; }
+.l-grid { width: 100%; min-width: 320px; max-width: 1200px; margin: 0 auto; padding: 0 30px; }
+.l-row { position: relative; margin: 0 -10px; }
+.l-col { position: relative; float: left; min-height: 1px; padding: 0 10px; }
+.l-col-12 { width: 100%; }
+.l-grid::before, .l-grid::after, .l-row::before, .l-row::after { content: " "; display: table; }
+.l-grid::after, .l-row::after { clear: both; }
+
+.isi-body { margin-bottom: 6rem; color: var(--text); }
+/* [data-module] margin-top calc(6rem + .25vw); .isi-header (styles_core) white 18px/1.1 Azo 600 */
+.isi-page .isi-header {
+  position: relative;
+  display: flow-root;
+  max-width: 1200px;
+  margin: calc(6rem + .25vw) -20px 0 0;
+  padding: 0 30px 0 0;
+  color: var(--white);
+  font-family: "Azo Sans", "Mulish Azo", arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
+}
+.isi-page .isi-header h2 {
+  position: relative;
+  margin: 0 0 40px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: calc(41px + 4 * ((100vw - 320px) / 880));
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.isi-page .isi-block { margin-bottom: 1em; }
+.isi-page p {
+  font-family: var(--font-body);
+  font-size: calc(16px + 2 * ((100vw - 320px) / 880));
+  font-weight: 400;
+  line-height: 1.65;
+}
+.isi-page strong { font-weight: 700; }
+.isi-page .isi-body ul { font-family: var(--font-body); font-size: 18px; line-height: 22px; }
+/* the rounded list's inline style: columns: 2; list-style: circle; padding: 0 0 0 60px */
+.isi-page .isi__list--rounded { padding: 0 0 0 60px; columns: 2; list-style: circle; }
+.isi-page .isi__list--rounded li { display: list-item; }
+/* .isi-graph (styles_core): 18px / 1.5, custom bullet; inline style margin-top: 0 */
+.isi-page ul.isi-graph { margin-top: 0; padding: 0 0 0 20px; font-size: 16px; line-height: 1.5; list-style: none; }
+.isi-page ul.isi-graph > li { position: relative; padding: 0 0 0 15px; }
+.isi-page ul.isi-graph > li::before { content: "\2022"; position: absolute; top: 0; left: 0; font-size: 16px; }
+.isi-page .isi-indication { margin-top: 20px; }
+
+@media (min-width: 768px) {
+  .l-grid { padding: 0 60px; }
+  .l-row { margin: 0 -20px; }
+  .l-col { padding: 0 20px; }
+  .isi-page .isi-header { margin-right: 0; padding-right: 60px; font-size: 18px; line-height: 1.1; }
+}
+
+@media (min-width: 1024px) {
+  .l-grid { padding: 0 20px; }
+  .isi-page .isi-header { padding-right: 20px; }
+  .isi-page ul.isi-graph { font-size: 18px; }
+  .isi-page .isi-indication { margin-top: 15px; }
+}
+
+@media (min-width: 1200px) {
+  .isi-page .isi-header h2 { font-size: 45px; }
+  .isi-page p { font-size: 18px; }
+}

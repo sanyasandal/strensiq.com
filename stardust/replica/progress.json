@@ -1,9 +1,187 @@
 {
   "_provenance": {
     "writtenBy": "stardust:replica",
-    "writtenAt": "2026-12-07T11:45:26.269Z"
+    "writtenAt": "2026-12-07T13:24:24.762Z"
   },
   "types": {
+    "404": {
+      "pageType": "unique",
+      "archetype": "404",
+      "url": "https://strensiq.com/404",
+      "track": "page-404",
+      "prototype": "stardust/prototypes/404-proposed.html",
+      "css": "stardust/prototypes/404.css",
+      "liveHttpStatus": {
+        "/404": 200,
+        "/<any missing path>": 404,
+        "note": "/404 itself answers 200 (soft-404 page); a real missing URL answers 404 with a byte-identical body. Source <title> 'STRENSIQ® (asfotase alfa) | About the Disease' kept verbatim. Delivered as EDS 404.html."
+      },
+      "contentRoot": "div:has(> section.pushdown)",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "rounds": [
+            "iter1 --full",
+            "iter2 --full",
+            "motion1 --full (post-motion confirmation)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (font substitution)",
+            "pixelPct": 8.23,
+            "heightDelta": -26,
+            "clipped": 0,
+            "overflow": 0,
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content+visual",
+              "flag": "🟠 FONT FORK / FONT MISMATCH (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+              "why": "licensed Adobe Fonts kit substituted with the canon's metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL ×3 (ISI tray div, ISI expand button, header nav)",
+              "why": "canon chrome markup — role parity allows improved semantics; advisory only",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 140–3944 (ISI)",
+              "pct": null,
+              "heightPx": 26,
+              "cause": "font substitution: three canon ISI list items in the 254 px column wrap −1/+1/+1 lines (identical to index); pushdown matches Δh 0",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "band": "y 500–4000 (8–12.4 % per band)",
+              "pct": 12.4,
+              "cause": "glyph texture of the dense ISI copy (Mulish vs Azo Sans) plus the +26 px offset below the wrapped items",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "ISI tray off-screen (inline head style .isi-sticky.isi-fullHome {bottom:-40vh}) and --hidden once the in-page ISI is in view",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js tray state machine (--hidden / --full + u-lockPage); the 404-only inline rule ported verbatim in 404.css"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "rounds": [
+            "iter1 --full",
+            "iter2 --full",
+            "iter3 --full",
+            "motion1 --full (post-motion confirmation)"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (font substitution)",
+            "pixelPct": 6.01,
+            "heightDelta": 26,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS at 2560 (0/3 rows failed)",
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content+visual",
+              "flag": "🟠 FONT FORK / FONT MISMATCH (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+              "why": "licensed Adobe Fonts kit substituted with the canon's metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL ×3 (ISI tray div, ISI expand button, header nav)",
+              "why": "canon chrome markup — role parity allows improved semantics; advisory only",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 247–1902 (ISI)",
+              "pct": null,
+              "heightPx": -26,
+              "cause": "font substitution: the canon ISI wraps one paragraph 3 vs 4 lines on Mulish vs Azo Sans at 1109 px (identical to index); every section above matches Δh 0 (anchor: pushdown 0/247 = 0/247)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "band": "y 0–132 (header crop)",
+              "pct": 3.66,
+              "cause": "glyph antialiasing / per-label width of Mulish vs Azo Sans (texture thick on glyph edges; all boxes Δ ≤ 2 px by measure.mjs)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "band": "y 1500–2000 (9.5 %)",
+              "pct": 9.5,
+              "cause": "ISI text texture + 26 px offset of the footer below the wrapped paragraph",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "ISI tray off-screen (inline head style .isi-sticky.isi-fullHome {bottom:-40vh}) and --hidden once the in-page ISI is in view",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js tray state machine (--hidden / --full + u-lockPage); the 404-only inline rule ported verbatim in 404.css"
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "body": "canon (azo-sans-web / Azo Sans → Mulish Azo)",
+        "display": "canon (unused on this page)",
+        "added": []
+      },
+      "portations": [
+        {
+          "what": "the page's inline <head> style `.isi-header {z-index: initial;}.isi-sticky.isi-fullHome {bottom: -40vh;}`",
+          "why": "page-level source rule that keeps the ISI tray permanently below the viewport on /404",
+          "scope": "404.css (+ isi-fullHome class on the tray)"
+        }
+      ],
+      "pageOverrides": "404.css carries the chrome fixes filed as canon requests 1–5 (nav nowrap + 65 px inline labels, dropdown right-anchor, get-cta nowrap, cyan HCP chevron, non-anniversary mobile header bg/padding) and the mobile logo width=167 markup fix",
+      "canonRequests": 5,
+      "dynamic": {
+        "built": [
+          "HOMEPAGE CTA (/Strensiq-Home, verbatim href)",
+          "chrome behaviours via canon.js"
+        ],
+        "blocked": []
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/404.json, 404-360.json (build: 404-build.json, 404-360-build.json)",
+        "implemented": [
+          "HOMEPAGE .btn hover: transparent/#00a8e1 → #005d55/#fff, transition all .3s ease-out (404.css)",
+          "desktop sub-nav hover (canon)",
+          "Sign Up/Events hover (canon)",
+          "side-rail icon hover (canon)",
+          "mobile header --hidden/--visible morph, menu toggle, floating sub-nav (canon.js)",
+          "ISI tray --hidden / --full + u-lockPage (canon.js)"
+        ],
+        "dead": [
+          "li.hasSubNav `bottom`/background 0 s transitions (zero-duration, no visible motion)",
+          "outline-width .5 s transitions on links (focus-ring property, outline style none — invisible)",
+          "Bootstrap collapse/collapsing/show on the desktop navbar-collapse at 360 (element display:none below 1024)",
+          "isi-sticky--hidden mutation: build adds it at load via IntersectionObserver, live on first scroll; tray is off-screen (bottom:-40vh) in both states",
+          "footer quick-links hover (no diff on live)"
+        ],
+        "compare": "1440: 12 parity, 3 missing (all dead above), 0 extra; 360: 13 parity, 5 missing (dead above), 1 extra (header scroll-morph 0 px), 2 advisory"
+      },
+      "approvedBy": null
+    },
     "index": {
       "pageType": "landing",
       "archetype": "index",
@@ -130,6 +308,1108 @@
           "bootstrap collapse/show on the hidden desktop .navbar-collapse at <1024 (non-visual)",
           ".hpp-dtc-lets-connect_results (all rows d-none; JS commented out) — kept hidden for content parity"
         ]
+      }
+    },
+    "what-is-hpp": {
+      "pageType": "article",
+      "archetype": "what-is-hpp",
+      "url": "https://strensiq.com/what-is-hpp",
+      "track": "fanout",
+      "prototype": "stardust/prototypes/what-is-hpp-proposed.html",
+      "contentRoot": "div:has(> #hppandalp)",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "confirmationRound": "confirm (clip-edge fix)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "16 advisory (font substitution)",
+            "pixelPct": 11.2,
+            "heightDelta": -8,
+            "clipped": 0,
+            "overflow": 0,
+            "chromeCrop": {
+              "header": 3.17,
+              "footer": 2.95
+            },
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish; Druk → League Gothic; cubano → Lilita One; A750-Sans → Public Sans)",
+              "why": "licensed faces substituted with metric-matched OFL faces, brand family first",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "16 × FONT MISMATCH headings",
+              "why": "same licensed-font substitution",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 10000–11000 (video band) and 13000–14000 (patient support → resources → ISI start)",
+              "pct": [
+                38.7,
+                16.5,
+                33.7,
+                20.1
+              ],
+              "cause": "offset contamination (−34 px) from three substitute-font wraps above: hero h3 min-content (League Gothic at size-adjust 102 % is +5 px on HYPOPHOSPHATASIA → hero p 4 lines vs 5, −26), diagnose h3 6 lines vs 5 (+32), conditions 'Rickets…' one line fewer on Mulish (−40). Content aligns when shifted. Re-declaring League Gothic at 100 % reproduces live hero 721 / diagnose 1342 exactly (canon request what-is-hpp #6).",
+              "flaggedFor": "user (canon)",
+              "permanent": false
+            },
+            {
+              "band": "ISI",
+              "heightPx": 26,
+              "cause": "canon ISI wrap residual shared with home",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header/footer",
+              "pct": [
+                3.17,
+                2.95
+              ],
+              "cause": "glyph texture of the substituted faces; header parity quiet after page fixes",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "page sub-nav active link: live shows SPECIALISTS WHO CAN HELP active after the capture settle (in-view enter at the middle line); build capture starts at the server state (HPP AND ALP)",
+              "where": "pagesubnav",
+              "restoreAtDelivery": "in-view active-link state machine ported in what-is-hpp.js (100 ms leading+trailing throttle)"
+            },
+            {
+              "what": "live overflow: skeleton modal × legend (right:-85%) reaches x 1495 at 1440 and the hero row is 371 px at 360; the source clips both with html{overflow-y:scroll} + body{overflow-x:hidden} (lifted; build scrollWidth = viewport)",
+              "where": "skeletonarea, hero",
+              "restoreAtDelivery": null
+            },
+            {
+              "what": "ISI tray collapsed at the viewport bottom in chunk 1",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon tray hide/expand"
+            },
+            {
+              "what": "Wistia popover closed (static link)",
+              "where": "video band",
+              "restoreAtDelivery": "click opens the media 1ydl2nws1m popover (overlay rgba(0,0,0,.5), 1280×720 player, × close, Esc)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "confirmationRound": "confirm (after a chrome-crop finding: desktop nav wrapping on the substitute font)",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "16 advisory (font substitution)",
+            "pixelPct": 3.03,
+            "heightDelta": -26,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS (2560, 0/14 rows failed)",
+            "chromeCrop": {
+              "header": 5.15,
+              "footer": 1.88
+            },
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish; Druk → League Gothic; cubano → Lilita One; A750-Sans → Public Sans)",
+              "why": "licensed faces substituted with metric-matched OFL faces, brand family first",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "16 × FONT MISMATCH headings",
+              "why": "same licensed-font substitution",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 8268–9778 (ISI)",
+              "heightPx": -26,
+              "cause": "canon font residual shared with home: one ISI paragraph wraps one line fewer on Mulish",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header",
+              "pct": 5.15,
+              "cause": "glyph texture of the substituted body face in nav/top-menu text (geometry matches after the nowrap guard)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "page sub-nav active link: live shows SPECIALISTS WHO CAN HELP active after the capture settle (in-view enter at the middle line); build capture starts at the server state (HPP AND ALP)",
+              "where": "pagesubnav",
+              "restoreAtDelivery": "in-view active-link state machine ported in what-is-hpp.js (100 ms leading+trailing throttle)"
+            },
+            {
+              "what": "live overflow: skeleton modal × legend (right:-85%) reaches x 1495 at 1440 and the hero row is 371 px at 360; the source clips both with html{overflow-y:scroll} + body{overflow-x:hidden} (lifted; build scrollWidth = viewport)",
+              "where": "skeletonarea, hero",
+              "restoreAtDelivery": null
+            },
+            {
+              "what": "ISI tray collapsed at the viewport bottom in chunk 1",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon tray hide/expand"
+            },
+            {
+              "what": "Wistia popover closed (static link)",
+              "where": "video band",
+              "restoreAtDelivery": "click opens the media 1ydl2nws1m popover (overlay rgba(0,0,0,.5), 1280×720 player, × close, Esc)"
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "body": "canon Mulish Azo",
+        "display": "canon League Gothic Druk (102 %; 100 % requested)",
+        "cubano": "Lilita One as 'Lilita Cubano' (uppercase width ratio 1.002)",
+        "A750-Sans": "Public Sans 700 as 'Public Sans A750' (ratio 1.030, size-adjust 97.1 %)"
+      },
+      "portations": [
+        {
+          "what": "Wistia popover replaced by an on-click overlay + fast.wistia.net iframe (same media id)",
+          "why": "E-v1.js on a non-strensiq origin falls back to an inline iframe that replaces the link content (content lost)",
+          "scope": ".live-with-confidence-hero .video-link-container"
+        },
+        {
+          "what": "page CSS lifted from the used-rule cascade (global → core → main → what-is-hpp.css → css_main) under @scope (.page-content) to (.isi)",
+          "why": "bootstrap .container/.col cascade on mixed-class elements is order-sensitive",
+          "scope": "main root"
+        }
+      ],
+      "chromeCompensations": [
+        "non-anniversary mobile header (transparent fade, no border, right gutter 0)",
+        "mobile logo width 102px",
+        "ISI tray header z-index 111",
+        "desktop nav nowrap",
+        "nav .activeli underline",
+        "floating sub-nav a.active colour",
+        "html/body overflow clip"
+      ],
+      "dynamics": {
+        "built": [
+          "skeleton hotspots (#12)",
+          "page sub-nav jump links + mobile 'Jump to' list + animated scroll (#11)",
+          "desktop sticky sub-nav .scrolled",
+          "floating sub-nav via .subnav-intersected",
+          "Wistia popover (#13, iframe portation)"
+        ],
+        "blocked": []
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/what-is-hpp.json, what-is-hpp-360.json (+ -build)",
+        "compare": "1440: 15 parity, 2 missing (border-top-color / outline-width incidental transitions, rules added after); 360: 17 parity, 1 missing, 3 advisory",
+        "implemented": [
+          "skeleton .active scrim/modal (opacity .3s)",
+          "sub-nav in-view .active + floating menu mirror",
+          "sticky .scrolled ≥1024",
+          "floating-subnav--opened <1024",
+          "video-btn hover scale(1.2) .3s",
+          "CTA / cta__white / sub-nav link / callout hovers",
+          "Wistia popover on click"
+        ],
+        "dead": [
+          "jumpbtn hover",
+          "video-link-container hover (container itself)",
+          "header scroll-morph on desktop"
+        ]
+      }
+    },
+    "what-is-strensiq-how-strensiq-works": {
+      "pageType": "program",
+      "archetype": "what-is-strensiq-how-strensiq-works",
+      "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+      "track": "fanout",
+      "prototype": "stardust/prototypes/what-is-strensiq-how-strensiq-works-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/what-is-strensiq-how-strensiq-works.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/what-is-strensiq-how-strensiq-works.js"
+      ],
+      "contentRoot": "div[role=main]",
+      "modules": [
+        "hero-split (section.hpp-dtc-m-hero.internal-hero.how-sq-helps[data-module=HeroModule])",
+        "page-subnav (section.pagesubnav[data-module=PageSubnav])",
+        "section-heading + two-up (#howhealthybonesareformed .twoup[data-module=FullStack])",
+        "iq-callout ×2 (section.iq[data-module=CalloutBlock])",
+        "centred stacks (#howstrensiqworksinthebody.grey, CenteredFullStack ×2)",
+        "video-promo-band (section.rwm-hero, Wistia)",
+        "patient-support-promo (section.hpp-dtc-m-hpp-patient-support)",
+        "next-step band (div.looking-for-strensiq)"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "rounds": [
+            "iter1 --full 17.75% Δh 305",
+            "iter2 4.77% Δh 0",
+            "iter3 --full 11.33% Δh −72 (Wistia experiment, reverted)",
+            "motion1 --full 4.54% Δh 0"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "8 advisory (font substitution)",
+            "pixelPct": 4.54,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "cap": "PASS",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish Azo; cubano → Lilita Cubano; Druk → League Gothic Druk)",
+              "why": "licensed faces substituted with metric-matched OFL faces, brand family first (recreation-procedure § Fonts policy)",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "8 advisory FONT MISMATCH (headings want druk-bold / Druk Web / azo-sans-web)",
+              "why": "same licensed-font substitution",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 advisory EXTRA ARIA-LABEL ×3 (ISI tray, ISI toggle, header nav) + ICON MOVED jump-btn",
+              "why": "canon chrome semantics (look-neutral, not counted by the tiers); jump-btn pairs by order on the same anchor"
+            },
+            {
+              "probe": "clip",
+              "flag": "patient-support h2 content area (League Gothic ascent/descent) overhung the overflow:hidden box by 3 px",
+              "why": "clip edge raised 4 px (padding-top 4px / margin-top −4px on __content < 768; no box moves) — substitute-metric compensation, remove when the licensed Druk face is used"
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header band (0–132)",
+              "pct": 3.17,
+              "cause": "canon mobile header: logo/labels font widths (Mulish), mixed texture",
+              "flaggedFor": "canon"
+            },
+            {
+              "region": "footer band",
+              "pct": 2.95,
+              "cause": "canon footer glyph widths (Mulish vs Azo Sans), thick texture from link-row shifts — canon residual shared with index",
+              "flaggedFor": "canon"
+            },
+            {
+              "probe": "motion",
+              "cause": "outline-width focus-ring transitions (8 live, 0 build) — invisible, not implemented",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Wistia popover video (media ob77y2e82u) on the REPLACE WHAT’S MISSING promo: live click opens the Wistia popover overlay and plays (wistia-click probe: overlay 1440×7468, video t 0→1.11 s); the prototype renders the CTA as the live t=0 DOM (div.wistia_click_to_play) but does not open the popover — the same-src E-v1.js embed is domain-restricted and on localhost replaces the CTA with an iframe fallback (iter3 regression, reverted)",
+              "where": "section.rwm-hero .video-link-container",
+              "restoreAtDelivery": "Wistia popover embed on the production origin: <div class=\"video-link-container wistia_embed wistia_async_ob77y2e82u popover=true resumable=false popoverContent=link\"> + fast.wistia.com/assets/external/E-v1.js (EDS: widget, no authored content beyond the CTA copy)"
+            },
+            {
+              "what": "ISI tray shown collapsed at the viewport bottom in chunk 1 (covers the subnav, so the scroll-spy active link is not visible in the capture)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js: tray hides at the in-page ISI header; +/- expands"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "rounds": [
+            "iter1 --full 12.58% Δh 207",
+            "iter2 3.40% Δh 26",
+            "iter3 --full 3.84% Δh 26 (Wistia experiment, reverted)",
+            "motion1 --full 3.19% Δh 26"
+          ],
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "8 advisory (font substitution)",
+            "pixelPct": 3.19,
+            "heightDelta": 26,
+            "clipped": 0,
+            "overflow": 0,
+            "cap": "PASS",
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web/Azo Sans → Mulish Azo; cubano → Lilita Cubano; Druk → League Gothic Druk)",
+              "why": "licensed faces substituted with metric-matched OFL faces, brand family first (recreation-procedure § Fonts policy)",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "8 advisory FONT MISMATCH (headings want druk-bold / Druk Web / azo-sans-web)",
+              "why": "same licensed-font substitution",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 advisory EXTRA ARIA-LABEL ×3 (ISI tray, ISI toggle, header nav) + ICON MOVED jump-btn",
+              "why": "canon chrome semantics (look-neutral, not counted by the tiers); jump-btn pairs by order on the same anchor"
+            },
+            {
+              "probe": "cap",
+              "flag": "cap-probe PASS at 2560 (0 of 13 rows failed)",
+              "evidence": "stardust/replica/gates/what-is-strensiq-how-strensiq-works-2560/cap-iter.json"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 5617–7101 (in-page ISI)",
+              "pct": null,
+              "heightPx": -26,
+              "cause": "font substitution: ISI paragraph 'The most common side effects…' wraps 3 lines on Mulish vs 4 on Azo Sans (identical to the home residual; canon markup/CSS). Every section above the ISI is Δy 0 / Δh 0 (anchor probe)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header band (0–128)",
+              "pct": 5.32,
+              "cause": "canon chrome: top-menu labels sit Δx +7…+11 px (Mulish wider than Azo Sans, right-aligned row) over the hero photo — thick texture is the photo under the transparent bar; no chrome-parity text pairs at 1440 (header 0/0)",
+              "flaggedFor": "canon"
+            },
+            {
+              "region": "footer band",
+              "pct": 1.88,
+              "cause": "passes (≤ 2 %); chrome-parity 'Contact Us' Δx −3 / 'Cookie Policy' Δx −4 Δw −2 = canon font residual (same as index)",
+              "flaggedFor": "canon"
+            },
+            {
+              "probe": "motion",
+              "cause": "outline-width transitions on probed links (9 events live, 0 build) — focus-ring style change after pointer pokes, invisible; not implemented",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Wistia popover video (media ob77y2e82u) on the REPLACE WHAT’S MISSING promo: live click opens the Wistia popover overlay and plays (wistia-click probe: overlay 1440×7468, video t 0→1.11 s); the prototype renders the CTA as the live t=0 DOM (div.wistia_click_to_play) but does not open the popover — the same-src E-v1.js embed is domain-restricted and on localhost replaces the CTA with an iframe fallback (iter3 regression, reverted)",
+              "where": "section.rwm-hero .video-link-container",
+              "restoreAtDelivery": "Wistia popover embed on the production origin: <div class=\"video-link-container wistia_embed wistia_async_ob77y2e82u popover=true resumable=false popoverContent=link\"> + fast.wistia.com/assets/external/E-v1.js (EDS: widget, no authored content beyond the CTA copy)"
+            },
+            {
+              "what": "ISI tray shown collapsed at the viewport bottom in chunk 1 (covers the subnav, so the scroll-spy active link is not visible in the capture)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js: tray hides at the in-page ISI header; +/- expands"
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "body": "azo-sans-web / Azo Sans → Mulish Azo (canon)",
+        "display": "druk-bold / Druk Web / Druk-bold → League Gothic Druk (canon)",
+        "cubano": "cubano / Cubano → \"Lilita Cubano\" (Lilita One OFL, assets/fonts/lilita-one-latin.woff2; quote-string width ratio 1.011 → size-adjust 98.9 %, ascent/descent 101.1/20.2 %)",
+        "a750": "A750-Sans (Jump to, < 1024) → \"Public Sans A750\" (Public Sans 700 OFL, assets/fonts/public-sans-700-latin.woff2; ratio 1.023 → size-adjust 97.7 %)"
+      },
+      "assets": {
+        "added": [
+          "Header_Img_How_STRENSIQ_Works_1920.jpg",
+          "Header_Img_How_STRENSIQ_Works_375.jpg",
+          "Header_Img_How_STRENSIQ_Works_tablet.jpg",
+          "jump-btn.svg",
+          "ALP-Helps-Form-Healthy-Bones.svg",
+          "icon_iq.svg",
+          "missing-alkaline-phosphate-alp.svg",
+          "strensiq-replaces-the-alp.svg",
+          "strensiq-free-phosphate.svg",
+          "Calcium-and-phosphate-workB.png (the source .svg URL serves PNG bytes)",
+          "replace-whats-hero-bg.png",
+          "strensiq-helps-chart.svg",
+          "strensiq-helps-chart-mobile.svg",
+          "patient-support-manager.png",
+          "one-source-logo.png",
+          "strensiq-logo.png"
+        ],
+        "fonts": [
+          "lilita-one-latin.woff2",
+          "public-sans-700-latin.woff2"
+        ]
+      },
+      "portations": [],
+      "dynamicFeatures": [
+        {
+          "feature": "Wistia popover video (ob77y2e82u)",
+          "status": "UI rebuilt (CTA, play disc + hover), playback blocked on the prototype origin (domain-restricted embed) — restoreAtDelivery"
+        },
+        {
+          "feature": "forms",
+          "status": "none on this page"
+        }
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/what-is-strensiq-how-strensiq-works.json, -360.json (+ -build.json, -360-build.json); motion-compare 1440: 11 parity / 1 missing (outline-width) / 0 extra; 360: 14 parity / 1 missing / 1 extra (header 0 px, canon)",
+        "implemented": [
+          "scroll-spy .active on subnav + floating sub-nav links (in-view half-window offset → IntersectionObserver rootMargin −50%)",
+          "sticky subnav ≥ 1024: .pagesubnavstickpoint.scrolled from subnav top + 60 px to the in-page ISI header, display:none past it (core.bundle 'Sticky Header Nav')",
+          "subnav min-height pinned < 1024 (inline, as live)",
+          "side rail height = first .hero-box outerHeight (scripts/main.js resizeFloatingMenu)",
+          "CTA hovers: patient-support .cta (#005d55 fill / white) and .cta__white (white fill / #005d55), 500 ms",
+          "video play disc hover scale(1.2) 300 ms",
+          "subnav a.active::after border-top-color transition 300 ms",
+          "canon chrome reused: mobile header morph, floating sub-nav, ISI tray hide, exit modal"
+        ],
+        "dead": [
+          "subnav link / jump button / tel link / video container hover (no measured diff)",
+          "desktop header scroll-morph (static on live)",
+          "Wistia popover: fired on live, blocked on the prototype origin (captureState)"
+        ]
+      },
+      "canonRequests": "stardust/replica/canon-requests.md § what-is-strensiq-how-strensiq-works (9 items)"
+    },
+    "getting-started-on-strensiq-strensiq-videos": {
+      "pageType": "listing",
+      "archetype": "getting-started-on-strensiq-strensiq-videos",
+      "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+      "prototype": "stardust/prototypes/getting-started-on-strensiq-strensiq-videos-proposed.html",
+      "files": [
+        "stardust/prototypes/getting-started-on-strensiq-strensiq-videos.css",
+        "stardust/prototypes/getting-started-on-strensiq-strensiq-videos.js"
+      ],
+      "contentRoot": "div:has(> #patient-stories)",
+      "regime": "prototype",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "confirmationRound": "final (--full) — after iter3 failed the hard overflow assert (scrollWidth 552, from the mirrored stray script text). That fix plus the glyph-level metric faces (®/™/—/’) were confirmed in one round",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "5 advisory (FONT MISMATCH on substituted headings)",
+            "pixelPct": 4.25,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS",
+            "pass": true
+          },
+          "chromeCrop": {
+            "header": {
+              "pct": 3.17,
+              "pass": false
+            },
+            "footer": {
+              "pct": 2.95,
+              "pass": false
+            }
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK",
+              "why": "licensed faces substituted",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "FONT MISMATCH ×5 headings",
+              "why": "Druk → League Gothic Druk substitution",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header",
+              "pct": 3.17,
+              "cause": "chrome-parity is quiet (22/22 texts, 1/1 icons). The remaining difference is glyph rendering of the substituted face over the hero photo",
+              "flaggedFor": "user"
+            },
+            {
+              "region": "footer",
+              "pct": 2.95,
+              "cause": "canon footer: font-metric Δx −2 'Contact Us', Δw −3 'Cookie Policy' (same deltas on the home gate)",
+              "flaggedFor": "coordinator"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Wistia thumbnails static (cover-fit as E-v1 renders at 300px cards)",
+              "where": "video-grid",
+              "restoreAtDelivery": "as 1440"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "procedure": "manual per-breakpoint procedure (stitch-shot ×2 + pixel-compare + content-diff/visual-diff/chrome-parity/clip-probe as separate run-bg jobs). gate.sh could not run: the live page's sticky sub-nav (core.bundle.min.js: .pagesubnavstickpoint.scrolled → position:fixed / display:none past subnav top + 60) shortens the document by 70px once scrolled, and live stitch-shot exits 1 twice ('scroll stall at chunk target 6304px'). Both sides were stitched with --hide \"section.pagesubnav\"; the sub-nav band is out of the pixel number and covered by content-diff and measure.mjs (Δ ≤ 2px).",
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "0 red (advisory only)",
+            "pixelPct": 6.16,
+            "heightDelta": -2,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS",
+            "pass": true
+          },
+          "chromeCrop": {
+            "header": {
+              "pct": 6.25,
+              "pass": false
+            },
+            "footer": {
+              "pct": 1.95,
+              "pass": true
+            }
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (Azo Sans/azo-sans-web → Mulish Azo; Druk → League Gothic Druk)",
+              "why": "licensed faces substituted per fonts policy",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL ×15 'Play video: <title>' on the thumbnail buttons",
+              "why": "look-neutral accessible name on the role=button thumbnail (the live div has tabindex only); owner may drop it"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 4000–5500 (faqs, ISI)",
+              "pct": 20.8,
+              "heightPx": 28,
+              "cause": "font substitution: os-videos card 4's paragraph wraps 7 lines vs 6 on Azo at 355px (+28px). The bands below are offset by it until the ISI, which wraps 26px shorter (the home ISI residual), so the net is Δh −2",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header",
+              "pct": 6.25,
+              "cause": "canon desktop header: the top-menu row sits about 11px right of live and the nav row 2px low; the HCP chevron is white vs cyan. chrome-parity pairs 0 desktop-header texts (instrument blind spot), so it is unmeasured there. Inherited from canon.css → canon request",
+              "flaggedFor": "coordinator"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "sub-nav hidden in both stitched captures (--hide section.pagesubnav)",
+              "where": "page-subnav",
+              "restoreAtDelivery": "sticky .scrolled state, scroll-spy and smooth anchors ported in the page JS"
+            },
+            {
+              "what": "Wistia thumbnails static (harvested E-v1 renders, play mark baked in)",
+              "where": "video-grid",
+              "restoreAtDelivery": "popover lightbox around fast.wistia.net/embed/iframe/<id>; plays only once the delivery domain is on the Wistia account allowlist"
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "inherited": "canon Mulish Azo / League Gothic Druk",
+        "added": "per-glyph Mulish Azo faces (unicode-range) for ® ™ — ’ with measured size-adjust (400: 55.0/68.1/77.8/117.5 %, 700: 54.1/67.8/77.5/107.3 %). The canon face renders these 30–85 % wider than Azo"
+      },
+      "portations": [
+        {
+          "what": "PageSubnav scroll behaviour (sticky .scrolled, inView scroll-spy at ½ vh, 1000 ms swing anchor scroll −130/−56) and the .subnav-intersected floating-subnav flag",
+          "why": "JS-driven state, lifted from core.bundle.min.js and scripts/main.js",
+          "scope": "section.pagesubnav, .floating-subnav"
+        },
+        {
+          "what": "Wistia popover lightbox (overlay rgba(0,0,0,.5), 1280×720 at 1440, close ×)",
+          "why": "the account refuses non-allowlisted origins ('not authorized to be embedded here'), so E-v1 cannot render; Wistia's own iframe player is used and not re-implemented",
+          "scope": ".story__video, dialog.wistia-popover"
+        }
+      ],
+      "sourceDefectsMirrored": [
+        "stray text 'integrity=\"sha384-w1Q4…\" crossorigin=\"anonymous\">' after the footer (the server HTML closes its bootstrap@5.0.1 script tag early); clipped at the viewport edge as live does",
+        "empty <title> and meta description"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/getting-started-on-strensiq-strensiq-videos.json, -360.json (build: -build.json, -360-build.json)",
+        "implemented": [
+          "scroll-spy .active on sub-nav links",
+          "sticky .pagesubnavstickpoint.scrolled (>=1024)",
+          "anchor smooth scroll 1000 ms",
+          "floating sub-nav opens after the page sub-nav is passed (<1024)",
+          "card hover scale(1.02) .3s",
+          ".link hover #69be28 .2s ease-out",
+          "sub-nav link hover #d0d023 .3s",
+          "Wistia popover open/close",
+          "chrome via canon.js (mobile header morph, ISI tray)"
+        ],
+        "dead": [
+          "wistia_mouseover class (Wistia-internal, no measured visual change)",
+          "border-top-color / outline-width / background-color transitions (currentcolor on zero-width borders and focus outline; non-visual)",
+          "toggleHiddenText Read More (no .story__paragraph-hidden on the page)"
+        ],
+        "compare": "1440: 24 parity / 4 missing (all non-visual, above); 360: 24 parity / 1 missing (wistia_mouseover)"
+      }
+    },
+    "getting-started-on-strensiq-request-a-starter-kit": {
+      "pageType": "form",
+      "archetype": "getting-started-on-strensiq-request-a-starter-kit",
+      "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+      "track": "fanout",
+      "prototype": "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit-proposed.html",
+      "css": "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit.css",
+      "js": "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit.js",
+      "contentRoot": "div:has(> #whatsinside)",
+      "modules": [
+        "hero-split",
+        "page-subnav",
+        "pill-callout",
+        "video-promo-band",
+        "cta-band",
+        "sign-up-form"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "4 advisory (licensed-font fallback)",
+            "pixelPct": 5.58,
+            "heightDelta": -26,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS",
+            "chromeCrop": {
+              "header": 3.17,
+              "footer": 2.95
+            },
+            "pass": false
+          },
+          "rounds": {
+            "iter1": {
+              "pixelPct": 11.19,
+              "heightDelta": -4
+            },
+            "iter2": {
+              "pixelPct": 5.58,
+              "heightDelta": -26
+            },
+            "iter3": {
+              "pixelPct": 5.58,
+              "heightDelta": -26
+            },
+            "motion1": {
+              "pixelPct": 5.58,
+              "heightDelta": -26
+            }
+          },
+          "justified": [
+            {
+              "probe": "content+visual",
+              "flag": "🟠 FONT FORK / FONT MISMATCH ×4 (Druk Web, Azo Sans)",
+              "why": "licensed kits substituted with metric-matched OFL faces (canon: Mulish Azo, League Gothic Druk; page: Roboto A750 for A750-Sans); brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL ×4 (advisory)",
+              "why": "look-neutral a11y labels (modal close, ISI tray + toggle from canon, header nav)"
+            },
+            {
+              "probe": "clip/overflow",
+              "flag": "submit button 452 px wide at 360",
+              "why": "mirrors live: the input overflows its 280 px column and body{overflow-x:hidden} clips it exactly as on the source"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "in-page ISI",
+              "heightPx": 26,
+              "cause": "font substitution: `.isi-block > ul:nth-of-type(2)` takes one line more on Mulish (canon ISI markup/CSS, same on every page — canon request #10)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "footer",
+              "pct": 2.95,
+              "cause": "canon footer glyph widths (Contact Us Δx −2, Cookie Policy Δw −3); chrome-parity otherwise quiet",
+              "flaggedFor": "user"
+            },
+            {
+              "region": "header",
+              "pct": 3.17,
+              "cause": "canon mobile header glyph widths after the page-side fade/logo/padding fixes (chrome-parity quiet for the region)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "starter-kit item modal closed, no hotspot active",
+              "where": "#whatsinside",
+              "restoreAtDelivery": "click a hotspot → .boxActive + matching entry + modal/area .active (white 50 % veil); × closes (implemented in page JS)"
+            },
+            {
+              "what": "form at rest (no validation state)",
+              "where": "#howtorequest form",
+              "restoreAtDelivery": "empty submit → 4 × .form-control-invalid + .invalid-feedback shown, focus on the last invalid field, 18+ label .form-checkbox-invalid #dc3545; submission always blocked (regulated PII)"
+            },
+            {
+              "what": "ISI tray collapsed at the viewport bottom (first chunk)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js: hides at the in-page ISI, +/- expands"
+            },
+            {
+              "what": "Wistia popover video (nbtg3apoiz) not opened",
+              "where": ".tips-hero .video-link-container",
+              "restoreAtDelivery": null
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "5 advisory (licensed-font fallback)",
+            "pixelPct": 3.56,
+            "heightDelta": 26,
+            "clipped": 0,
+            "overflow": 0,
+            "capProbe": "PASS",
+            "chromeCrop": {
+              "header": 4.48,
+              "footer": 1.95
+            },
+            "pass": false
+          },
+          "rounds": {
+            "iter1": {
+              "pixelPct": 6.19,
+              "heightDelta": 30
+            },
+            "iter2": {
+              "pixelPct": 5.03,
+              "heightDelta": 30
+            },
+            "iter3": {
+              "pixelPct": 3.56,
+              "heightDelta": 26
+            },
+            "motion1": {
+              "pixelPct": 3.56,
+              "heightDelta": 26
+            }
+          },
+          "justified": [
+            {
+              "probe": "content+visual",
+              "flag": "🟠 FONT FORK / FONT MISMATCH ×4 (Druk Web, Azo Sans)",
+              "why": "licensed kits substituted with metric-matched OFL faces (canon: Mulish Azo, League Gothic Druk; page: Roboto A750 for A750-Sans); brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL ×4 (advisory)",
+              "why": "look-neutral a11y labels (modal close, ISI tray + toggle from canon, header nav)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "in-page ISI",
+              "heightPx": -26,
+              "cause": "font substitution: `.isi-block > :nth-child(6)` wraps 3 lines on Mulish vs 4 on Azo (canon ISI markup/CSS, same on every page — canon request #10)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "header",
+              "pct": 4.48,
+              "cause": "canon desktop header: Mulish vs Azo widths in the top menu (Δx +4), hero photo under the fade; page-side fixes applied for nav wrap/line-height/chevron (canon requests #1)",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "starter-kit item modal closed, no hotspot active",
+              "where": "#whatsinside",
+              "restoreAtDelivery": "click a hotspot → .boxActive + matching entry + modal/area .active (white 50 % veil); × closes (implemented in page JS)"
+            },
+            {
+              "what": "form at rest (no validation state)",
+              "where": "#howtorequest form",
+              "restoreAtDelivery": "empty submit → 4 × .form-control-invalid + .invalid-feedback shown, focus on the last invalid field, 18+ label .form-checkbox-invalid #dc3545; submission always blocked (regulated PII)"
+            },
+            {
+              "what": "ISI tray collapsed at the viewport bottom (first chunk)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "canon.js: hides at the in-page ISI, +/- expands"
+            },
+            {
+              "what": "Wistia popover video (nbtg3apoiz) not opened",
+              "where": ".tips-hero .video-link-container",
+              "restoreAtDelivery": null
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "body": "azo-sans-web / Azo Sans → Mulish Azo (canon)",
+        "display": "Druk → League Gothic Druk (canon)",
+        "a750": "A750-Sans (PageSubnav 'Jump to', < 1024) → Roboto A750 = Roboto 900 OFL, width ratio 0.974, size-adjust 102.7 % (assets/fonts/roboto-900-latin.woff2)"
+      },
+      "fontCompensation": [
+        {
+          "where": ".sc-form .title (>= 992)",
+          "what": "letter-spacing 1.95px (source 2px)",
+          "why": "League Gothic at canon size-adjust 102 % wraps the one-line title by 0.1 px; drop when canon goes 100 % (canon request #6)"
+        },
+        {
+          "where": "2nd hotspot column, 1st button (< 992)",
+          "what": "padding-right 1px",
+          "why": "restores the source's 3-line break 'PATIENT / EDUCATION EVENT / CARD' (Mulish fits 214.37 of 214.5 px)"
+        },
+        {
+          "where": ".sc-form .form-check label",
+          "what": "margin-bottom 2px (< 992) / 4px (>= 992)",
+          "why": "source line box carries the Azo strut below the inline-block label (opt-in 199 / age 70 px)"
+        }
+      ],
+      "portations": [
+        {
+          "what": "starter-kit hotspot positions + connector lengths",
+          "why": "absolute per-nth-child geometry lifted verbatim (styles_main L3586–3653 + L8727–8743)",
+          "scope": "#whatsinside"
+        }
+      ],
+      "chromeOverrides": "page CSS carries canon deltas (mobile header fade/logo/padding, nav nowrap + 65 px line + inline labels, HCP chevron, rail 413 px, ISI header z-index 111, html/body overflow, activeli underline, a:hover outline) — 10 canon requests filed",
+      "dynamics": {
+        "built": [
+          "starter-kit hotspot modal",
+          "page sub-nav sticky + scroll-spy (>= 1024)",
+          "floating sub-nav PageSubnav flag (< 1024)",
+          "form validation UI (empty-submit state)"
+        ],
+        "blocked": [
+          "Sitecore Experience Form #5 (regulated PII): UI rebuilt verbatim, data-submission=blocked, no action/endpoint, submit always prevented"
+        ],
+        "notBuilt": [
+          "Wistia popover (row #13, embed-passthrough) — click unobserved on live (ISI full tray intercepted the poke)",
+          "photoswipe tap-to-zoom (< 992) — not poked",
+          "form realtime input validation + checkbox green state — source inline JS only, unobservable without interacting with regulated fields"
+        ]
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/getting-started-on-strensiq-request-a-starter-kit.json, getting-started-on-strensiq-request-a-starter-kit-360.json, getting-started-on-strensiq-request-a-starter-kit-b.json (+ -build twins)",
+        "implemented": [
+          "sub-nav .scrolled fixed from sub-nav top + 60 px to in-page ISI (>= 1024)",
+          "sub-nav scroll-spy .active + link color .3s / ::after border-top-color .3s",
+          "floating sub-nav --opened via PageSubnav observer (< 1024)",
+          "starter-kit hotspot click → modal/veil (.3s) + × close",
+          "hotspot hover color #00a8e1 .2s ease-out",
+          "video-btn hover scale(1.2) .3s",
+          "form empty-submit invalid classes + focus box-shadow .15s",
+          "nav .activeli underline",
+          "a:hover outline-width (normalize)",
+          "canon: mobile header morph, ISI tray, nav dropdown, get-cta + rail hovers"
+        ],
+        "dead": [
+          "submit / cta__white / callout + instructions link hovers (no measured diff)",
+          "video popover open (poke intercepted — unobserved)",
+          "desktop header scroll-morph (static on both)"
+        ],
+        "compare": "1440: 24 parity 0 missing 0 extra; 360: 16 parity 0/0; -b: 13 parity 0/0",
+        "pixelAfterMotion": {
+          "360": 5.58,
+          "1440": 3.56
+        }
+      },
+      "evidence": {
+        "360": "stardust/replica/gates/getting-started-on-strensiq-request-a-starter-kit-360/verdict-iter3.json",
+        "1440": "stardust/replica/gates/getting-started-on-strensiq-request-a-starter-kit-1440/verdict-iter3.json",
+        "cap": "stardust/replica/gates/getting-started-on-strensiq-request-a-starter-kit-2560/cap-iter.json"
+      }
+    },
+    "important-safety-information": {
+      "pageType": "static",
+      "archetype": "important-safety-information",
+      "url": "https://strensiq.com/important-safety-information",
+      "track": "fanout",
+      "prototype": "stardust/prototypes/important-safety-information-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/important-safety-information.css"
+      ],
+      "js": [
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/important-safety-information.js"
+      ],
+      "contentRoot": "div[role=main]",
+      "notes": [
+        "live renders NO sticky ISI tray and NO in-page #ISI block on this page (DOM has neither) — mirrored: none",
+        "canon .isi .isi-block > :nth-child margins do not apply (no .isi ancestor); re-measured: block children carry 0 margins, spacing comes from the authored <br> lines between them (kept), .isi-block margin-bottom 1em, .isi-indication margin-top 15/20 px",
+        "<title> kept verbatim from source",
+        "regulatory copy verbatim from the rendered DOM (bold runs, both links, rounded 2-column list + .isi-graph lists incl. their trailing <br>, mobile-only <br>s); parser-artifact empty <p></p> dropped (0 px)"
+      ],
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (h2 font mismatch — substitution)",
+            "pixelPct": 6.04,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "chromeParity": "2 header + 2 footer font deltas",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content/visual",
+              "flag": "🟠 FONT MISMATCH h2 (druk-bold → League Gothic Druk); Azo Sans → Mulish Azo",
+              "why": "licensed faces substituted per canon fonts policy; brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\" (advisory)",
+              "why": "inherited canon chrome markup, same as index",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header cookie bar",
+              "pct": null,
+              "cause": "font substitution: \"cookie policy\" Δw −2 px, \"×\" glyph box 33 vs 30 px",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "footer",
+              "pct": null,
+              "cause": "font substitution: \"Contact Us\" Δx −2 px, \"Cookie Policy\" Δw −3 px (same as index)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "body",
+              "pct": 6.04,
+              "cause": "uniform glyph-raster differences (font substitution); bands 5.6–8.5 %, none hot",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "cookie-disclaimer bar shown (fresh visit, no cookieDisclaimer cookie) — as captured on live",
+              "where": "both headers",
+              "restoreAtDelivery": "bar dismisses on × ([data-cookie]) and stays hidden via cookieDisclaimer=true cookie; [role=main] margin-top = first bar height (important-safety-information.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "1 advisory (h2 font mismatch — substitution)",
+            "pixelPct": 4.22,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": 0,
+            "chromeParity": "2 footer font deltas",
+            "pass": true
+          },
+          "justified": [
+            {
+              "probe": "content/visual",
+              "flag": "🟠 FONT MISMATCH h2 (druk-bold → League Gothic Druk); Azo Sans → Mulish Azo",
+              "why": "licensed faces substituted per canon fonts policy; brand family first in every stack",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\" (advisory)",
+              "why": "inherited canon chrome markup, same as index",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "region": "header top menu",
+              "pct": null,
+              "cause": "canon lacks the .hcp-site .fa chevron styles (padding-left 7px, 16px, cyan, top 2px): five top-menu links sit Δx +7…+10 px; canon request co-signed (/404 #4)",
+              "flaggedFor": "canon",
+              "permanent": false
+            },
+            {
+              "region": "footer",
+              "pct": null,
+              "cause": "font substitution: \"Contact Us\" Δx −3 px, \"Cookie Policy\" Δw −2 px (same as index)",
+              "flaggedFor": "user",
+              "permanent": true
+            },
+            {
+              "region": "body",
+              "pct": 4.22,
+              "cause": "uniform glyph-raster differences (Mulish/League Gothic vs Azo/Druk); no band > 6 %; h2 renders ~40 px wider on League Gothic",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "cookie-disclaimer bar shown (fresh visit, no cookieDisclaimer cookie) — as captured on live",
+              "where": "both headers",
+              "restoreAtDelivery": "bar dismisses on × ([data-cookie]) and stays hidden via cookieDisclaimer=true cookie; [role=main] margin-top = first bar height (important-safety-information.js)"
+            }
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 4 rows failed (gates/important-safety-information-2560/cap-iter.json)",
+      "anchors": "1440: live section[0] [0,1811] + footer [1811,416] = build — identical",
+      "fontSubstitution": {
+        "body": "inherited canon (Azo Sans → Mulish Azo)",
+        "display": "inherited canon (Druk → League Gothic Druk)",
+        "added": "none"
+      },
+      "portations": [
+        {
+          "what": "cookie-disclaimer show/hide + [role=main] margin-top (scripts/main.js \"Cookie Code\")",
+          "why": "initial state requires computing (margin = first bar height) and the × control must work",
+          "scope": ".cookie-disclaimer, [role=main]"
+        }
+      ],
+      "assets": [
+        "assets/media/logo-alt.png (live logo-alt.svg is a PNG 572×281; rehosted from stardust/current/assets/media/logo-alt-32187f24.svg)"
+      ],
+      "dynamic": {
+        "forms": "none on this page",
+        "cookieBar": "built (show/dismiss/cookie)",
+        "exitModal": "canon (external https links)"
+      },
+      "motion": {
+        "observed": "stardust/replica/motion/important-safety-information.json, important-safety-information-360.json (+ -build / -360-build)",
+        "implemented": [
+          "canon: mobile header --hidden/--visible morph, menu toggle + sidenav, desktop sub-nav hover (max-height/opacity/translateX .5s), Sign Up/Events hover bg, side-rail icon colour",
+          "page: a:hover/focus colour #343434 over .5s on element-coloured links (.isi__link, side rail a) + hover underline removal (css_main.css)",
+          "page: cookie bar dismiss (source main.js; inline display toggle not sampled by motion-observe)"
+        ],
+        "dead": [
+          "topmenu / footer quick-link hovers (no measured diff)",
+          "desktop header scroll-morph (static)",
+          "bootstrap collapse/show on the hidden .navbar-collapse at 360 (non-visual)",
+          "outline-width + 0 ms bottom transitions (invisible no-ops)",
+          ".mobile-header__signup hover (no diff)"
+        ],
+        "compare": "1440: 9 parity, 2 missing (outline-width, bottom 0ms — invisible); 360: 12 parity, 4 missing (bootstrap collapse classes on hidden desktop nav, outline-width)"
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:replica",
-    "writtenAt": "2026-12-07T11:48:42Z",
+    "writtenAt": "2026-12-07T13:24:25Z",
     "stardustVersion": "0.10.0"
   },
   "site": {
@@ -52,17 +52,21 @@
       "url": "https://strensiq.com/what-is-hpp",
       "title": "STRENSIQ® (asfotase alfa) | About Hypophosphatasia",
       "type": "article",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:04:58Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:24Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/what-is-hpp.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/what-is-hpp-proposed.html",
       "migratedPath": null,
       "archetype": true
     },
@@ -90,17 +94,21 @@
       "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
       "title": "STRENSIQ® (asfotase alfa) | How STRENSIQ Works",
       "type": "program",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:05:03Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:24Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/what-is-strensiq-how-strensiq-works.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/what-is-strensiq-how-strensiq-works-proposed.html",
       "migratedPath": null,
       "archetype": true
     },
@@ -146,17 +154,21 @@
       "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
       "title": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
       "type": "form",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:05:10Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:24Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-request-a-starter-kit.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/getting-started-on-strensiq-request-a-starter-kit-proposed.html",
       "migratedPath": null,
       "archetype": true
     },
@@ -183,17 +195,21 @@
       "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
       "title": "",
       "type": "listing",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:05:11Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:24Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-strensiq-videos.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/getting-started-on-strensiq-strensiq-videos-proposed.html",
       "migratedPath": null,
       "archetype": true
     },
@@ -349,17 +365,21 @@
       "url": "https://strensiq.com/important-safety-information",
       "title": "STRENSIQ® (asfotase alfa) | INDICATION & IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING",
       "type": "static",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:05:30Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:24Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/important-safety-information.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/important-safety-information-proposed.html",
       "migratedPath": null,
       "archetype": true
     },
@@ -386,17 +406,21 @@
       "url": "https://strensiq.com/404",
       "title": "STRENSIQ® (asfotase alfa) | About the Disease",
       "type": "unique",
-      "status": "extracted",
+      "status": "prototyped",
       "history": [
         {
           "status": "extracted",
           "at": "2026-12-07T10:05:36Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-07T13:24:25Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/404.json",
-      "prototypePath": null,
+      "prototypePath": "stardust/prototypes/404-proposed.html",
       "migratedPath": null,
       "archetype": true,
       "note": "source /404/ page — maps to EDS 404.html"

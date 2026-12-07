@@ -1,0 +1,440 @@
+/*
+ * strensiq.com replica — STRENSIQ Videos (listing archetype): hero-split, page-subnav, video-grid.
+ * Values lifted from the live page's own stylesheets (styles/main.css `.strensiq-videos …`, styles/core.css
+ * `[data-module=PageSubnav|HeroModule]`, styles/how-strensiq-helps.css `.how-sq-helps …`) and the computed
+ * styles measured at 1440 / 360 (stardust/.work/replica/getting-started-on-strensiq-strensiq-videos/live-measure*.json).
+ * Box model: border-box (Bootstrap reboot on the source, canon reset). Breakpoints are the source's own.
+ * Wistia (dynamics row #13): thumbnails are the harvested E-v1 renders (the account's domain allowlist refuses other
+ * origins); the popover is the observed lightbox around Wistia's iframe player, same media ids.
+ */
+
+
+/* ---------- glyph-level metric match for the Mulish substitute (fonts policy: metric-matched) ----------
+   Measured on the live page (str-width, 16px, azo-sans-web vs Mulish): ® 7.17 vs 13.04 px (400) / 7.05 vs 13.04 (700),
+   ™ 10.08 vs 14.80 / 10.35 vs 15.26, — 12.58 vs 16.16 / 12.52 vs 16.16, ’ 4.29 vs 3.65 / 4.26 vs 3.97. The canon's
+   whole-face size-adjust leaves these glyphs 30–85 % wider than Azo, which flipped the 360 hero paragraph to 9 lines
+   ("…from OneSource™" did not fit 237.6 px). Per-glyph faces (unicode-range, declared after canon.css so they are
+   matched first) carry each glyph's own ratio; line metrics stay the primary face's. Canon request #9. */
+
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 55.0%; } /* ® */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 54.1%; } /* ® */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 68.1%; } /* ™ */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 67.8%; } /* ™ */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.8%; } /* — */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.5%; } /* — */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2019; size-adjust: 117.5%; } /* ’ */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2019; size-adjust: 107.3%; } /* ’ */
+
+/* ---------- desktop nav: active section underline (styles/main.css `.in-flex .activeli:after`, >=992) ---------- */
+@media (min-width: 1024px) {
+  .site-header .nav > li.activeli::after {
+    content: "";
+    position: absolute;
+    top: 65px; /* live li is 67 px tall (bottom: 0); the canon li box is 130 px, so the edge is pinned */
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--yellow);
+    transition: all .3s ease;
+  }
+}
+
+/* ---------- hero-split (HeroModule .internal-hero) ---------- */
+.hpp-dtc-m-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  background: var(--white);
+}
+.hpp-dtc-m-hero .hero-bg {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  min-height: 284px;
+}
+.hpp-dtc-m-hero .hero-bg::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 78px;
+  opacity: .6;
+  background: linear-gradient(0deg, rgb(0 0 0 / 0%) 0, #000 100%);
+}
+.hpp-dtc-m-hero .hero-bg img {
+  position: relative;
+  top: 34px;
+  display: block;
+  width: 100%;
+  height: 325px;
+  object-fit: cover;
+  object-position: 40% 50%;
+}
+.hpp-dtc-m-hero .row {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.hpp-dtc-m-hero .row::after {
+  content: "";
+  position: relative;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100px;
+  background: var(--white);
+  border-top-left-radius: 100px;
+  box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+}
+.hpp-dtc-m-hero .content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1190px;
+  margin: 190px 0 20px;
+  padding: 0 30px;
+}
+.hpp-dtc-m-hero .pre-title {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 18px;
+  text-align: right;
+  text-transform: uppercase;
+}
+.hpp-dtc-m-hero .hero-box {
+  margin-top: 16px;
+  padding: 30px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-family: var(--font-body);
+}
+.hpp-dtc-m-hero .hero-box .header {
+  position: relative;
+  margin-bottom: 20px;
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 42px;
+  line-height: 44px;
+  letter-spacing: 1.22px;
+  text-transform: uppercase;
+}
+.hpp-dtc-m-hero .hero-box p {
+  width: 99%;
+  margin-bottom: 0;
+  color: var(--white);
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: .16px;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .hpp-dtc-m-hero .hero-bg { min-height: 371px; }
+  .hpp-dtc-m-hero .hero-bg img { height: 100%; }
+  .hpp-dtc-m-hero .content { margin-top: 236px; padding: 0 60px; }
+  .hpp-dtc-m-hero .pre-title { font-size: 24px; }
+  .hpp-dtc-m-hero .hero-box { min-height: 373px; margin-top: 20px; }
+  .hpp-dtc-m-hero .hero-box .header { font-size: 56px; line-height: 56px; }
+  .hpp-dtc-m-hero .hero-box p { line-height: 30px; }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .hpp-dtc-m-hero .row::after { height: 0; }
+}
+
+@media (min-width: 992px) {
+  .hpp-dtc-m-hero { min-height: 717px; align-items: stretch; background: linear-gradient(#f4f4f4, #f4f0f0); }
+  .hpp-dtc-m-hero .hero-bg { height: 100%; }
+  .hpp-dtc-m-hero .row { z-index: 2; align-items: stretch; }
+  .hpp-dtc-m-hero .content {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    margin: 141px auto 13px;
+    padding: 0 70px 0 15px;
+  }
+  .hpp-dtc-m-hero .pre-title { position: relative; bottom: 15px; align-self: flex-start; margin-top: 30px; font-size: 28px; }
+  .hpp-dtc-m-hero .hero-box { position: relative; align-self: flex-end; min-height: 366px; max-width: 60%; margin-top: 0; padding: 50px; }
+}
+
+@media (min-width: 1024px) {
+  .hpp-dtc-m-hero .hero-bg img { position: static; min-height: 750px; object-position: 30% 50%; }
+  .hpp-dtc-m-hero .hero-box { margin-top: 0; padding: 42px; }
+  .hpp-dtc-m-hero .hero-box .header { margin-bottom: 9px; font-size: 72px; line-height: 80px; letter-spacing: 1px; }
+  .hpp-dtc-m-hero .hero-box p { width: 100%; font-size: 16px; }
+}
+@media (min-width: 1100px) { .hpp-dtc-m-hero .hero-bg img { object-position: 25% 50%; } }
+@media (min-width: 1250px) {
+  .hpp-dtc-m-hero .hero-bg img { min-height: 730px; object-position: 0% 50%; }
+  .hpp-dtc-m-hero .hero-box { left: 8%; max-width: 685px; }
+}
+@media (min-width: 1330px) { .hpp-dtc-m-hero .hero-bg img { min-height: auto; } }
+@media (min-width: 1550px) {
+  .hpp-dtc-m-hero .row .content { margin-top: 200px; }
+  .hpp-dtc-m-hero .hero-box { top: -7%; }
+}
+@media (min-width: 1650px) {
+  .hpp-dtc-m-hero .row .content { margin-top: 240px; }
+  .hpp-dtc-m-hero .hero-box { top: -12%; }
+}
+@media (min-width: 1850px) {
+  .hpp-dtc-m-hero .row .content { margin-top: 300px; }
+  .hpp-dtc-m-hero .hero-box { top: -20%; }
+}
+
+/* ---------- page-subnav (PageSubnav): jump button + in-page links; <1024 a "Jump to" list ---------- */
+.pagesubnav {
+  position: relative;
+  z-index: 100;
+  min-height: 112px;
+}
+.pagesubnav .jumpbtn {
+  display: block;
+  width: 62px;
+  margin: -100px auto 30px;
+  text-align: center;
+}
+.pagesubnav .jumpbtn img { width: 62px; height: 62px; }
+.pagesubnavstickpoint { margin-top: 5px; background-color: var(--white); }
+.pagesubnavstickpoint .l-grid { max-width: 1200px; margin: 0 auto; padding: 0 30px; }
+.pagesubnavcntr {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.pagesubnavlinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  text-align: center;
+}
+.pagesubnavlinks::before {
+  content: "Jump to";
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+  color: #000;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 900;
+  text-align: left;
+}
+.pagesubnavlinks .accordion__title { display: none; }
+.pagesubnavlinks .btn--signup { display: none; }
+.pagesubnavlinks .accordion__panel { display: flex; flex-direction: column; width: 100%; }
+.pagesubnavcntr a {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 25px 0;
+  border-bottom: 1px solid #eaeaea;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: left;
+  transition: all .3s ease;
+}
+.pagesubnavcntr a.active { color: #d0d023; }
+/* sticky state (>=1024 only — set by the page JS between subnav top + 60 and the in-page ISI header) */
+.pagesubnav > .pagesubnavstickpoint.scrolled { position: fixed; top: 0; width: 100%; margin-top: 0; background: var(--white); }
+
+@media (min-width: 1024px) {
+  .pagesubnav { min-height: auto; border-top-left-radius: 70px; background-color: var(--white); }
+  .pagesubnav .jumpbtn { margin: -85px auto 10px; }
+  .pagesubnavstickpoint { min-height: 65px; }
+  .pagesubnavstickpoint .l-grid { padding: 0 20px; }
+  .pagesubnavcntr {
+    flex-direction: row;
+    align-items: stretch;
+    padding: 25px 0;
+    border-bottom: 1px solid #eaeaea;
+  }
+  .pagesubnavlinks { flex-wrap: nowrap; justify-content: flex-start; text-align: left; }
+  .pagesubnavlinks::before { content: none; }
+  .pagesubnavlinks .accordion__title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+  .pagesubnavlinks .accordion__header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-right: 46px;
+    padding: 0;
+    color: var(--text);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-align: left;
+    text-transform: uppercase;
+    cursor: auto;
+  }
+  .pagesubnavlinks .accordion__panel { flex-direction: row; width: auto; }
+  .pagesubnavcntr a {
+    display: flex;
+    align-items: center;
+    width: auto;
+    padding: 0;
+    border: 0;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .pagesubnavcntr .accordion__panel a::after { content: "|"; padding: 0 25px; color: var(--dark-green); }
+  .pagesubnavcntr .accordion__panel a:last-of-type::after { content: none; }
+  .pagesubnavcntr a:hover { color: #d0d023; }
+  .pagesubnavstickpoint.scrolled .pagesubnavcntr { border-bottom: none; }
+}
+
+/* ---------- video-grid (patient-stories / injection-videos / os-videos / faqs-videos) ---------- */
+.patient-stories { width: 100%; padding-top: 35px; padding-bottom: 30px; }
+.injection-videos, .os-videos, .faqs-videos { padding-bottom: 30px; }
+.page-content .wrapper { width: 100%; max-width: calc(100% - 60px); margin-right: auto; margin-left: auto; }
+.wrapper .stories__heading {
+  margin-bottom: 16px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 2px;
+}
+.wrapper p { color: var(--text); font-family: var(--font-body); font-size: 16px; }
+.wrapper .patient-stories__cta { line-height: 26.4px; }
+.wrapper .injection-videos__subtitle, .wrapper .os-videos__subtitle { margin-bottom: 12px; line-height: 27.2px; }
+.wrapper .patient-stories__subtitle, .wrapper .injection-videos__cta, .wrapper .os-videos__cta, .wrapper .faqs-videos__subtitle {
+  margin-bottom: 32px;
+  line-height: 27.2px;
+}
+.wrapper .link { color: var(--cyan); font-weight: 600; text-decoration: none; transition: color .2s ease-out; }
+.wrapper .link:hover { color: var(--lime); }
+.stories__grid { margin-right: auto; margin-left: auto; }
+.stories__grid .story { margin-bottom: 32px; }
+.stories__grid .story__grid { background: var(--white); box-shadow: 0 2px 24px 0 rgb(0 0 0 / 25%); }
+.stories__grid .story__grid:hover { transform: scale(1.02); transition: all .3s ease; }
+.stories__grid .story__video { position: relative; height: 254px; margin: 0 auto; overflow: hidden; }
+.stories__grid .story__video::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(270deg, #004f48 0%, #005d55 27.17%, #69be28 100%);
+}
+.stories__grid .story__video .wistia_responsive_padding { height: 100%; }
+.stories__grid .story__content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 85px;
+  padding: 10px 16px;
+  background-color: var(--white);
+}
+.stories__grid .story__title {
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 24px;
+  letter-spacing: .16px;
+}
+.wrapper .stories__grid .story__paragraph {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #000;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: .2px;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .patient-stories { padding-top: 45px; }
+  .page-content .wrapper { max-width: calc(100% - 64px); }
+  .wrapper .stories__heading { margin-bottom: 32px; }
+  .stories__grid { display: grid; grid-template-columns: repeat(2, 1fr); max-width: 720px; column-gap: 32px; }
+  .stories__grid .story__grid { min-height: 310px; }
+}
+@media (min-width: 1024px) {
+  .page-content .wrapper { max-width: calc(100% - 70px); }
+  .wrapper .stories__heading { font-size: 45px; }
+  .stories__grid { width: 100%; max-width: 954px; grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .stories__grid { width: 100%; max-width: unset; grid-template-columns: repeat(3, 1fr); column-gap: 48px; }
+}
+@media (min-width: 1330px) {
+  .page-content .wrapper { max-width: 1160px; }
+}
+
+/* ---------- Wistia popover thumbnails (the live E-v1 render: 640×470 delivery stretched to the card, play mark baked in) ---------- */
+.story__video .wistia_click_to_play { position: relative; display: block; width: 100%; height: 254px; }
+.story__video .wistia_thumbnail { position: relative; display: block; width: 100%; height: 254px; overflow: hidden; outline: none; cursor: pointer; }
+.story__video { container-type: inline-size; }
+.story__video .wistia_thumbnail_img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 254px;
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+  pointer-events: none;
+}
+/* E-v1 stretches the delivery when the card is within a few % of its 640×470 ratio (1440: 355×254 img) and covers
+   otherwise (360: 346×254 at left −23) — container-query approximation of that switch */
+@container (min-width: 335px) and (max-width: 375px) {
+  .story__video .wistia_thumbnail_img { object-fit: fill; }
+}
+/* popover: Wistia's lightbox — page overlay rgba(0,0,0,.5), 1280×720 player centred at 1440×900, white × top-right */
+.wistia-popover { width: min(1280px, 90vw, 160vh); max-width: none; max-height: none; padding: 0; border: 0; overflow: visible; background: #000; }
+.wistia-popover::backdrop { background-color: rgb(0 0 0 / 50%); }
+.wistia-popover__frame { width: 100%; aspect-ratio: 16 / 9; }
+.wistia-popover__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.wistia-popover__close { position: absolute; top: -4px; right: -36px; width: 32px; height: 32px; color: var(--white); font-size: 28px; line-height: 32px; }
+
+/* ---------- chrome on non-anniversary pages (canon carries the body.anniversary variants — see canon-requests.md) ---------- */
+@media (max-width: 1023px) {
+  .strensiq-videos .mobile-header {
+    border-bottom: 0;
+    background: transparent linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%) 0% 0% no-repeat padding-box;
+  }
+  .strensiq-videos .mobile-header.mobile-header--visible { background: none; background-color: var(--white); }
+  .strensiq-videos .mobile-header .right-content { padding-right: 0; }
+}
+.mobile-header__logo.white, .mobile-header--visible .mobile-header__logo.green { width: 102px; }
+.isi-sticky .isi-header { z-index: 111; }
+.hpp-dtc-m-hero .hero-bg { top: 0; left: 0; }
+/* desktop nav labels and the Sign Up/Events buttons stay on one line as on live (Mulish runs ~1% wider than Azo
+   Sans, and the canon li/button boxes are the live widths, so the labels wrapped to two lines) */
+@media (min-width: 1024px) {
+  .site-header .nav > li > a, .site-header .get-cta a { white-space: nowrap; }
+}
+/* the live page's stray script-attribute text after the footer (source defect, mirrored); live clips the unbroken
+   hash at the viewport edge (live scrollWidth 360 at 360) */
+.source-defect-text { overflow-x: clip; }
