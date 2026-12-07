@@ -334,3 +334,43 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
 - restoreAtDelivery: sub-nav in-view active state machine (100 ms throttle, mirrors the floating sub-nav), ISI tray
   (C0), Wistia popover on click (overlay, 1280x720, close/Esc). Roundtrip 0 🔴 whole page, EW 78/78; qa-gate only the
   known header h=0; lint clean; freeze unchanged. Pending: program's iq-callout block for #hppandalp.
+
+## form cluster — request-a-starter-kit converted, 2 blocks + form template, local gates green, stopped before PUT (2026-12-07)
+- Blocks (owner form): `starter-kit` (reconstructive; 8 hotspot rows label | card | side word, kit image
+  row, title reabsorbed; hotspot → `.boxActive` + card + veil, ×/Esc close) and `sign-up-form` (ONE
+  reconstructive block for the four Sitecore forms: kind | label | message rows, head + images reabsorbed,
+  required = the label's `*`, `data-validate` rules required/email/zip5/phone10/select/checked,
+  `data-submission="blocked"`, no action, no network call). Notes: stardust/eds-conversion-log-form.md.
+- templates/form/form.css: append-only looks of the article blocks — hero-split `starting-strensiq`,
+  page-subnav frame, pill-callout `kit-contact`, video-promo-band `tips`, cta-band `support`.
+- content/getting-started-on-strensiq/request-a-starter-kit.html (template form, ids whatsinside /
+  howtorequest); media stardust/deploy/media-form.json (9 files, scope form; sk-brands.svg rasterized to PNG).
+- restoreAtDelivery: hotspot card state machine; empty-submit validation (4 invalid + messages, focus last,
+  18+ #dc3545), submission blocked; ISI tray (C0); Wistia popover (article block). Roundtrip 0 🔴 whole page,
+  EW 51/66 (15 exempt), edit drift 0; qa-gate only header h=0; harness boxes = prototype ±1 px at 5 widths.
+
+## program cluster — how-strensiq-works converted, iq-callout + data-table + how-sq-steps + program template, local gates green (2026-12-07)
+- Blocks owned: iq-callout (program CalloutBlock default + the what-is-hpp `body.article` look, variant `spaced`),
+  data-table (genuine table from the sibling's SVG table artwork, default side-effects look + `studies`, zoom-to-fit),
+  and NEW how-sq-steps (grey-section repeat group, `narrow` row word). Reused hero-split / page-subnav /
+  video-promo-band / patient-support-promo / cta-band with append-only variants in templates/program/program.css.
+- content/what-is-strensiq/how-strensiq-works.html (template program, theme how-strensiq-works, ids
+  howhealthybonesareformed / howstrensiqworksinthebody); media stardust/deploy/media-program.json (15 files, scope
+  program; 6 oversized/raster SVGs rasterised to PNG). ISI 0.77 px lead letter-spacing scoped in program.css.
+- restoreAtDelivery: Wistia popover ob77y2e82u on click (video-promo-band; overlay, 1280x720, Esc/overlay close);
+  ISI tray (C0); sub-nav in-view active + sticky (page-subnav). Roundtrip 0 🔴 whole page (EW 23/24, 1 exempt),
+  qa-gate only header h=0, harness boxes = prototype ±2 px at 17 widths, typography sweep clean, lint clean.
+
+## listing cluster — strensiq-videos converted, 4 blocks + listing template, local gates green (2026-12-07)
+- Blocks: video-grid (4 instances, 15 Wistia ids, `<dialog>` popover; Wistia URL paragraph = exempt config),
+  card-grid (resources; `two-up` variant + per-card `logo` / `medium` / `wide` words; no negative gutters — the live
+  row overflows 15 px, the build does not), journey-timeline (one image + title: the live steps are baked into the
+  SVG, rasterized to PNG; tap-to-zoom viewer < 1024), events-list (interim A2: captured header + chips + loader, the
+  Jitterbit API is never called). Built the siblings from captures + live computed styles (fixtures in .work).
+- templates/listing/listing.css: append-only `hero-split.strensiq-videos` + `page-subnav.strensiq-videos` variants of
+  the article blocks, video / card / journey section styles. content/getting-started-on-strensiq/strensiq-videos.html
+  (template listing, composed title, section ids); media manifest stardust/deploy/media-listing.json (28 files).
+- restoreAtDelivery: sticky sub-nav + scroll-spy + smooth anchors (page-subnav), Wistia popover (video-grid), 360
+  cover / 1440 stretched thumbnails. Box parity Δ0 vs the prototype at 8 widths; roundtrip --ew 0 🔴 (EW 47/62, 15
+  exempt); qa-gate only the known header h=0 + DESIGN cap; lint clean; freeze unchanged. 1 foundation request (the
+  source-defect text after the footer). Stopped before PUT.

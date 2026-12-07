@@ -1,0 +1,38 @@
+[
+ {
+  "file": "stardust/prototypes/assets/media/sk-hero-1920.jpg",
+  "name": "sk-hero-1920.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-hero-tablet.jpg",
+  "name": "sk-hero-tablet.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-hero-mobile.png",
+  "name": "sk-hero-mobile.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-starter-kit.png",
+  "name": "sk-starter-kit.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-contact.png",
+  "name": "sk-contact.png"
+ },
+ {
+  "file": "stardust/deploy/media-form/sk-brands.png",
+  "name": "sk-brands.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-video-bg.png",
+  "name": "sk-video-bg.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-video-tablet.jpg",
+  "name": "sk-video-tablet.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sk-video-mobile.png",
+  "name": "sk-video-mobile.png"
+ }
+]

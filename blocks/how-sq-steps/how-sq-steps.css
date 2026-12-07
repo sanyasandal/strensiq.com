@@ -1,0 +1,128 @@
+/* how-sq-steps — values from the gated prototype (stardust/prototypes/
+   what-is-strensiq-how-strensiq-works.css § centred stacks, #howstrensiqworksinthebody),
+   cascade resolved per width. Live → block: .l-grid + .l-row → the block box (row edges),
+   .l-ten.c-ten → .steps (760 px, centred), .row.my-3.align-items-center → .step,
+   .col-sm-4.how-strensiq-works__picture-container.mb-4 → .step-media (the authored picture
+   inside), .col-sm-8 > .rteblock > p.green-text → .step-text (the authored p inside). */
+.how-sq-steps {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 15px 0;
+  font-family: var(--font-body);
+}
+
+.how-sq-steps .steps {
+  width: 760px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.how-sq-steps .step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 1rem -15px;
+}
+
+.how-sq-steps :is(.step-media, .step-text) {
+  position: relative;
+  width: 100%;
+  padding: 0 15px;
+}
+
+.how-sq-steps .step-media {
+  margin-bottom: 1.5rem;
+  line-height: 0;
+}
+
+.how-sq-steps .step-media :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.how-sq-steps .step-media picture {
+  background-color: var(--white);
+}
+
+.how-sq-steps .step-text p {
+  max-width: 426px;
+  margin: 0 0 20px;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.65;
+  letter-spacing: 0.77px;
+  text-align: center;
+}
+
+@media (width >= 576px) {
+  .how-sq-steps .step-media {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .how-sq-steps .step-text {
+    flex: 0 0 66.6667%;
+    max-width: 66.6667%;
+  }
+}
+
+@media (width >= 768px) {
+  .how-sq-steps {
+    padding: 30px 40px 0;
+  }
+
+  .how-sq-steps .steps {
+    padding: 0 20px;
+  }
+
+  .how-sq-steps .step-text p {
+    text-align: left;
+  }
+}
+
+@media (width >= 1024px) {
+  .how-sq-steps {
+    padding: 30px 0 0;
+  }
+}
+
+@media (width <= 767px) {
+  .how-sq-steps .step-media {
+    display: flex;
+    justify-content: center;
+    padding: 0 34px;
+  }
+
+  .how-sq-steps .step-media picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 250px;
+    height: 100%;
+    max-height: 250px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .how-sq-steps .step-media img {
+    position: relative;
+    width: 100%;
+    max-width: 250px;
+    height: 100%;
+    max-height: 250px;
+    margin: 0 auto;
+    object-fit: cover;
+  }
+
+  .how-sq-steps .step-text p {
+    margin: 0 6rem 20px;
+  }
+
+  .how-sq-steps .step-narrow .step-text p {
+    margin: 0 7rem 20px;
+  }
+}

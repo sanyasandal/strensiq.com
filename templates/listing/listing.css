@@ -1,0 +1,531 @@
+/* stylelint-disable no-descending-specificity -- each rule group targets one disjoint block
+   variant or section (hero-split.strensiq-videos / page-subnav.strensiq-videos /
+   .video-grid-container); no two groups match one element */
+
+/* listing template — STRENSIQ Videos (archetype), resources, events. Loaded by scripts.js from
+   page metadata `template: listing`. Values from the gated prototype
+   (stardust/prototypes/getting-started-on-strensiq-strensiq-videos.css), cascade resolved per
+   width as DELTAS over the shared blocks' own rules (the article cluster's hero-split and
+   page-subnav — append-only variants here, never edits to the blocks):
+     .hero-split.strensiq-videos   — live HeroModule `internal-hero how-sq-helps` on /strensiq-videos
+                                     (image set: 1 = >= 1024, 2 = < 1024)
+     .page-subnav.strensiq-videos  — live PageSubnav on /strensiq-videos (rounded white bar)
+     .video-grid-container         — the four video sections (live .patient-stories /
+                                     .injection-videos / .os-videos / .faqs-videos .wrapper)
+   Selectors reach authored prose by descendant only (EW10). */
+
+/* ---------- hero-split (strensiq-videos) ---------- */
+.hero-split.strensiq-videos {
+  display: flex;
+  align-items: center;
+  background: var(--white);
+}
+
+.hero-split.strensiq-videos .hero-bg {
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.hero-split.strensiq-videos .hero-bg img {
+  position: relative;
+  top: 34px;
+  display: block;
+  height: 325px;
+  max-height: none;
+  object-position: 40% 50%;
+}
+
+.hero-split.strensiq-videos .hero-row {
+  width: 100%;
+}
+
+/* the white curve + shadow under the photo (live .row.mx-0::after) */
+.hero-split.strensiq-videos .hero-row::after {
+  content: "";
+  position: relative;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100px;
+  border-top-left-radius: 100px;
+  background: var(--white);
+  box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+}
+
+.hero-split.strensiq-videos .content {
+  margin: 190px 0 20px;
+  padding: 0 30px;
+}
+
+.hero-split.strensiq-videos .hero-box {
+  padding: 30px;
+}
+
+.hero-split.strensiq-videos .hero-box .header {
+  margin-bottom: 20px;
+  color: var(--yellow);
+  font-size: 42px;
+  line-height: 44px;
+  letter-spacing: 1.22px;
+}
+
+.hero-split.strensiq-videos .hero-box .header::before {
+  content: none;
+}
+
+/* the live `</p> <br> <p>` between the two body paragraphs = one empty 22 px line box
+   (the box's inherited body line-height); modelled as a paragraph margin the text container
+   gives back, so it holds in edit mode too */
+.hero-split.strensiq-videos .hero-text {
+  margin-bottom: -22px;
+}
+
+.hero-split.strensiq-videos .hero-text p {
+  width: 99%;
+  margin: 0 0 22px;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.16px;
+}
+
+@media (width <= 1023px) {
+  .hero-split.strensiq-videos .hero-bg-count-2 .hero-bg-item-1 {
+    display: none;
+  }
+
+  .hero-split.strensiq-videos .hero-bg-count-2 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  .hero-split.strensiq-videos .hero-bg img {
+    height: 100%;
+  }
+
+  .hero-split.strensiq-videos .content {
+    margin-top: 236px;
+    padding: 0 60px;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    padding: 30px;
+  }
+
+  .hero-split.strensiq-videos .hero-box .header {
+    font-size: 56px;
+    line-height: 56px;
+  }
+
+  .hero-split.strensiq-videos .hero-text p {
+    margin-bottom: 22px;
+    font-size: 16px;
+    line-height: 30px;
+  }
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  .hero-split.strensiq-videos .hero-row::after {
+    height: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .hero-split.strensiq-videos {
+    align-items: stretch;
+    background: linear-gradient(#f4f4f4, #f4f0f0);
+  }
+
+  .hero-split.strensiq-videos .content {
+    margin: 141px auto 13px;
+    padding: 0 70px 0 15px;
+  }
+
+  .hero-split.strensiq-videos .pre-title {
+    bottom: 15px;
+    margin-left: 0;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    padding: 50px;
+  }
+
+  .hero-split.strensiq-videos .hero-box .header {
+    margin-bottom: 20px;
+    font-size: 56px;
+    line-height: 56px;
+  }
+
+  .hero-split.strensiq-videos .hero-text p {
+    letter-spacing: 0.16px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-split.strensiq-videos .hero-bg img {
+    position: static;
+    min-height: 750px;
+    object-position: 30% 50%;
+  }
+
+  .hero-split.strensiq-videos .content {
+    z-index: 2;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    padding: 42px;
+  }
+
+  .hero-split.strensiq-videos .hero-box .header {
+    margin-bottom: 9px;
+    font-size: 72px;
+    line-height: 80px;
+    letter-spacing: 1px;
+  }
+
+  .hero-split.strensiq-videos .hero-text p {
+    width: 100%;
+  }
+}
+
+@media (width >= 1100px) {
+  .hero-split.strensiq-videos .hero-bg img {
+    object-position: 25% 50%;
+  }
+}
+
+@media (width >= 1250px) {
+  .hero-split.strensiq-videos .hero-bg img {
+    min-height: 730px;
+    object-position: 0% 50%;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    left: 8%;
+    max-width: 685px;
+  }
+}
+
+@media (width >= 1330px) {
+  .hero-split.strensiq-videos .hero-bg img {
+    min-height: auto;
+  }
+}
+
+@media (width >= 1550px) {
+  .hero-split.strensiq-videos .content {
+    margin-top: 200px;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    top: -7%;
+  }
+}
+
+@media (width >= 1650px) {
+  .hero-split.strensiq-videos .content {
+    margin-top: 240px;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    top: -12%;
+  }
+}
+
+@media (width >= 1850px) {
+  .hero-split.strensiq-videos .content {
+    margin-top: 300px;
+  }
+
+  .hero-split.strensiq-videos .hero-box {
+    top: -20%;
+  }
+}
+
+/* ---------- page-subnav (strensiq-videos) ---------- */
+.page-subnav.strensiq-videos {
+  margin-bottom: 0;
+}
+
+.page-subnav.strensiq-videos .pagesubnav-stickpoint {
+  margin-top: 5px;
+}
+
+.page-subnav.strensiq-videos .pagesubnav-stickpoint.scrolled {
+  margin-top: 0;
+}
+
+/* the live title's SIGN UP control (a.btn--signup) is never displayed: display none, and its
+   < 1024 rule only applies in the .scrolled state, which the sticky JS sets >= 1024 only */
+.page-subnav.strensiq-videos .accordion-title a:any-link {
+  display: none;
+}
+
+.page-subnav.strensiq-videos .accordion-panel a.active:any-link {
+  color: #d0d023;
+}
+
+@media (width <= 1023px) {
+  .page-subnav.strensiq-videos .pagesubnav-stickpoint .l-grid {
+    padding-right: 30px;
+    padding-left: 30px;
+  }
+}
+
+@media (width >= 1024px) {
+  .page-subnav.strensiq-videos {
+    border-top-left-radius: 70px;
+    background-color: var(--white);
+  }
+
+  .page-subnav.strensiq-videos .jumpbtn {
+    margin-top: -85px;
+  }
+
+  .page-subnav.strensiq-videos .pagesubnav-stickpoint .l-grid {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+/* ---------- video sections (default-content head + video-grid) ---------- */
+body.listing main .video-grid-container {
+  padding-bottom: 30px;
+}
+
+/* the first video section (live .patient-stories) sits under the sub-nav */
+body.listing main .page-subnav-container + .video-grid-container {
+  padding-top: 35px;
+}
+
+body.listing main .video-grid-container :is(.default-content-wrapper, .video-grid-wrapper) {
+  width: 100%;
+  max-width: calc(100% - 60px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* the head keeps its paragraph margins inside (the live .wrapper is one block) */
+body.listing main .video-grid-container .default-content-wrapper {
+  display: flow-root;
+}
+
+body.listing main .video-grid-container .default-content-wrapper h2 {
+  margin-bottom: 16px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 2px;
+}
+
+/* intro lines: 12 px apart, the last one 32 px above the grid (12 + the grid's 20) */
+body.listing main .video-grid-container .default-content-wrapper p {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 27.2px;
+}
+
+body.listing main .video-grid-container .video-grid-wrapper {
+  margin-top: 20px;
+}
+
+/* the line after the grid (live .patient-stories__cta) */
+body.listing main .video-grid-container .video-grid-wrapper + .default-content-wrapper p {
+  margin-bottom: 0;
+  line-height: 26.4px;
+}
+
+body.listing main .video-grid-container .default-content-wrapper a:any-link {
+  color: var(--cyan);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease-out;
+}
+
+body.listing main .video-grid-container .default-content-wrapper a:any-link:hover {
+  color: var(--lime);
+}
+
+@media (width >= 768px) {
+  body.listing main .page-subnav-container + .video-grid-container {
+    padding-top: 45px;
+  }
+
+  body.listing main .video-grid-container :is(.default-content-wrapper, .video-grid-wrapper) {
+    max-width: calc(100% - 64px);
+  }
+
+  body.listing main .video-grid-container .default-content-wrapper h2 {
+    margin-bottom: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.listing main .video-grid-container :is(.default-content-wrapper, .video-grid-wrapper) {
+    max-width: calc(100% - 70px);
+  }
+
+  body.listing main .video-grid-container .default-content-wrapper h2 {
+    font-size: 45px;
+  }
+}
+
+@media (width >= 1330px) {
+  body.listing main .video-grid-container :is(.default-content-wrapper, .video-grid-wrapper) {
+    max-width: 1160px;
+  }
+}
+
+/* ---------- resources: card-grid sections (live .hpp-dtc-m-hpp-patient-advocacy) ----------
+   head (h2 + intro) and the footnote after the grid are default content; values from the
+   live css/resources.css + styles/main.css and the computed styles at 1440 / 360 */
+body.listing main .card-grid-container {
+  padding: 0 15px;
+}
+
+body.listing main .card-grid-container .default-content-wrapper {
+  display: flow-root;
+  text-align: center;
+}
+
+body.listing main .card-grid-container .default-content-wrapper h2 {
+  margin-bottom: 50px;
+  padding: 0 25px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* a head with an intro line sits closer to it (live .mainheading.mab20) */
+body.listing main .card-grid-container .default-content-wrapper h2:has(+ p) {
+  margin-bottom: 32px;
+}
+
+body.listing main .card-grid-container .default-content-wrapper p {
+  max-width: 92%;
+  margin: 0 auto 50px;
+  color: #383838;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  body.listing main .card-grid-container .default-content-wrapper h2 {
+    padding: 0;
+    font-size: 45px;
+    letter-spacing: 1.575px;
+  }
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  body.listing main .card-grid-container {
+    padding-top: 62px;
+    padding-bottom: 62px;
+  }
+
+  body.listing main .card-grid-container .default-content-wrapper p {
+    max-width: 490px;
+  }
+}
+
+@media (width >= 992px) {
+  body.listing main .card-grid-container {
+    padding-top: 150px;
+    padding-bottom: 70px;
+  }
+
+  body.listing main .card-grid-container .default-content-wrapper p {
+    max-width: 760px;
+  }
+}
+
+/* ---------- resources: journey-timeline section (live .journey-from-prescription-container) ---------- */
+body.listing main .journey-timeline-container {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 60px 15px 0;
+}
+
+body.listing main .journey-timeline-container .default-content-wrapper {
+  text-align: center;
+}
+
+body.listing main .journey-timeline-container .default-content-wrapper h2 {
+  margin-bottom: 25px;
+  padding: 0 25px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+body.listing main .journey-timeline-container .default-content-wrapper p {
+  margin-bottom: 30px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26.55px;
+}
+
+/* the lead line (live p.subTitle.strong) */
+body.listing main .journey-timeline-container .default-content-wrapper p:has(> strong) {
+  margin-bottom: 15px;
+  font-size: 18px;
+  line-height: 29.7px;
+  letter-spacing: 0.18px;
+}
+
+body.listing main .journey-timeline-container .default-content-wrapper p > strong {
+  font-weight: 700;
+}
+
+@media (width >= 768px) {
+  body.listing main .journey-timeline-container {
+    padding: 120px 15px;
+  }
+
+  body.listing main .journey-timeline-container .default-content-wrapper h2 {
+    padding: 0;
+    font-size: 45px;
+    letter-spacing: 1.575px;
+  }
+
+  body.listing main .journey-timeline-container .default-content-wrapper p {
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.listing main .journey-timeline-container .default-content-wrapper p > strong {
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  body.listing main .journey-timeline-container {
+    padding-right: 60px;
+    padding-left: 60px;
+  }
+}
+
+/* ---------- events: the list section (events-list carries its own frame) ---------- */
+body.listing main .events-list-container {
+  position: relative;
+}

@@ -1,0 +1,191 @@
+/* events-list — the live /events `section.event-list-section` in its captured (empty) state,
+   values from css/events-page.css and the computed styles at 1440 / 360
+   (stardust/.work/rollout/listing/events-live.json). Live → block: .wrapper → .events-list,
+   .event-list__header → .event-list-header, h1.event-list__title → .event-list-title (the
+   authored heading inherits), p.event-list__p → .event-list-text, .event-list__filters →
+   .event-list-filters (li = .event-list__filter, [aria-pressed="true"] = .active),
+   .events → .event-list-events, .loader → .event-list-loader. */
+.events-list {
+  position: relative;
+  width: 100%;
+  max-width: 90%;
+  margin: 4px auto 0;
+  font-family: var(--font-body);
+}
+
+.events-list .event-list-title {
+  display: none;
+  margin-bottom: 8px;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 1.07px;
+  text-transform: uppercase;
+}
+
+.events-list .event-list-title :is(h1, h2, h3, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.events-list .event-list-text {
+  margin-bottom: 16px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.31px;
+}
+
+/* one paragraph per live line: run on below 1024 (the live <br>s are hidden there) */
+.events-list .event-list-text p {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.events-list .event-list-text br {
+  display: none;
+}
+
+.events-list .event-list-text a:any-link {
+  color: #00a9e0;
+  text-decoration: underline;
+}
+
+.events-list .event-list-filters {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 16px;
+}
+
+.events-list .event-list-filters ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  gap: 8px;
+}
+
+.events-list .event-list-filters li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 50px;
+  background: #e1e1e1;
+  color: #67737a;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0.31px;
+  cursor: pointer;
+}
+
+.events-list .event-list-filters li:hover {
+  color: #3d4950;
+}
+
+.events-list .event-list-filters li[aria-pressed="true"] {
+  background: #005d55;
+  color: var(--white);
+}
+
+.events-list .event-list-events {
+  margin-bottom: 16px;
+}
+
+/* the live loader: the list never arrives (interim A2), as captured */
+.events-list .event-list-loader {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  border: 16px solid #f3f3f3;
+  border-top-color: #3498db;
+  border-radius: 50%;
+  animation: events-list-spin 2s linear infinite;
+}
+
+@keyframes events-list-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (width >= 768px) {
+  .events-list {
+    max-width: 88%;
+  }
+
+  .events-list .event-list-title {
+    display: block;
+    font-size: 38.6px;
+    line-height: 38.6px;
+  }
+
+  .events-list .event-list-filters li {
+    height: 38px;
+    font-size: 16px;
+  }
+}
+
+@media (width >= 1024px) {
+  .events-list .event-list-header {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .events-list .event-list-text br {
+    display: inline;
+  }
+
+  /* the live <br><br> after the first line = a 20 px paragraph gap; the text block gives the
+     last one back (16 px under the copy, as live) */
+  .events-list .event-list-text {
+    display: flow-root;
+    margin-bottom: -4px;
+  }
+
+  .events-list .event-list-text p {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .events-list .event-list-filters {
+    flex: 1 0 auto;
+    align-items: flex-start;
+    justify-content: flex-end;
+  }
+
+  .events-list .event-list-events {
+    max-width: 1080px;
+    margin: 0 auto 20px;
+  }
+}
+
+@media (width >= 1366px) {
+  .events-list {
+    z-index: 1;
+    max-width: 1190px;
+    margin-top: -35px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .events-list .event-list-loader {
+    animation: none;
+  }
+}

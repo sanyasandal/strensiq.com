@@ -1,0 +1,133 @@
+/* journey-timeline — the live resources `#journey_prescription .imgzoom.full-image` figure,
+   values from css/resources.css, css/tablet.css, styles/core.css (.imgzoom picture) and the
+   computed styles at 1440 / 360 (stardust/.work/rollout/listing/resources-live.json). Live →
+   block: .imgzoom.full-image → .journey-timeline, h2.journey-title → .journey-title (the
+   authored heading inherits), picture → .journey-figure. */
+.journey-timeline {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.journey-timeline .journey-title {
+  margin-bottom: 40px;
+  padding: 0 25px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.journey-timeline .journey-title :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.journey-timeline .journey-figure :is(p, picture) {
+  position: relative;
+  display: block;
+  margin: 0;
+}
+
+.journey-timeline .journey-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding-bottom: 40px;
+}
+
+@media (width <= 767px) {
+  .journey-timeline {
+    margin-bottom: 60px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid #eaeaea;
+  }
+}
+
+@media (width >= 768px) {
+  .journey-timeline .journey-title {
+    padding: 0;
+    font-size: 22px;
+    line-height: 20px;
+    letter-spacing: 0.77px;
+  }
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  .journey-timeline .journey-title {
+    margin-bottom: 50px;
+    font-size: 26px;
+  }
+}
+
+/* the live "tap to zoom" badge under the graphic, < 1024 px (picture::after) */
+@media (width <= 1023px) {
+  .journey-timeline .journey-figure {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .journey-timeline .journey-figure::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: calc(50% - 75px);
+    width: 150px;
+    height: 27px;
+    background: url("tap-to-zoom.svg") center / contain no-repeat;
+    pointer-events: none;
+  }
+}
+
+/* the zoom viewer (live PhotoSwipe gallery, interim port) */
+.journey-timeline .journey-zoom {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: #000;
+}
+
+.journey-timeline .journey-zoom::backdrop {
+  background: rgb(0 0 0 / 90%);
+}
+
+.journey-timeline .journey-zoom-stage {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+.journey-timeline .journey-zoom-stage img {
+  max-width: none;
+  height: auto;
+  margin: auto;
+  background: var(--white);
+}
+
+.journey-timeline .journey-zoom-close {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  color: var(--white);
+  font-size: 32px;
+  line-height: 44px;
+}
+
+.journey-timeline .journey-zoom-close::before {
+  content: "\00d7";
+}

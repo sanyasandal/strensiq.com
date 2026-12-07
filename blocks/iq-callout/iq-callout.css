@@ -1,0 +1,194 @@
+/* iq-callout — values from the gated prototypes, cascade resolved per width:
+   default = the program CalloutBlock (stardust/prototypes/what-is-strensiq-how-strensiq-works.css
+   § iq-callout: section.iq > .l-grid > .l-row > .l-ten > .callout), body.article = the
+   what-is-hpp callout (what-is-hpp.css § HPP and ALP + IQ callout: .hpp-dtc-m-callout).
+   Live → block: .l-grid/.l-row/.l-ten → .callout-frame (one padding box, same edges),
+   img.calloutgraphic → .callout-graphic (wrapper; the authored picture fills it), h3 → the
+   authored heading inside .callout-text, h3 span → the authored strong/em. */
+
+/* ---------- program CalloutBlock (default) ---------- */
+.iq-callout {
+  margin-top: calc(6rem + 0.25vw);
+  font-family: var(--font-body);
+}
+
+/* the frame = .l-grid (1200 max, 20 px) + .l-row (-20 px) + .l-ten (8.333 % offset, 83.333 %
+   wide, 20 px): content edges at 8.333 % + 20 px of the row on both sides */
+.iq-callout .callout-frame {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 calc(8.3333% + 20px);
+}
+
+.iq-callout .callout {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px 25px 40px 75px;
+  border: 2px solid var(--custom-yellow);
+  border-radius: 30px;
+  background: transparent;
+  text-align: left;
+}
+
+.iq-callout .callout-graphic {
+  position: absolute;
+  top: calc(50% - 50px);
+  left: -50px;
+  width: 100px;
+  max-width: 100px;
+  line-height: 0;
+}
+
+.iq-callout .callout-graphic :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.iq-callout .callout-text :is(h2, h3, h4, p) {
+  margin: 0;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.iq-callout .callout-text :is(strong, em, b) {
+  color: var(--lime);
+  font-weight: 700;
+}
+
+.iq-callout .callout-text strong {
+  font-style: normal;
+}
+
+/* #iq2 (section pb-5 mb-5 + .l-grid pb-5 mb-5) */
+.iq-callout.spaced {
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+}
+
+.iq-callout.spaced .callout-frame {
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+}
+
+@media (width >= 1200px) {
+  .iq-callout .callout-frame {
+    padding: 0 120px;
+  }
+}
+
+@media (width >= 1024px) {
+  .iq-callout .callout {
+    margin-left: 50px;
+  }
+}
+
+@media (width <= 1023px) {
+  /* .l-grid 60 px − .l-row 20 px = 40 px; the l-ten offset is 8.333 % of the row */
+  .iq-callout .callout-frame {
+    padding: 0 calc(8.3333% + 53.333px);
+  }
+
+  .iq-callout.spaced {
+    margin-bottom: -3rem;
+  }
+}
+
+@media (width <= 767px) {
+  .iq-callout {
+    margin-bottom: 4rem;
+  }
+
+  /* how-sq-works .l-grid 25 px − .l-row 10 px; .l-ten full width, no padding */
+  .iq-callout .callout-frame {
+    padding: 0 15px;
+  }
+
+  .iq-callout .callout {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 25px 30px;
+    text-align: center;
+  }
+
+  .iq-callout .callout-graphic {
+    top: -35px;
+    left: calc(50% - 32px);
+    width: 75px;
+  }
+
+  .iq-callout .callout-text :is(h2, h3, h4, p) {
+    font-size: 16px;
+    line-height: 28px;
+  }
+}
+
+@media (width <= 640px) {
+  .iq-callout .callout {
+    padding: 50px 39px 20px;
+  }
+}
+
+/* ---------- article template look (what-is-hpp .hpp-dtc-m-callout inside .hpp-alp; the
+   section's .iq-callout-wrapper carries the frame — templates/article/article.css) ---------- */
+body.article .iq-callout {
+  margin: 0;
+  padding: 0;
+}
+
+body.article .iq-callout .callout-frame {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.article .iq-callout .callout {
+  display: block;
+  margin: 4.5rem 0 4.5rem 5rem;
+  padding: 4rem 2.5rem 4rem 7.5rem;
+  border: 0.2rem solid var(--custom-yellow);
+  border-radius: 3rem;
+}
+
+body.article .iq-callout .callout-graphic {
+  top: calc(50% - 50px);
+  left: -5rem;
+  width: 10rem;
+  max-width: 10.8rem;
+  margin-right: 0;
+}
+
+body.article .iq-callout .callout-text :is(h2, h3, h4, p) {
+  margin-bottom: 5px;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+}
+
+@media (width <= 767px) {
+  body.article .iq-callout .callout {
+    margin: 6.5rem 0;
+    padding: 4rem 2.5rem;
+    border-radius: 3.6rem;
+    text-align: left;
+  }
+
+  body.article .iq-callout .callout-graphic {
+    top: -3.5rem;
+    left: calc(50% - 32px);
+    display: block;
+    width: 7.2rem;
+    height: auto;
+  }
+
+  body.article .iq-callout .callout-text :is(h2, h3, h4, p) {
+    font-size: 1.6rem;
+    line-height: 3rem;
+    text-align: center;
+  }
+}

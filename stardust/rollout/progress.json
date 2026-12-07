@@ -57,37 +57,37 @@
       "verdict": "static-404: blocks 1 (page-not-found), content 1 + 404.html (code), roundtrip ✓, qa-gate ✓ (C0-expected fails only), lint ✓, media 0, requests 1 — PUT pending DA token"
     },
     "program": {
-      "status": "pending",
+      "status": "converted",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
-      "blocks": 0,
+      "blocks": 3,
       "gates": {},
-      "startedAt": null,
+      "startedAt": "2026-12-07T16:04:16.891Z",
       "endedAt": null,
-      "verdict": null
+      "verdict": "program: blocks 3 (iq-callout, data-table, how-sq-steps) + templates/program, content 1, roundtrip ✓ (EW 23/24, 1 exempt), qa-gate ✓, lint ✓, media 15, requests 0 — PUT pending DA token"
     },
     "listing": {
-      "status": "pending",
+      "status": "converted",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
-      "blocks": 0,
+      "blocks": 4,
       "gates": {},
-      "startedAt": null,
+      "startedAt": "2026-12-07T16:04:16.891Z",
       "endedAt": null,
-      "verdict": null
+      "verdict": "listing: blocks 4 (video-grid, card-grid, journey-timeline, events-list) + templates/listing, content 1, roundtrip ✓ (47/62, 15 exempt), qa-gate ✓, lint ✓, media 28, requests 1 — PUT pending DA token"
     },
     "form": {
-      "status": "pending",
+      "status": "converted",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
-      "blocks": 0,
+      "blocks": 2,
       "gates": {},
-      "startedAt": null,
+      "startedAt": "2026-12-07T16:04:16.891Z",
       "endedAt": null,
-      "verdict": null
+      "verdict": "form: blocks 2 (starter-kit, sign-up-form — one block for all 4 Sitecore forms, submission blocked) + templates/form, content 1, roundtrip ✓ (51/66 editable), qa-gate ✓, lint ✓ (cluster files), media 9, requests 0 — PUT pending DA token"
     }
   }
 }

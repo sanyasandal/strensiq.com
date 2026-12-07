@@ -1,0 +1,503 @@
+/* stylelint-disable no-descending-specificity -- each rule group targets one block variant
+   (hero-split.starting-strensiq / page-subnav / pill-callout.kit-contact /
+   video-promo-band.tips / cta-band.support); no two groups match one element */
+
+/* form template — request-a-starter-kit (+ the sign-up / peer-connects / hpp-star siblings).
+   Loaded by scripts.js from page metadata `template: form`. Holds this template's looks of the
+   article cluster's shared blocks (append-only variants, never edits of their block CSS),
+   values from the gated prototype (stardust/prototypes/
+   getting-started-on-strensiq-request-a-starter-kit.css), cascade resolved per width.
+   Every rule is prefixed `body.form main` so it outranks the block CSS that loads after it. */
+
+/* ---------- hero-split (starting-strensiq) — live .starting-strensiq-hero ---------- */
+body.form main .hero-split.starting-strensiq {
+  display: flex;
+  background-color: var(--white);
+}
+
+body.form main .hero-split.starting-strensiq .hero-bg {
+  height: 284px;
+  min-height: 284px;
+  background-color: #f2f2f2;
+}
+
+body.form main .hero-split.starting-strensiq .hero-bg::before {
+  content: none;
+}
+
+body.form main .hero-split.starting-strensiq .hero-bg img {
+  position: relative;
+  top: 40px;
+  height: 284px;
+  max-height: none;
+  object-position: center center;
+}
+
+body.form main .hero-split.starting-strensiq .hero-row {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+body.form main .hero-split.starting-strensiq .content {
+  margin: 240px 0 20px;
+  padding: 0 30px;
+}
+
+/* pre-title + box ride up 12 % of the content (request-for-starterkit, < 992) */
+body.form main .hero-split.starting-strensiq .pre-title {
+  position: relative;
+  bottom: 12%;
+  font-size: 18px;
+  line-height: 18px;
+}
+
+body.form main .hero-split.starting-strensiq .hero-box {
+  position: relative;
+  bottom: 12%;
+  min-height: 0;
+  margin-top: 16px;
+  padding: 45px 33px 33px;
+}
+
+body.form main .hero-split.starting-strensiq .hero-box .header {
+  margin-bottom: 20px;
+  font-size: 42px;
+  line-height: 44px;
+}
+
+body.form main .hero-split.starting-strensiq .hero-text p {
+  margin-bottom: 15px;
+}
+
+/* image set: 1 = >= 992, 2 = 768–991, 3 = < 768 */
+body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-1 {
+  display: none;
+}
+
+body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-3 {
+  display: block;
+}
+
+@media (width >= 768px) {
+  body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-3 {
+    display: none;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width >= 992px) {
+  body.form main .hero-split.starting-strensiq {
+    align-items: stretch;
+    min-height: 717px;
+    background-image: linear-gradient(#f4f4f4, #f4f0f0);
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-bg-count-3 .hero-bg-item-2 {
+    display: none;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-bg {
+    height: 100%;
+    min-height: 0;
+    background-color: transparent;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-bg img {
+    top: 0;
+    height: 100%;
+    max-height: fit-content;
+  }
+
+  body.form main .hero-split.starting-strensiq .content {
+    max-width: 1190px;
+    margin: 140px auto 25px;
+    padding: 0 15px;
+  }
+
+  body.form main .hero-split.starting-strensiq .pre-title {
+    position: static;
+    align-self: flex-start;
+    margin-top: 30px;
+    margin-left: 0;
+    font-size: 28px;
+    line-height: 24px;
+  }
+
+  /* the caption's line break shows below 992 only (live br.d-lg-none) */
+  body.form main .hero-split.starting-strensiq .pre-title br {
+    display: none;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-box {
+    position: static;
+    min-height: 366px;
+    max-width: 45%;
+    margin-top: 0;
+    padding: 57px 40px 50px 50px;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-box .header {
+    margin-bottom: 9px;
+    font-size: 65px;
+    line-height: 62px;
+  }
+
+  body.form main .hero-split.starting-strensiq .hero-text p {
+    margin-bottom: 23px;
+  }
+
+  /* the white curve under the hero ([data-module=HeroModule] .row.mx-0:after, >= 992) */
+  body.form main .hero-split.starting-strensiq .hero-row::after {
+    content: "";
+    position: relative;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100px;
+    border-top-left-radius: 100px;
+    background: var(--white);
+    box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+  }
+}
+
+/* ---------- page-subnav — the starter-kit page's frame (jump button offsets, 1190 grid) ---------- */
+body.form main .page-subnav {
+  min-height: 112px;
+  margin-bottom: 0;
+}
+
+body.form main .page-subnav .jumpbtn {
+  margin: -72px auto 30px;
+}
+
+body.form main .page-subnav .l-grid {
+  max-width: none;
+  padding: 0 30px;
+}
+
+body.form main .page-subnav .l-row {
+  margin: 0;
+}
+
+body.form main .page-subnav .l-col {
+  padding: 0;
+}
+
+@media (width >= 992px) {
+  body.form main .page-subnav .l-grid {
+    max-width: 1190px;
+    padding: 0 15px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.form main .page-subnav .jumpbtn {
+    margin: -70px auto 10px;
+  }
+}
+
+/* ---------- pill-callout (kit-contact) — the OneSource contact pill under the kit,
+   inside the live .starter-kit__content frame; carries the section's bottom padding ---------- */
+body.form main .pill-callout.kit-contact {
+  padding-bottom: 70px;
+}
+
+body.form main .pill-callout.kit-contact .callout-container {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill-block {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill {
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: normal;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 24px 30px 35px;
+  border-radius: 36px;
+  text-align: center;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill-logo {
+  width: 75px;
+  max-width: 75px;
+  height: 75px;
+  margin: 0 0 11px;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill-description {
+  padding: 0;
+  text-align: center;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill-description p {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 26px;
+  letter-spacing: 0.2px;
+  text-align: center;
+}
+
+body.form main .pill-callout.kit-contact .callout-fill a:any-link {
+  color: var(--white);
+}
+
+@media (width >= 992px) {
+  body.form main .pill-callout.kit-contact {
+    padding-bottom: 126px;
+  }
+
+  body.form main .pill-callout.kit-contact .callout-container {
+    padding: 0 0 0 15px;
+  }
+
+  body.form main .pill-callout.kit-contact .callout-fill {
+    flex-direction: row;
+    justify-content: space-around;
+    max-width: 958px;
+    margin: 0 auto;
+    padding: 22px 35px 23px;
+  }
+
+  body.form main .pill-callout.kit-contact .callout-fill-logo {
+    width: 85px;
+    max-width: 85px;
+    height: 85px;
+    margin: 0 26px 0 0;
+  }
+
+  body.form main .pill-callout.kit-contact .callout-fill-description,
+  body.form main .pill-callout.kit-contact .callout-fill-description p {
+    font-size: 18px;
+    line-height: 30px;
+    text-align: left;
+  }
+}
+
+/* ---------- video-promo-band (tips) — live .live-with-confidence-hero.tips-hero ---------- */
+body.form main .video-promo-band.tips {
+  display: block;
+}
+
+body.form main .video-promo-band.tips .hero-bg {
+  height: 284px;
+  min-height: 284px;
+  background-color: #f2f2f2;
+}
+
+body.form main .video-promo-band.tips .hero-bg::before {
+  content: none;
+}
+
+body.form main .video-promo-band.tips .hero-bg img {
+  position: relative;
+  top: 40px;
+  height: 284px;
+  max-height: none;
+  object-position: center center;
+}
+
+body.form main .video-promo-band.tips .hero-row {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+body.form main .video-promo-band.tips .content {
+  margin: 240px 0 20px;
+  padding: 0 30px;
+}
+
+body.form main .video-promo-band.tips .hero-box {
+  min-height: 0;
+  margin-top: -15px;
+  padding: 45px 30px 30px;
+}
+
+body.form main .video-promo-band.tips .hero-box .header {
+  margin-bottom: 20px;
+  font-size: 42px;
+  line-height: 44px;
+}
+
+body.form main .video-promo-band.tips .hero-box .header::before {
+  top: 9px;
+}
+
+body.form main .video-promo-band.tips .video-link-container {
+  margin-top: 18px;
+}
+
+/* image set: 1 = >= 993, 2 = 768–992, 3 = < 768 (the live <source> media) */
+body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-1 {
+  display: none;
+}
+
+body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-3 {
+  display: block;
+}
+
+@media (width >= 768px) {
+  body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-3 {
+    display: none;
+  }
+
+  body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width >= 993px) {
+  body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-2 {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  body.form main .video-promo-band.tips {
+    display: flex;
+    align-items: stretch;
+    min-height: 717px;
+  }
+
+  body.form main .video-promo-band.tips .hero-bg {
+    height: 100%;
+    min-height: 0;
+    background-color: transparent;
+  }
+
+  body.form main .video-promo-band.tips .hero-bg img {
+    top: 0;
+    height: 100%;
+    max-height: fit-content;
+  }
+
+  body.form main .video-promo-band.tips .content {
+    max-width: 100%;
+    margin: 140px 0 30px;
+    padding: 0 15px 0 110px;
+  }
+
+  body.form main .video-promo-band.tips .hero-box {
+    position: relative;
+    bottom: 30%;
+    left: -4%;
+    margin-top: 0;
+    padding: 57px 50px 50px 80px;
+  }
+
+  body.form main .video-promo-band.tips .hero-box .header {
+    font-size: 45px;
+    line-height: 42px;
+  }
+
+  body.form main .video-promo-band.tips .hero-box .header::before {
+    top: 23px;
+  }
+
+  body.form main .video-promo-band.tips .video-link-container {
+    margin-top: 24px;
+  }
+
+  body.form main .video-promo-band.tips .video-link-container p {
+    margin-bottom: 17px;
+  }
+}
+
+/* ---------- cta-band (support) — "LOOKING FOR HPP SUPPORT?" (no l-ten offset column) ---------- */
+body.form main .cta-band.support .cta-content {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 60px 10px;
+  text-align: center;
+}
+
+body.form main .cta-band.support .cta-row {
+  display: block;
+  margin: 0 -15px;
+}
+
+body.form main .cta-band.support .green-bar-section {
+  left: 0;
+  width: auto;
+  padding: 0;
+  text-align: inherit;
+}
+
+body.form main .cta-band.support .title {
+  margin: 0 0 20px;
+  padding: 0 20px;
+  font-size: 45px;
+  line-height: 45px;
+  letter-spacing: 2px;
+}
+
+body.form main .cta-band.support .description {
+  width: auto;
+  margin: 30px 0;
+  padding: 0 20px;
+  text-align: inherit;
+}
+
+body.form main .cta-band.support .description p {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+@media (width >= 768px) {
+  body.form main .cta-band.support .button-holder a.button:any-link {
+    max-width: none;
+    font-size: 16px;
+  }
+}
+
+@media (width >= 992px) {
+  body.form main .cta-band.support .cta-content {
+    padding: 80px 0 80px 80px;
+    text-align: left;
+  }
+
+  body.form main .cta-band.support .title {
+    margin-bottom: 25px;
+    padding: 0;
+  }
+
+  body.form main .cta-band.support .description {
+    width: 84%;
+    margin: 0 0 45px;
+    padding: 0;
+  }
+
+  body.form main .cta-band.support .description p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}

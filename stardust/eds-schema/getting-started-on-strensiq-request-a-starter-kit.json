@@ -1,0 +1,952 @@
+{
+ "source": "file:///Users/ssandal/repos/dummy_repos/strensiq.com/stardust/.work/rollout/form/proto-sections.html",
+ "width": 1440,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hpp-dtc-m-hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Becky, caregiver hpp star and Juliana, who lives with HPP"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "StartING STRENSIQ with courage"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Coping with hypophosphatasia (HPP) can be difficult, but starting treatment shouldn’t have to be. The STRENSIQ Patient Starter Kit is equipped with tools to help familiarize you with STRENSIQ® (asfotase alfa)."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "pagesubnav",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "REQUEST A STARTER Kit"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "WHAT’S INSIDE",
+     "href": "#whatsinside"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "HOW TO REQUEST",
+     "href": "#howtorequest"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": []
+  },
+  {
+   "section": "hpp-dtc-m-starter-kit",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What’s in the strensiq Patient starter kit?"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "STRENSIQ patient brochure",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "SYMPTOM TRACKER AND LOG",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "US PRESCRIBING INFORMATION",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "WELCOME LETTER",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "PATIENT EDUCATION EVENT CARD",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "OneSource™ BROCHURE",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "MEDICAL ALERT CARD",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "FACEBOOK CARD",
+     "href": "#"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "×"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "STRENSIQ Patient Brochure"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Detailed information on how STRENSIQ works and what to expect while taking treatment"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Symptom Tracker and Log"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "A journal to help track symptoms and prepare for doctor’s visits"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "US Prescribing Information"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Complete safety and efficacy information about STRENSIQ"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Welcome Letter"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "An overview of OneSource™ and what’s included in your STRENSIQ Patient Starter Kit"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Patient Education Event Card"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Information about HPP educational programs for patients and caregivers"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "OneSource™ Brochure"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "An overview of services provided by OneSource™"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Medical Alert Card"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "A wallet-sized card to help inform emergency room staff, doctors, or care providers of your condition and STRENSIQ’s effects on your labs"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Facebook Card"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Information about how to join and connect with STRENSIQ’s online communities"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 17,
+   "repeats": [
+    {
+     "unitSelector": "DIV.starter-kit__col",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 4,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "hpp-dtc-callout-fill-block",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "As you review these materials, remember that you can always talk with a OneSource™ Case Manager at or email ."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "1.888.765.4747",
+     "href": "tel:18887654747"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "OneSource@alexion.com",
+     "href": "mailto: OneSource@alexion.com"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "hpp-dtc-m-next-steps-form",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Take the next step with strensiq"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Once a doctor prescribes STRENSIQ, you or your caregiver can request a STRENSIQ Patient Starter Kit through OneSource™."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Fill out the form below, call , or visit to request yours."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "1.888.765.4747",
+     "href": "tel:+1-888-765-4747"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "AlexionOneSource.com",
+     "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=gettingstarted_link"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "* Required"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "First name*"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "First name is required."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Last name*"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Last name is required."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Email*"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Email is required."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "ZIP code*"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Zip code is required."
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "I give , or third-party companies working on behalf of Alexion, permission to provide promotional information to me or otherwise contact me about Alexion products, services, programs, or other topics that Alexion thinks may interest me. Alexion will not sell or transfer my information to any unrelated third party for marketing purposes without my express permission. I understand that I can opt-out of these communications at any time by contacting Alexion, as provided for on the communication. For more details, please see our ."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Opt-in:"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Alexion",
+     "href": "https://alexion.com/"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "Privacy Notice",
+     "href": "https://alexion.com/Legal#privacynotice"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Required"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "18 or older*:"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "By checking this box, I confirm I am 18 years of age or older."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Required"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.form-row",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.form-group",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.form-group",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.form-group",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 2,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "hpp-dtc-m-hero",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "GETTING STARTED ON STRENSIQ"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Hear others talk about starting and staying on STRENSIQ."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "hpp-dtc-looking-for-resources",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "LOOKING FOR HPP SUPPORT?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "In the STRENSIQ Patient Starter Kit, you’ll find helpful information about beginning treatment. Learn about more resources available to people living with HPP and their loved ones."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "RESOURCES",
+     "href": "https://strensiq.com/getting-started-on-strensiq/resources"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "isi",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING & INDICATION"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "+"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "-"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "What is the most important information I should know about STRENSIQ® (asfotase alfa)?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "difficulty breathing"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "choking sensation"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "swelling of your eyes, lips, or tongue"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "dizziness"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "nausea or vomiting"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "fever"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "headache"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "sweating"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "feeling irritable"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "chills"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "skin redness"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "skin rash or hives"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "itching or numbness of the tongue, lips, cheeks, or gums"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "What are the other possible side effects of STRENSIQ?"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "STRENSIQ may cause other serious side effects, including:"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Lipodystrophy is common and has happened after several months in people treated with STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "skin thickening or pits at the injection site (lipodystrophy)."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "calcium build-up in the eyes and kidneys."
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite."
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "immune-related effects."
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects."
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "The most common side effects of STRENSIQ include"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "have had an allergic reaction to STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "including prescription and over-the-counter medicines, vitamins, and herbal supplements."
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Tell your healthcare provider about all the medicines you take,"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to"
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "www.hppregistry.com",
+     "href": "https://hppregistry.com/"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/ medwatch."
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "INDICATION"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "STRENSIQ® (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP)."
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "What is STRENSIQ?"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Please see the full , including Boxed WARNING regarding severe allergic (hypersensitivity) reaction."
+    },
+    {
+     "role": "cta",
+     "order": 42,
+     "text": "Prescribing Information and Patient Information",
+     "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING & INDICATION"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "What is the most important information I should know about STRENSIQ® (asfotase alfa)?"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions."
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "difficulty breathing"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "choking sensation"
+    },
+    {
+     "role": "body",
+     "order": 49,
+     "text": "swelling of your eyes, lips, or tongue"
+    },
+    {
+     "role": "body",
+     "order": 50,
+     "text": "dizziness"
+    },
+    {
+     "role": "body",
+     "order": 51,
+     "text": "nausea or vomiting"
+    },
+    {
+     "role": "body",
+     "order": 52,
+     "text": "fever"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "headache"
+    },
+    {
+     "role": "body",
+     "order": 54,
+     "text": "sweating"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "feeling irritable"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "chills"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "skin redness"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "skin rash or hives"
+    },
+    {
+     "role": "body",
+     "order": 59,
+     "text": "itching or numbness of the tongue, lips, cheeks, or gums"
+    },
+    {
+     "role": "body",
+     "order": 60,
+     "text": "What are the other possible side effects of STRENSIQ?"
+    },
+    {
+     "role": "body",
+     "order": 61,
+     "text": "STRENSIQ may cause other serious side effects, including:"
+    },
+    {
+     "role": "body",
+     "order": 62,
+     "text": "Lipodystrophy is common and has happened after several months in people treated with STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "skin thickening or pits at the injection site (lipodystrophy)."
+    },
+    {
+     "role": "body",
+     "order": 64,
+     "text": "People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "calcium build-up in the eyes and kidneys."
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite."
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "immune-related effects."
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects."
+    },
+    {
+     "role": "body",
+     "order": 69,
+     "text": "The most common side effects of STRENSIQ include"
+    },
+    {
+     "role": "body",
+     "order": 70,
+     "text": "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:"
+    },
+    {
+     "role": "body",
+     "order": 71,
+     "text": "have had an allergic reaction to STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 72,
+     "text": "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby."
+    },
+    {
+     "role": "body",
+     "order": 73,
+     "text": "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ."
+    },
+    {
+     "role": "body",
+     "order": 74,
+     "text": "including prescription and over-the-counter medicines, vitamins, and herbal supplements."
+    },
+    {
+     "role": "body",
+     "order": 75,
+     "text": "Tell your healthcare provider about all the medicines you take,"
+    },
+    {
+     "role": "body",
+     "order": 76,
+     "text": "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to"
+    },
+    {
+     "role": "cta",
+     "order": 77,
+     "text": "www.hppregistry.com",
+     "href": "https://hppregistry.com/"
+    },
+    {
+     "role": "body",
+     "order": 78,
+     "text": "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/ medwatch."
+    },
+    {
+     "role": "body",
+     "order": 79,
+     "text": "INDICATION"
+    },
+    {
+     "role": "body",
+     "order": 80,
+     "text": "STRENSIQ (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP)."
+    },
+    {
+     "role": "body",
+     "order": 81,
+     "text": "What is STRENSIQ?"
+    },
+    {
+     "role": "body",
+     "order": 82,
+     "text": "Please see the full and , including Boxed WARNING regarding severe allergic (hypersensitivity) reaction."
+    },
+    {
+     "role": "cta",
+     "order": 83,
+     "text": "Prescribing Information",
+     "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+     "role": "cta",
+     "order": 84,
+     "text": "Patient Information",
+     "href": "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 28,
+   "repeats": [
+    {
+     "unitSelector": "P.isi__paragraph",
+     "count": 9,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "UL.isi__list",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 13
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "P.isi__paragraph",
+     "count": 9,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "UL.isi__list",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 13
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "LI.",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

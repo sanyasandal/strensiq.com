@@ -1,0 +1,724 @@
+/* stylelint-disable no-descending-specificity -- each rule group targets one disjoint section
+   style or block variant; no two groups match one element */
+
+/* program template — the /what-is-strensiq/* pages (how-strensiq-works, how-strensiq-helps).
+   Loaded by scripts.js from page metadata `template: program`. Values from the gated prototype
+   (stardust/prototypes/what-is-strensiq-how-strensiq-works.css), cascade resolved per width.
+   Section styles (section-metadata `style`) for the default-content sections:
+     twoup    — "ALP HELPS FORM HEALTHY BONES": heading + copy left, illustration right
+                (live FullStack .twoup); the copy is the authored <p>, the illustration the
+                image paragraph
+     grey     — "STRENSIQ REPLACES ALP": the grey centred stack whose head sits above the
+                how-sq-steps block (live CenteredFullStack.grey)
+     centered — a centred stack (live CenteredFullStack): heading + copy
+       + chart   — "STRENSIQ HELPS FORM HEALTHY BONES": + the chart, phone artwork first,
+                   desktop artwork second (live img.d-md-none / img.d-md-block)
+       + treats  — the closing note under the chart (live .strensiq-treats.mt-0.pt-0)
+   Append-only variant groups for blocks owned by other clusters (never edited in their
+   folders): hero-split.how-sq-helps, video-promo-band.rwm, cta-band.strensiq, and the program
+   deltas of page-subnav and patient-support-promo.
+   Selectors reach authored prose by element / descendant / :has() only (EW10). */
+
+/* ---------- shared frame: .l-grid (1200 max; 20 / 60 / 25 px) + .l-row (-20 / -20 / -10 px)
+   + .l-ten (8.333 % offset, 83.333 % wide; 20 px, 0 below 768 on .how-sq-works) — the wrapper
+   padding puts the content box on the live .l-ten content box ---------- */
+body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 calc(8.3333% + 12.5px);
+}
+
+body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper p {
+  font-family: var(--font-body);
+  font-size: calc(16px + 2 * ((100vw - 320px) / 880));
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+@media (width >= 768px) {
+  body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper {
+    padding: 0 calc(8.3333% + 53.333px);
+  }
+}
+
+@media (width >= 1024px) {
+  body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper {
+    padding: 0 calc(8.3333% + 20px);
+  }
+}
+
+/* .page-content sub (PO4) — no line-box growth */
+body.program main .section .default-content-wrapper sub {
+  position: relative;
+  bottom: -0.25em;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+@media (width >= 1200px) {
+  body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper {
+    padding: 0 120px;
+  }
+
+  body.program main .section:is(.twoup, .grey, .centered) .default-content-wrapper p {
+    font-size: 18px;
+  }
+}
+
+/* ---------- twoup (live FullStack .twoup; the source's duplicate phone heading is one h2) */
+body.program main .section.twoup {
+  margin-top: calc(6rem + 0.25vw);
+}
+
+body.program main .section.twoup .default-content-wrapper h2 {
+  position: relative;
+  margin: 0 0 3rem;
+  padding-bottom: 0;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 1.22px;
+  text-align: center;
+}
+
+body.program main .section.twoup .default-content-wrapper p {
+  margin: calc(3rem + 0.25vw + 20px) 0 0;
+  color: var(--text);
+  text-align: center;
+}
+
+body.program main .section.twoup .default-content-wrapper p:has(picture, img) {
+  margin: 0;
+  padding: 0 5rem;
+  line-height: 0;
+}
+
+body.program main .section.twoup .default-content-wrapper :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (width <= 767px) {
+  body.program main .section.twoup .default-content-wrapper p {
+    font-size: 16px;
+  }
+}
+
+/* >= 576: .row > .col-sm-8 (heading + copy, vertically centred) | .col-sm-4 (illustration);
+   the 15 px column gutters as a 30 px gap between the two content boxes */
+@media (width >= 576px) {
+  body.program main .section.twoup .default-content-wrapper {
+    display: grid;
+    grid-template-columns: calc((100% + 30px) * 2 / 3 - 30px) calc((100% + 30px) / 3 - 30px);
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: 30px;
+    align-items: start;
+  }
+
+  body.program main .section.twoup .default-content-wrapper h2 {
+    grid-area: 2 / 1;
+    margin: calc(3rem + 0.25vw) 0 0;
+    text-align: left;
+  }
+
+  body.program main .section.twoup .default-content-wrapper p {
+    grid-area: 3 / 1;
+    margin-top: 20px;
+  }
+
+  body.program main .section.twoup .default-content-wrapper p:has(picture, img) {
+    grid-area: 1 / 2 / 5 / 3;
+    align-self: center;
+  }
+}
+
+@media (width >= 768px) {
+  body.program main .section.twoup .default-content-wrapper p {
+    text-align: left;
+  }
+
+  body.program main .section.twoup .default-content-wrapper p:has(picture, img) {
+    padding: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  body.program main .section.twoup {
+    margin-top: calc(10rem + 0.25vw);
+  }
+
+  body.program main .section.twoup .default-content-wrapper h2 {
+    margin-top: 0;
+  }
+}
+
+/* ---------- centred stacks: grey + centered (live CenteredFullStack) ---------- */
+body.program main .section:is(.grey, .centered) {
+  display: flow-root;
+  padding-bottom: calc(6rem + 0.25vw);
+  background-color: var(--white);
+  text-align: center;
+}
+
+body.program main .section:is(.grey, .centered) .default-content-wrapper h2 {
+  margin: 0;
+  padding: 0;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: calc(41px + 4 * ((100vw - 320px) / 880));
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+
+body.program main .section:is(.grey, .centered) .default-content-wrapper h2 + p {
+  margin-top: 30px;
+}
+
+@media (width >= 1200px) {
+  body.program main .section:is(.grey, .centered) .default-content-wrapper h2 {
+    font-size: 45px;
+  }
+}
+
+/* grey: margin 150 px after the callout (75 px below 768), .l-grid.mt-5.mb-5 + h2 60 px */
+body.program main .section.grey {
+  margin-top: 150px;
+  background-color: #f8f8f8;
+}
+
+body.program main .section.grey .default-content-wrapper h2 {
+  margin-top: 60px;
+}
+
+body.program main .section.grey .default-content-wrapper p {
+  max-width: 760px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (width <= 767px) {
+  body.program main .section.grey {
+    margin-top: 75px;
+  }
+}
+
+/* centered: padding-top 6 rem below 1024 (0 above), the headline's .mt-5 */
+body.program main .section.centered {
+  padding-top: calc(6rem + 0.25vw);
+}
+
+body.program main .section.centered .default-content-wrapper h2 {
+  margin-top: 3rem;
+}
+
+@media (width >= 1024px) {
+  body.program main .section.centered {
+    padding-top: 0;
+  }
+}
+
+/* chart: the copy's line break shows from 992 (live br.d-none.d-lg-block); the artwork sits
+   in .l-col-8.l-col-push-2 (>= 1024) / .l-col-12--md (below) — margins relative to the l-ten
+   content box C: 10 % + 4 px (>= 1024), −(10 % + 4 px) (768–1023), 10 px − 10 % (< 768) */
+body.program main .section.chart .default-content-wrapper br {
+  display: none;
+}
+
+body.program main .section.chart .default-content-wrapper p:has(picture, img) {
+  margin: 50px calc(10px - 10%) 0;
+  line-height: 0;
+}
+
+body.program main .section.chart .default-content-wrapper img {
+  display: block;
+  width: 267px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* phone artwork first, desktop artwork second */
+body.program main .section.chart .default-content-wrapper p:has(picture, img) ~ p:has(picture, img) {
+  display: none;
+}
+
+@media (width >= 768px) {
+  body.program main .section.chart .default-content-wrapper p:has(picture, img) {
+    margin: 50px calc(-10% - 4px) 0;
+  }
+
+  body.program main .section.chart .default-content-wrapper p:has(picture, img):has(~ p :is(picture, img)) {
+    display: none;
+  }
+
+  body.program main .section.chart .default-content-wrapper p:has(picture, img) ~ p:has(picture, img) {
+    display: block;
+  }
+
+  body.program main .section.chart .default-content-wrapper img {
+    width: 100%;
+  }
+}
+
+@media (width >= 992px) {
+  body.program main .section.chart .default-content-wrapper br {
+    display: inline;
+  }
+}
+
+@media (width >= 1024px) {
+  body.program main .section.chart .default-content-wrapper p:has(picture, img) {
+    margin: 50px calc(10% + 4px) 0;
+  }
+}
+
+/* treats: .mt-0.pt-0 (−3 rem below 768); the empty source h2's `h2 + *` 30 px */
+body.program main .section.treats {
+  margin-top: 0;
+  padding-top: 30px;
+}
+
+@media (width <= 767px) {
+  body.program main .section.treats {
+    margin-top: -3rem;
+  }
+}
+
+/* ---------- hero-split.how-sq-helps (live HeroModule .internal-hero.how-sq-helps) — deltas
+   on the block's generic internal hero ---------- */
+body.program .hero-split.how-sq-helps .hero-bg-item + .hero-bg-item {
+  display: none;
+}
+
+/* image set: 1 = >= 993, 414–767 and < 375; 2 = tablet 768–992; 3 = 375–413 */
+@media (width >= 375px) and (width <= 413px) {
+  body.program .hero-split.how-sq-helps .hero-bg-count-3 .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-bg-count-3 .hero-bg-item-3 {
+    display: block;
+  }
+}
+
+@media (width >= 768px) and (width <= 992px) {
+  body.program .hero-split.how-sq-helps :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.program .hero-split.how-sq-helps :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+body.program .hero-split.how-sq-helps .hero-bg {
+  z-index: 1;
+}
+
+body.program .hero-split.how-sq-helps .hero-bg img {
+  height: 32.4rem;
+  object-position: 40%;
+}
+
+/* the white curve under the photo (.row.mx-0::after) */
+body.program .hero-split.how-sq-helps .hero-row::after {
+  content: "";
+  position: relative;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100px;
+  border-top-left-radius: 100px;
+  background: #fff;
+  box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+}
+
+body.program .hero-split.how-sq-helps .content {
+  margin-top: 19rem;
+}
+
+/* the headline's line break shows from 768 only (live br.d-none.d-md-block) */
+body.program .hero-split.how-sq-helps .header br {
+  display: none;
+}
+
+body.program .hero-split.how-sq-helps .hero-box .header {
+  font-size: 42px;
+  letter-spacing: 1.22px;
+}
+
+body.program .hero-split.how-sq-helps .hero-text p {
+  line-height: 2.6rem;
+  letter-spacing: 0.16px;
+}
+
+@media (width >= 425px) {
+  body.program .hero-split.how-sq-helps .content {
+    margin-top: 22rem;
+  }
+}
+
+@media (width >= 768px) {
+  body.program .hero-split.how-sq-helps .hero-bg img {
+    height: 100%;
+    max-height: 37.1rem;
+    object-position: 40%;
+  }
+
+  body.program .hero-split.how-sq-helps .content {
+    margin-top: 24rem;
+  }
+
+  body.program .hero-split.how-sq-helps .header br {
+    display: inline;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-box {
+    padding: 4.5rem 3rem 3rem;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-box .header {
+    font-size: 5.6rem;
+    line-height: 5.6rem;
+    letter-spacing: 0.1rem;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-text p {
+    line-height: 3rem;
+  }
+}
+
+@media (width >= 768px) and (width <= 1023px) {
+  body.program .hero-split.how-sq-helps .hero-box {
+    min-height: 25.3rem;
+  }
+}
+
+@media (width <= 1023px) {
+  body.program .hero-split.how-sq-helps {
+    background: #fff;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-bg {
+    top: 0;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-bg::before {
+    display: none;
+  }
+
+  body.program .hero-split.how-sq-helps .content {
+    left: 0;
+    z-index: 2;
+    width: 100%;
+  }
+}
+
+@media (width >= 992px) {
+  /* [data-module=HeroModule] align-items: center out-ranks the module's >= 992 stretch */
+  body.program .hero-split.how-sq-helps {
+    align-items: center;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-bg img {
+    height: 100%;
+    min-height: auto;
+    max-height: 608px;
+    object-position: 75%;
+  }
+
+  body.program .hero-split.how-sq-helps .content {
+    margin-top: 14.1rem;
+    margin-bottom: 7px;
+    padding-right: 7rem;
+    padding-left: 15px;
+  }
+
+  body.program .hero-split.how-sq-helps .pre-title {
+    bottom: 1.5rem;
+    line-height: 32px;
+    letter-spacing: 1px;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-box {
+    left: 5%;
+    padding: 5.7rem 5rem 5rem;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-box .header {
+    font-size: 6.5rem;
+    line-height: 6.2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  body.program .hero-split.how-sq-helps {
+    background: linear-gradient(#f4f4f4, #f4f0f0);
+  }
+
+  /* the generic hero's 1024–1188 6 % caption inset is not on this module */
+  body.program .hero-split.how-sq-helps .pre-title {
+    margin-left: 0;
+  }
+}
+
+@media (width >= 1366px) {
+  body.program .hero-split.how-sq-helps .hero-bg img {
+    max-height: 677px;
+  }
+
+  body.program .hero-split.how-sq-helps .hero-box {
+    max-width: 55%;
+  }
+}
+
+@media (width >= 2027px) {
+  body.program .hero-split.how-sq-helps .hero-bg img {
+    max-height: 772px;
+  }
+}
+
+/* ---------- page-subnav — program deltas (live PageSubnav on this template) ---------- */
+body.program .page-subnav {
+  margin-bottom: 0;
+}
+
+@media (width >= 992px) {
+  body.program .page-subnav {
+    border-top-left-radius: 70px;
+    background-color: var(--white);
+  }
+}
+
+@media (width >= 1024px) {
+  body.program .page-subnav .jumpbtn {
+    margin-top: -85px;
+  }
+}
+
+/* ---------- video-promo-band.rwm (live section.rwm-hero: the internal hero module with the
+   live-with-confidence / tips modifiers, Wistia popover ob77y2e82u) ---------- */
+body.program .video-promo-band.rwm .hero-bg::before {
+  display: none;
+}
+
+body.program .video-promo-band.rwm .hero-bg img {
+  height: 32.4rem;
+  object-position: 40%;
+}
+
+body.program .video-promo-band.rwm .content {
+  max-width: 1100px;
+  margin-top: 25rem;
+}
+
+body.program .video-promo-band.rwm .hero-box .header {
+  font-size: 42px;
+  letter-spacing: 1.22px;
+}
+
+body.program .video-promo-band.rwm .hero-box p {
+  letter-spacing: 0.16px;
+}
+
+@media (width <= 767px) {
+  body.program .video-promo-band.rwm .hero-bg {
+    background-color: #f8f8f8;
+  }
+}
+
+@media (width <= 1023px) {
+  body.program .video-promo-band.rwm .hero-bg img {
+    top: 20px;
+  }
+}
+
+@media (width >= 768px) {
+  body.program .video-promo-band.rwm .hero-bg img {
+    height: 100%;
+    max-height: 37.1rem;
+  }
+
+  body.program .video-promo-band.rwm .content {
+    margin-top: 24.6rem;
+  }
+
+  body.program .video-promo-band.rwm .hero-box {
+    padding: 4.5rem 3rem 3rem;
+  }
+
+  body.program .video-promo-band.rwm .hero-box .header {
+    font-size: 5.6rem;
+    line-height: 5.6rem;
+    letter-spacing: 0.1rem;
+  }
+}
+
+@media (width >= 768px) and (width <= 1023px) {
+  body.program .video-promo-band.rwm .hero-box {
+    min-height: 25.3rem;
+  }
+}
+
+@media (width >= 992px) {
+  body.program .video-promo-band.rwm {
+    margin-bottom: 70px;
+  }
+
+  body.program .video-promo-band.rwm .hero-bg img {
+    min-height: auto;
+    max-height: 608px;
+    object-position: 75%;
+  }
+
+  body.program .video-promo-band.rwm .content {
+    flex-direction: column;
+    margin-top: 14.1rem;
+  }
+
+  body.program .video-promo-band.rwm .hero-box {
+    max-width: 60%;
+    padding: 5.7rem 5rem 5rem 8rem;
+  }
+
+  body.program .video-promo-band.rwm .hero-box .header {
+    margin-bottom: 0.9rem;
+    font-size: 6.5rem;
+    line-height: 6.2rem;
+  }
+
+  body.program .video-promo-band.rwm .hero-box .header::before {
+    top: 2.3rem;
+    left: -12rem;
+  }
+
+  body.program .video-promo-band.rwm .video-link-container p {
+    margin-bottom: 1.7rem;
+  }
+}
+
+@media (width >= 1366px) {
+  body.program .video-promo-band.rwm .hero-bg img {
+    max-height: 677px;
+  }
+
+  body.program .video-promo-band.rwm .content {
+    max-width: 1286px;
+  }
+
+  body.program .video-promo-band.rwm .hero-box {
+    max-width: 53.8rem;
+  }
+}
+
+@media (width >= 2027px) {
+  body.program .video-promo-band.rwm .hero-bg img {
+    max-height: 772px;
+  }
+}
+
+/* ---------- cta-band.strensiq (live div.looking-for-strensiq "STRENSIQ CAN HELP…") ---------- */
+body.program .cta-band.strensiq .cta-content {
+  padding: 8rem 15px;
+}
+
+body.program .cta-band.strensiq .green-bar-section {
+  float: left;
+  padding: 0 20px;
+}
+
+body.program .cta-band.strensiq .title {
+  margin-bottom: 3rem;
+  font-weight: 700;
+  letter-spacing: 1.57px;
+}
+
+body.program .cta-band.strensiq .description {
+  width: auto;
+  margin: 0 0 4.5rem;
+  padding: 0;
+}
+
+body.program .cta-band.strensiq .button-holder a.button:any-link {
+  max-width: none;
+  font-size: 16px;
+}
+
+@media (width <= 991px) {
+  body.program .cta-band.strensiq .cta-content,
+  body.program .cta-band.strensiq .description {
+    text-align: center;
+  }
+}
+
+@media (width >= 992px) {
+  body.program .cta-band.strensiq .description {
+    width: 84%;
+  }
+}
+
+@media (width >= 1024px) {
+  body.program .cta-band.strensiq .green-bar-section {
+    padding: 0 20px;
+  }
+}
+
+/* .container padding-right 0 from 1366 */
+@media (width >= 1366px) {
+  body.program .cta-band.strensiq .cta-content {
+    padding-right: 0;
+  }
+}
+
+/* ---------- patient-support-promo — program deltas: the title is 45 px / 0.035 em (42 px
+   below 768), the photo keeps the 992 offset (−2 %) until 1300 (what-is-hpp: −15 % from
+   1200) ---------- */
+body.program .patient-support-promo .ps-title {
+  font-size: 45px;
+  letter-spacing: 0.035em;
+}
+
+@media (width <= 767px) {
+  body.program .patient-support-promo .ps-title {
+    font-size: 42px;
+  }
+
+  body.program .patient-support-promo .quote-box p:where(:not(.manager p)) {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1200px) and (width <= 1299px) {
+  body.program .patient-support-promo .ps-img-container {
+    left: -2%;
+  }
+}
+
+@media (width <= 767px) {
+  body.program .cta-band.strensiq .green-bar-section {
+    padding: 0 10px;
+  }
+
+  body.program .cta-band.strensiq .title {
+    padding: 0;
+  }
+
+  body.program .cta-band.strensiq .description p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
+
+/* ---------- ISI — styles/how-strensiq-helps.css L737 `div>div>div:nth-child(1)>p>strong
+   { letter-spacing: .77px }`: the /what-is-strensiq/* pages load that sheet and the selector
+   reaches every ISI paragraph lead, tray and in-page (journal § Canon merge) ---------- */
+body.program .isi :is(.isi-scroll, .isi-in-page-wrap) p > strong {
+  letter-spacing: 0.77px;
+}

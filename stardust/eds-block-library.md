@@ -80,3 +80,21 @@ block named after the live class, recorded here by the owning cluster).
 |---|---|---|---|---|---|
 | how-doctor-diagnose | what-is-hpp "How a doctor may diagnose HPP" figure band | — | template-slotted | article | what-is-hpp |
 | specialist-help | what-is-hpp "Specialists who can help" grid | — | reconstructive | article | what-is-hpp |
+
+## Variants added by the form cluster (template CSS `templates/form/form.css`, `body.form main`)
+- hero-split `starting-strensiq` · page-subnav frame (form) · pill-callout `kit-contact` · video-promo-band `tips` · cta-band `support`
+
+## Added by the program cluster (C-archetype, 2026-12-07)
+| block | covers | variants | decode tier | owner | pages |
+|---|---|---|---|---|---|
+| how-sq-steps | how-strensiq-works #howstrensiqworksinthebody picture steps (grey section repeat group; head stays default content) | `narrow` row word (cell 3) | reconstructive | program | how-strensiq-works |
+- iq-callout variant `spaced` (#iq2); its `body.article` look serves what-is-hpp. data-table: genuine `<table>`
+  from bold leading header rows (empty header cell = colspan), default = side-effects look, variant `studies`.
+- Variants in `templates/program/program.css` (`body.program`): hero-split `how-sq-helps` · page-subnav deltas ·
+  video-promo-band `rwm` · cta-band `strensiq` · patient-support-promo deltas · section styles twoup / grey /
+  centered (+ chart, treats).
+
+## Listing cluster (C-archetype, 2026-12-07)
+- Blocks: video-grid (Wistia popover dialog), card-grid (`two-up`; per-card `logo` / `medium` / `wide`), journey-timeline
+  (title + the source's single timeline image; tap-to-zoom < 1024), events-list (interim captured state — no API call).
+- Variants (template CSS `templates/listing/listing.css`): hero-split `strensiq-videos`, page-subnav `strensiq-videos`.

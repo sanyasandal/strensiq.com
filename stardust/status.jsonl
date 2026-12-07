@@ -85,3 +85,15 @@
 {"ts":"2026-12-07T16:02:23Z","skill":"stardust:deploy","phase":"7-blocks","event":"end","track":"article","detail":"article: 11 blocks (hero-split, page-subnav, skeleton-hotspots, video-promo-band, patient-support-promo, cta-band, pill-callout, how-doctor-diagnose, specialist-help, faq, do-dont) + templates/article; roundtrip 0 red, lint clean"}
 {"ts":"2026-12-07T16:02:23Z","skill":"stardust:deploy","phase":"9-content","event":"start","track":"article","detail":"content/what-is-hpp.html"}
 {"ts":"2026-12-07T16:03:00Z","skill":"stardust:deploy","phase":"9-content","event":"end","track":"article","detail":"content/what-is-hpp.html authored; stopped before PUT"}
+{"ts":"2026-12-07T16:06:40Z","skill":"stardust:deploy","phase":"7-blocks","event":"start","track":"listing","detail":"listing cluster: video-grid, card-grid, journey-timeline, events-list + listing template"}
+{"ts":"2026-12-07T16:11:24Z","skill":"stardust:deploy","phase":"7-blocks","event":"start","track":"program","detail":"program cluster: iq-callout, data-table, how-sq-steps + template program"}
+{"ts":"2026-12-07T16:19:00Z","skill":"stardust:deploy","phase":"7-blocks","event":"start","track":"form"}
+{"ts":"2026-12-07T16:27:47Z","skill":"stardust:deploy","phase":"7-blocks","event":"end","track":"form","detail":"starter-kit + sign-up-form + form template variants; roundtrip 0 red"}
+{"ts":"2026-12-07T16:27:47Z","skill":"stardust:deploy","phase":"9-content","event":"start","track":"form"}
+{"ts":"2026-12-07T16:27:47Z","skill":"stardust:deploy","phase":"9-content","event":"end","track":"form","detail":"request-a-starter-kit content + 9 media; stopped before PUT"}
+{"ts":"2026-12-07T16:38:54Z","skill":"stardust:deploy","phase":"7-blocks","event":"end","track":"program","detail":"iq-callout, data-table, how-sq-steps + templates/program; roundtrip 0 red, lint clean","artifact":"stardust/eds-conversion-log-program.md"}
+{"ts":"2026-12-07T16:38:54Z","skill":"stardust:deploy","phase":"9-content","event":"start","track":"program","detail":"content/what-is-strensiq/how-strensiq-works.html"}
+{"ts":"2026-12-07T16:38:54Z","skill":"stardust:deploy","phase":"9-content","event":"end","track":"program","detail":"how-strensiq-works authored, sanitised, lints 0 red, stopped before PUT","artifact":"content/what-is-strensiq/how-strensiq-works.html"}
+{"ts":"2026-12-07T16:40:45Z","skill":"stardust:deploy","phase":"7-blocks","event":"end","track":"listing","detail":"video-grid, card-grid, journey-timeline, events-list + templates/listing (hero-split/page-subnav strensiq-videos variants); roundtrip 0 red, lint clean","artifact":"stardust/eds-conversion-log-listing.md"}
+{"ts":"2026-12-07T16:40:45Z","skill":"stardust:deploy","phase":"9-content","event":"start","track":"listing","detail":"content/getting-started-on-strensiq/strensiq-videos.html"}
+{"ts":"2026-12-07T16:40:45Z","skill":"stardust:deploy","phase":"9-content","event":"end","track":"listing","detail":"strensiq-videos content + media-listing.json (28 files); stopped before PUT","artifact":"content/getting-started-on-strensiq/strensiq-videos.html"}

@@ -1,0 +1,169 @@
+/* stylelint-disable no-descending-specificity -- the rule groups target disjoint rows (header
+   row 1 / header row 2 / body rows / the studies label column); no two groups set one property
+   on one cell in an order-dependent way */
+
+/* data-table — the how-strensiq-helps clinical tables, values read off the source artwork
+   (stardust/current/assets/media/strensiq-side-effectsB-*.svg, stq-chart-studied-all-ages-*.svg:
+   fills, opacities, cell boxes) and the page's type (Azo Sans → the canon body face, #343434).
+   The table lays out at the artwork width; data-table.js zooms it down to narrower columns. */
+.data-table {
+  font-family: var(--font-body);
+}
+
+.data-table .data-table-frame {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.data-table table {
+  width: 1160px;
+  border-collapse: separate;
+  border-spacing: 2px 1px;
+  background-color: var(--white);
+  color: var(--text);
+  table-layout: fixed;
+}
+
+.data-table :is(th, td) {
+  padding: 10px 12px;
+  font-size: 17px;
+  line-height: 24px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.data-table :is(th, td) p {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.data-table th {
+  font-weight: 700;
+}
+
+.data-table td {
+  font-weight: 400;
+}
+
+.data-table sup {
+  font-size: 60%;
+  line-height: 0;
+}
+
+/* ---------- default: the side-effects table (header band #005d55, lime rows at 32.1 %) ---------- */
+.data-table .artwork-columns .col-1 {
+  width: 303px;
+}
+
+.data-table .artwork-columns :is(.col-2, .col-3) {
+  width: 213px;
+}
+
+.data-table .artwork-columns :is(.col-4, .col-5) {
+  width: 212px;
+}
+
+.data-table thead tr:first-child th {
+  height: 66px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-size: 18px;
+}
+
+.data-table thead tr + tr th,
+.data-table tbody tr:nth-child(even) :is(th, td) {
+  background-color: rgb(105 190 40 / 32.1%);
+}
+
+.data-table thead tr + tr th {
+  height: 96px;
+  font-size: 16px;
+}
+
+.data-table tbody :is(th, td) {
+  height: 75px;
+  background-color: rgb(223 238 213 / 32.1%);
+}
+
+/* ---------- studies: one colour per study column, the row labels bare on the left ---------- */
+.data-table.studies .data-table-frame {
+  max-width: 1158px;
+}
+
+.data-table.studies table {
+  width: 1194px;
+  border-spacing: 18px 0;
+  margin: 0 -18px;
+}
+
+.data-table.studies .artwork-columns .col-1 {
+  width: 124px;
+}
+
+.data-table.studies .artwork-columns :is(.col-2, .col-3, .col-4, .col-5) {
+  width: 240px;
+}
+
+.data-table.studies :is(th, td) {
+  --study: var(--lime);
+  --study-rule: #24b717;
+
+  height: auto;
+  padding: 8px 10px;
+  border-right: 1px solid var(--study-rule);
+  border-left: 1px solid var(--study-rule);
+  background-color: var(--white);
+  font-size: 18px;
+}
+
+.data-table.studies :is(th, td):nth-child(3) {
+  --study: var(--dark-green);
+  --study-rule: #00554c;
+}
+
+.data-table.studies :is(th, td):nth-child(4) {
+  --study: var(--custom-yellow);
+  --study-rule: #dfd700;
+}
+
+.data-table.studies :is(th, td):nth-child(5) {
+  --study: #929497;
+  --study-rule: #929497;
+}
+
+.data-table.studies thead tr:first-child th {
+  height: 66px;
+  background-color: var(--study);
+  color: var(--white);
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.data-table.studies tbody tr:nth-child(even) td {
+  background-color: color-mix(in srgb, var(--study) 32.1%, var(--white));
+}
+
+.data-table.studies tbody tr:last-child td {
+  border-bottom: 1px solid var(--study-rule);
+}
+
+.data-table.studies tbody tr {
+  height: 90px;
+}
+
+.data-table.studies thead tr:first-child th:first-child,
+.data-table.studies tbody th:first-child {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-weight: 400;
+  text-align: left;
+}
+
+/* the label column is 142 px on the artwork: its copy runs into the 18 px column gap */
+.data-table.studies tbody th:first-child p {
+  margin-right: -18px;
+}

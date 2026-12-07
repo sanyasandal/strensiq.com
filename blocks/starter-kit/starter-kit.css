@@ -1,0 +1,440 @@
+/* starter-kit — live .hpp-dtc-m-starter-kit, values from the gated prototype
+   (getting-started-on-strensiq-request-a-starter-kit.css § starter kit; styles_main L3586–3653,
+   L8727–8743 + request-for-starterkit.css). Live → block: .starter-kit__content →
+   .starter-kit-content, h2.starter-kit__title → .starter-kit-title (wrapper; the authored h2
+   inherits), .starter-kit__area → .starter-kit-area, .starter-kit__img-container →
+   .starter-kit-img-container, .starter-kit__btns → .starter-kit-btns-frame,
+   .starter-kit__dialog-container → .starter-kit-dialog-container, .starter-kit__col →
+   .starter-kit-col, a.starter-kit-btns (+ per-id positions) → a.starter-kit-btns.hotspot-<n>,
+   .starter-kit__modal → .starter-kit-modal, its entries → .starter-kit-entry,
+   p.sk-modal-title / p.sk-modal-content → .sk-modal-title / .sk-modal-content (wrappers).
+   The section's bottom padding (70 / 126 px) sits under the pill callout that follows
+   (templates/form/form.css). */
+.starter-kit {
+  padding: 65px 0 0;
+  font-family: var(--font-body);
+}
+
+.starter-kit .starter-kit-content {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.starter-kit .starter-kit-title {
+  margin: 0 0 42px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 45px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.starter-kit .starter-kit-title :is(h1, h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.starter-kit .starter-kit-area {
+  position: relative;
+  max-width: 1190px;
+  margin-bottom: 59px;
+  padding: 0 15px;
+}
+
+/* the white 50 % veil while a card is open */
+.starter-kit .starter-kit-area::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 21;
+  width: 100%;
+  height: 100%;
+  background: rgb(255 255 255 / 50%);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.starter-kit .starter-kit-area.active::before {
+  opacity: 1;
+}
+
+.starter-kit .starter-kit-area.active a {
+  pointer-events: none;
+}
+
+.starter-kit .starter-kit-img-container picture {
+  position: relative;
+  display: block;
+}
+
+.starter-kit .starter-kit-img-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding-bottom: 40px;
+}
+
+/* "TAP TO ZOOM" under the photo below 992 px (decorative, live CSS background) */
+.starter-kit .starter-kit-img-container.imgzoom picture::after {
+  content: "";
+  position: absolute;
+  bottom: -32px;
+  left: calc(50% - 75px);
+  width: 150px;
+  height: 27px;
+  background: url("tap-to-zoom.svg") no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+.starter-kit .starter-kit-btns-frame {
+  max-width: 81.5%;
+  margin: 80px auto 0;
+}
+
+.starter-kit .starter-kit-dialog-container {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.starter-kit .starter-kit-col {
+  position: relative;
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.starter-kit .starter-kit-col + .starter-kit-col {
+  margin-top: 40px;
+}
+
+.starter-kit a.starter-kit-btns {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  margin-bottom: 28px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 22px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  transition: color 0.2s ease-out;
+}
+
+.starter-kit a.starter-kit-btns:last-child {
+  margin-bottom: 0;
+}
+
+.starter-kit a.starter-kit-btns :is(p) {
+  margin: 0;
+}
+
+/* font compensation (< 992): Azo breaks "PATIENT / EDUCATION EVENT / CARD"; Mulish fits
+   "PATIENT EDUCATION" in 214.37 of 214.5 px — 1 px of right padding restores the 3 lines */
+.starter-kit a.starter-kit-btns.hotspot-5 {
+  padding-right: 1px;
+}
+
+.starter-kit a.starter-kit-btns:hover {
+  color: var(--cyan);
+}
+
+.starter-kit a.starter-kit-btns::before {
+  content: "+";
+  display: inline-block;
+  flex-shrink: 0;
+  width: 21px;
+  height: 21px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background-color: var(--cyan);
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* the item card (fixed, viewport-centred below 992; over the photo from 992) */
+.starter-kit .starter-kit-modal {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  left: 50%;
+  z-index: -1;
+  width: 100%;
+  max-width: 340px;
+  min-height: 201px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 36px;
+  background-color: var(--yellow);
+  text-align: left;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: all 0.3s ease;
+}
+
+.starter-kit .starter-kit-modal.active {
+  z-index: 30;
+  opacity: 1;
+}
+
+.starter-kit .starter-kit-entry {
+  display: none;
+}
+
+.starter-kit .starter-kit-entry.active {
+  display: block;
+}
+
+.starter-kit .starter-kit-modal .close {
+  position: absolute;
+  top: 27px;
+  right: 27px;
+  width: 20px;
+  height: 20px;
+  color: #000;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.starter-kit .starter-kit-modal .close::before {
+  content: "\00d7";
+}
+
+.starter-kit .starter-kit-modal p {
+  margin-bottom: 0;
+  color: var(--text);
+  font-size: 18px;
+  line-height: 30px;
+  text-align: left;
+}
+
+.starter-kit .sk-modal-title {
+  margin-bottom: 7px;
+}
+
+.starter-kit .sk-modal-title p {
+  color: var(--dark-green);
+  font-weight: 800;
+  letter-spacing: 0.18px;
+}
+
+@media (width >= 768px) {
+  .starter-kit a.starter-kit-btns {
+    min-height: 44px;
+  }
+
+  .starter-kit .starter-kit-modal {
+    max-width: 346px;
+  }
+}
+
+@media (width >= 992px) {
+  .starter-kit {
+    padding-top: 112px;
+  }
+
+  .starter-kit .starter-kit-content {
+    padding: 0 0 0 15px;
+  }
+
+  .starter-kit .starter-kit-title {
+    max-width: 873.75px;
+    margin: 0 auto 97px;
+  }
+
+  .starter-kit .starter-kit-area {
+    margin-bottom: 94px;
+    padding: 0 0 0 20px;
+  }
+
+  .starter-kit .starter-kit-img-container img {
+    max-width: 558px;
+    margin: 0 auto;
+  }
+
+  .starter-kit .starter-kit-img-container.imgzoom picture::after {
+    display: none;
+  }
+
+  .starter-kit .starter-kit-btns-frame {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+
+  .starter-kit .starter-kit-dialog-container {
+    position: static;
+  }
+
+  .starter-kit .starter-kit-col + .starter-kit-col {
+    margin-top: 0;
+  }
+
+  .starter-kit a.starter-kit-btns {
+    position: absolute;
+    align-items: center;
+    max-width: 200px;
+    min-height: 44px;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 1px;
+  }
+
+  .starter-kit a.starter-kit-btns::before {
+    width: 23px;
+    height: 23px;
+    font-size: 24px;
+    line-height: 23px;
+  }
+
+  /* the connector line to the item on the photo */
+  .starter-kit a.starter-kit-btns::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    display: block;
+    height: 1px;
+    background-color: var(--gray);
+    opacity: 0.7;
+  }
+
+  .starter-kit a.starter-kit-btns.left-btn {
+    left: 0;
+    flex-direction: row-reverse;
+    text-align: right;
+  }
+
+  .starter-kit a.starter-kit-btns.left-btn::before {
+    margin-right: 0;
+    margin-left: 12px;
+  }
+
+  .starter-kit a.starter-kit-btns.left-btn::after {
+    top: 23px;
+    left: 196px;
+    width: 280px;
+  }
+
+  .starter-kit a.starter-kit-btns.right-btn {
+    right: 0;
+  }
+
+  .starter-kit a.starter-kit-btns.right-btn::after {
+    top: 21px;
+    right: 200px;
+    width: 110px;
+  }
+
+  /* per-hotspot positions + connector lengths (live per-id rules, in item order) */
+  .starter-kit a.starter-kit-btns.hotspot-1 {
+    top: 338px;
+    left: 57px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-1::after {
+    width: 140px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-2 {
+    top: 134px;
+    left: 10px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-3 {
+    top: 115px;
+    right: 120px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-4 {
+    top: 232px;
+    left: 60px;
+    max-width: 150px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-4::after {
+    left: 130px;
+    width: 150px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-5 {
+    top: 171px;
+    right: 107px;
+    padding-right: 0;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-5::after {
+    width: 200px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-6 {
+    top: 231px;
+    right: 143px;
+    max-width: 150px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-6::after {
+    right: 150px;
+    width: 145px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-7 {
+    top: 290px;
+    right: 137px;
+    max-width: 150px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-7::after {
+    right: 135px;
+    width: 255px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-8 {
+    top: 355px;
+    right: 200px;
+    max-width: 120px;
+  }
+
+  .starter-kit a.starter-kit-btns.hotspot-8::after {
+    right: 100px;
+    width: 180px;
+  }
+
+  .starter-kit .starter-kit-modal {
+    position: absolute;
+    max-width: 346px;
+  }
+
+  .starter-kit .sk-modal-title {
+    max-width: 87%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .starter-kit .starter-kit-area::before,
+  .starter-kit .starter-kit-modal,
+  .starter-kit a.starter-kit-btns {
+    transition: none;
+  }
+}

@@ -1,0 +1,206 @@
+/* video-grid — the live STRENSIQ Videos `.stories__grid`, values from the gated prototype
+   (stardust/prototypes/getting-started-on-strensiq-strensiq-videos.css § video-grid + Wistia
+   popover thumbnails). Live → block: .story.story-card → .story, .story__grid → .story-card,
+   .story__video → .story-video, .wistia_thumbnail → .video-thumb, .story__content →
+   .story-content, h4.story__title → .story-title (the authored heading inherits),
+   p.story__paragraph → .story-paragraph p. */
+.video-grid {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.video-grid .story {
+  margin-bottom: 32px;
+}
+
+.video-grid .story-card {
+  background: var(--white);
+  box-shadow: 0 2px 24px 0 rgb(0 0 0 / 25%);
+}
+
+.video-grid .story-card:hover {
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+.video-grid .story-video {
+  position: relative;
+  height: 254px;
+  margin: 0 auto;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.video-grid .story-video::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(270deg, #004f48 0%, #005d55 27.17%, #69be28 100%);
+}
+
+/* the live E-v1 render: the 640 x 470 delivery stretched to the card, play mark baked in */
+.video-grid .video-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 254px;
+  overflow: hidden;
+  outline: none;
+}
+
+.video-grid .video-thumb[role="button"] {
+  cursor: pointer;
+}
+
+.video-grid .video-thumb :is(p, picture) {
+  margin: 0;
+}
+
+.video-grid .video-thumb img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 254px;
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* E-v1 stretches the delivery when the card is within a few % of its ratio (1440: 355 x 254)
+   and covers otherwise (360) — the prototype's container-query approximation */
+@container (width >= 335px) and (width <= 375px) {
+  .video-grid .video-thumb img {
+    object-fit: fill;
+  }
+}
+
+.video-grid .story-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 85px;
+  padding: 10px 16px;
+  background-color: var(--white);
+}
+
+.video-grid .story-title {
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 24px;
+  letter-spacing: 0.16px;
+}
+
+.video-grid .story-title :is(h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.video-grid .story-paragraph {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #000;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0.2px;
+  text-align: left;
+}
+
+.video-grid .story-paragraph p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+@media (width >= 768px) {
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 720px;
+    column-gap: 32px;
+  }
+
+  .video-grid .story-card {
+    min-height: 310px;
+  }
+}
+
+@media (width >= 1024px) {
+  .video-grid {
+    width: 100%;
+    max-width: 954px;
+  }
+}
+
+@media (width >= 1100px) {
+  .video-grid {
+    max-width: unset;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 48px;
+  }
+}
+
+/* the popover: Wistia's lightbox — backdrop rgb(0 0 0 / 50%), 1280 x 720 player centred at
+   1440 x 900, white close control top-right (top layer via showModal) */
+.video-grid .video-popover {
+  width: min(1280px, 90vw, 160vh);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: #000;
+}
+
+.video-grid .video-popover::backdrop {
+  background-color: rgb(0 0 0 / 50%);
+}
+
+.video-grid .video-popover-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-grid .video-popover-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-grid .video-popover-close {
+  position: absolute;
+  top: -4px;
+  right: -36px;
+  width: 32px;
+  height: 32px;
+  color: var(--white);
+  font-size: 28px;
+  line-height: 32px;
+}
+
+.video-grid .video-popover-close::before {
+  content: "\00d7";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-grid .story-card:hover {
+    transform: none;
+    transition: none;
+  }
+}

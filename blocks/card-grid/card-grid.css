@@ -1,0 +1,251 @@
+/* card-grid — the live resources `.cards-container` of `.hpp-dtc-m-card`s, values from the live
+   stylesheets (styles/main.css .hpp-dtc-m-card*, css/resources.css, css/tablet.css) and the
+   computed styles at 1440 / 360 (stardust/.work/rollout/listing/resources-live.json). Live →
+   block: .cards-container → .card-grid-cards, .col → .card-col, .hpp-dtc-m-card → .card,
+   img.hpp-dtc-m-card_img-top → .card-image, .hpp-dtc-m-card_body → .card-body, h4 →
+   .card-title, p.hpp-dtc-m-card_text → .card-text, a.hpp-dtc-m-card_btn → .card-cta a.
+   Default = the 3-up "HPP Support from Alexion" grid (.hpp-support-elx); two-up = the
+   advocacy grid. */
+.card-grid {
+  font-family: var(--font-body);
+}
+
+.card-grid .card-grid-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-grid .card-col {
+  width: 100%;
+}
+
+.card-grid .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 330px;
+  max-width: 100%;
+  margin: 0 auto 38px;
+  padding-bottom: 53px;
+  border: 1px solid #eaeaea;
+  background: var(--white);
+  text-align: center;
+}
+
+.card-grid .card-image :is(picture, img) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.card-grid .card-logo .card-image img {
+  aspect-ratio: 326 / 260;
+  padding: 32px;
+  background-color: #fafafa;
+  object-fit: contain;
+}
+
+.card-grid .card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 35px;
+}
+
+.card-grid .card-title {
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 45px;
+  letter-spacing: 0.1px;
+  text-transform: uppercase;
+}
+
+.card-grid .card-title :is(h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.card-grid .card-text {
+  width: 80%;
+  margin: 0 auto 30px;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+.card-grid .card-text p {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.card-grid .card-wide .card-text {
+  width: 88%;
+}
+
+.card-grid .card-cta p {
+  margin: 0;
+}
+
+/* the outlined card button (live a.hpp-dtc-m-card_btn + span.hpp-dtc-m-card_btnCaption) */
+.card-grid .card-cta a:any-link {
+  position: relative;
+  display: block;
+  width: 203px;
+  height: 42px;
+  margin: 0 auto;
+  padding-top: 10px;
+  border: 1px solid var(--dark-green);
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 21px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.card-grid .card-cta a:any-link:hover,
+.card-grid .card-cta a:any-link:focus {
+  background-color: var(--dark-green);
+  color: var(--white);
+}
+
+/* the download arrow after a PDF link (live span.card-arrow-icon) */
+.card-grid .card-cta-download a:any-link::after {
+  content: "";
+  position: relative;
+  top: 7px;
+  display: inline-block;
+  width: 22px;
+  height: 25px;
+  margin-left: 11px;
+  background: url("darrow.png") center / contain no-repeat;
+}
+
+.card-grid .card-cta-download a:any-link:is(:hover, :focus)::after {
+  background-image: url("darrow-white.svg");
+}
+
+.card-grid.two-up .card-cta-external a:any-link::after {
+  content: "";
+  position: relative;
+  top: 2px;
+  display: inline-block;
+  width: 18px;
+  height: 15px;
+  margin-left: 12px;
+  background: url("text-link.svg") center / contain no-repeat;
+}
+
+.card-grid.two-up .card-cta-external a:any-link:is(:hover, :focus)::after {
+  top: -4px;
+  width: 22px;
+  background-image: url("text-link-white.svg");
+  transform: rotate(270deg);
+}
+
+/* the support grid's smaller button (.hpp-support-elx .hpp-dtc-m-card_btn) */
+.card-grid:not(.two-up) .card-cta a:any-link {
+  width: 183px;
+  font-size: 14px;
+}
+
+@media (width <= 767px) {
+  .card-grid :is(.card-medium, .card-wide) .card-text {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
+
+@media (width >= 768px) {
+  .card-grid .card-grid-cards {
+    flex-flow: row wrap;
+    align-items: stretch;
+    justify-content: center;
+  }
+
+  .card-grid .card-col {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 15px;
+  }
+
+  .card-grid .card {
+    min-height: 633px;
+  }
+
+  .card-grid:not(.two-up) .card {
+    min-height: 520px;
+  }
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  .card-grid .card-grid-cards {
+    margin: 0 30px;
+  }
+
+  .card-grid .card {
+    width: 100%;
+    margin-bottom: 51px;
+    padding-bottom: 42px;
+  }
+
+  .card-grid .card .card-text {
+    width: 82%;
+    margin: 0 auto;
+  }
+}
+
+@media (width >= 992px) {
+  .card-grid .card-grid-cards {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .card-grid:not(.two-up) .card-col {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .card-grid.two-up .card-grid-cards {
+    max-width: 770px;
+  }
+
+  .card-grid .card {
+    margin-bottom: 55px;
+    padding-bottom: 44px;
+  }
+
+  .card-grid .card-body {
+    padding-top: 20px;
+  }
+
+  .card-grid .card-medium .card-text {
+    width: 84%;
+  }
+}
+
+@media (width >= 992px) and (width <= 1200px) {
+  .card-grid .card-grid-cards {
+    max-width: 99%;
+  }
+
+  .card-grid .card {
+    width: auto;
+  }
+}
