@@ -17,33 +17,52 @@
       "verdict": "C0: foundation code live on branch (lint clean, local chrome probe 46/46, block library 26 units); chrome docs authored, DA PUT + published shell gate pending DA token"
     },
     "home": {
-      "status": "converted",
+      "status": "done",
       "kind": "archetype",
       "templates": [
         "index"
       ],
       "pages": 1,
       "blocks": 4,
-      "gates": {},
+      "gates": {
+        "360": {
+          "pixel": 6.07,
+          "dh": 0
+        },
+        "1440": {
+          "pixel": 6.38,
+          "dh": 0
+        }
+      },
       "startedAt": "2026-12-07T15:22:58.342Z",
-      "endedAt": null,
+      "endedAt": "2026-12-07T19:58:17.241Z",
       "verdict": "home: blocks 4 (hero-home, lets-connect, icon-columns, quote-band), content 1 (content/index.html → /), roundtrip ✓ (117/143 editable, 26 row-key exempt), qa-gate ✓ (C0-expected header h=0), lint ✓, media 13, requests 1 — PUT pending DA token"
     },
     "article": {
-      "status": "converted",
+      "status": "fixing",
       "kind": "archetype",
       "templates": [
         "what-is-hpp"
       ],
       "pages": 1,
       "blocks": 11,
-      "gates": {},
+      "gates": {
+        "360": {
+          "pixel": 12.27,
+          "dh": 87,
+          "note": "specialist-help width + diagnose −43 (EDS regression) on top of the accepted font residual"
+        },
+        "1440": {
+          "pixel": 6.18,
+          "dh": 0
+        }
+      },
       "startedAt": "2026-12-07T15:22:58.342Z",
       "endedAt": null,
       "verdict": "article: blocks 11 (hero-split, page-subnav, skeleton-hotspots, video-promo-band, patient-support-promo, cta-band, pill-callout, faq, do-dont, how-doctor-diagnose, specialist-help) + templates/article, content 1, roundtrip ✓ (EW 78/78), qa-gate ✓, lint ✓, media 24, requests 0 — PUT pending DA token"
     },
     "static-404": {
-      "status": "converted",
+      "status": "done",
       "kind": "archetype",
       "templates": [
         "important-safety-information",
@@ -51,43 +70,101 @@
       ],
       "pages": 2,
       "blocks": 1,
-      "gates": {},
+      "gates": {
+        "404": "not stitchable (HTTP 404 by design) — local harness parity + prototype rows",
+        "isi": {
+          "360": {
+            "pixel": 7.92,
+            "dh": 24
+          },
+          "1440": {
+            "pixel": 4.2,
+            "dh": 0
+          }
+        }
+      },
       "startedAt": "2026-12-07T15:22:58.342Z",
       "endedAt": null,
       "verdict": "static-404: blocks 1 (page-not-found), content 1 + 404.html (code), roundtrip ✓, qa-gate ✓ (C0-expected fails only), lint ✓, media 0, requests 1 — PUT pending DA token"
     },
     "program": {
-      "status": "converted",
+      "status": "fixing",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
       "blocks": 3,
-      "gates": {},
+      "gates": {
+        "360": {
+          "pixel": 11.3,
+          "dh": -29,
+          "clip": 1,
+          "note": "font residual (accepted) + 1 new clip"
+        },
+        "1440": {
+          "pixel": 2.62,
+          "dh": 0
+        }
+      },
       "startedAt": "2026-12-07T16:04:16.891Z",
       "endedAt": null,
       "verdict": "program: blocks 3 (iq-callout, data-table, how-sq-steps) + templates/program, content 1, roundtrip ✓ (EW 23/24, 1 exempt), qa-gate ✓, lint ✓, media 15, requests 0 — PUT pending DA token"
     },
     "listing": {
-      "status": "converted",
+      "status": "done",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
       "blocks": 4,
-      "gates": {},
+      "gates": {
+        "360": {
+          "pixel": 4.91,
+          "dh": 92,
+          "mode": "manual"
+        },
+        "1440": {
+          "pixel": 7.25,
+          "dh": -6,
+          "mode": "manual (sticky sub-nav hidden both sides; stitch-shot stalls — page shrinks 65px on stick, identical live/EDS)"
+        }
+      },
       "startedAt": "2026-12-07T16:04:16.891Z",
       "endedAt": null,
       "verdict": "listing: blocks 4 (video-grid, card-grid, journey-timeline, events-list) + templates/listing, content 1, roundtrip ✓ (47/62, 15 exempt), qa-gate ✓, lint ✓, media 28, requests 1 — PUT pending DA token"
     },
     "form": {
-      "status": "converted",
+      "status": "done",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
       "blocks": 2,
-      "gates": {},
+      "gates": {
+        "360": {
+          "pixel": 4.86,
+          "dh": 0
+        },
+        "1440": {
+          "pixel": 2.95,
+          "dh": 0
+        }
+      },
       "startedAt": "2026-12-07T16:04:16.891Z",
-      "endedAt": null,
+      "endedAt": "2026-12-07T19:58:17.241Z",
       "verdict": "form: blocks 2 (starter-kit, sign-up-form — one block for all 4 Sitecore forms, submission blocked) + templates/form, content 1, roundtrip ✓ (51/66 editable), qa-gate ✓, lint ✓ (cluster files), media 9, requests 0 — PUT pending DA token"
+    },
+    "siblings-form-listing-static": {
+      "status": "running",
+      "kind": "cluster",
+      "templates": [
+        "form",
+        "listing",
+        "static"
+      ],
+      "pages": 6,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": "2026-12-07T19:58:17.241Z",
+      "endedAt": null,
+      "verdict": null
     }
   }
 }
