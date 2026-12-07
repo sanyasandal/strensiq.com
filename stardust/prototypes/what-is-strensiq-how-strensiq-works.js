@@ -56,15 +56,3 @@
     }, { passive: true });
   }
 })();
-
-/* side rail height = the first .hero-box outer height (scripts/main.js resizeFloatingMenu: on ready, again after
-   1000 ms, and on resize at >= 768 px) — canon.js does not carry it (home has no .hero-box, the rail keeps 548 px) */
-(() => {
-  const rail = document.querySelector('.hpp-dtc-m-sidebar');
-  const box = document.querySelector('.hero-box');
-  if (!rail || !box) return;
-  const fit = () => { rail.style.height = `${box.offsetHeight}px`; };
-  fit();
-  setTimeout(fit, 1000);
-  if (window.matchMedia('(min-width: 768px)').matches) window.addEventListener('resize', fit);
-})();

@@ -58,7 +58,7 @@
       "headerCount": 2
     },
     {
-      "y": 2544,
+      "y": 2570,
       "cls": "mobile-header",
       "position": "fixed",
       "height": "auto",
@@ -69,7 +69,7 @@
       "headerCount": 2
     },
     {
-      "y": 1044,
+      "y": 1070,
       "cls": "mobile-header",
       "position": "fixed",
       "height": "auto",
@@ -217,7 +217,7 @@
       "sel": ".step-1 .card:nth-child(1)",
       "frames": [
         {
-          "t": 9923.199999988079,
+          "t": 9879.900000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -225,7 +225,7 @@
           "dots": []
         },
         {
-          "t": 10126.699999988079,
+          "t": 10082.5,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -233,7 +233,7 @@
           "dots": []
         },
         {
-          "t": 10330,
+          "t": 10286.5,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -241,7 +241,7 @@
           "dots": []
         },
         {
-          "t": 10533.199999988079,
+          "t": 10490,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -254,7 +254,7 @@
       "sel": ".hpp-dtc-lets-connect_button.next",
       "frames": [
         {
-          "t": 11551.099999964237,
+          "t": 11501.5,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -262,7 +262,7 @@
           "dots": []
         },
         {
-          "t": 11756,
+          "t": 11704.5,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -270,7 +270,7 @@
           "dots": []
         },
         {
-          "t": 11960.699999988079,
+          "t": 11908.900000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -278,7 +278,7 @@
           "dots": []
         },
         {
-          "t": 12165.799999952316,
+          "t": 12113.900000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -291,7 +291,7 @@
       "sel": ".isi-expand-toggle",
       "frames": [
         {
-          "t": 13179,
+          "t": 13123.800000011921,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -299,7 +299,7 @@
           "dots": []
         },
         {
-          "t": 13382.5,
+          "t": 13326.400000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -307,7 +307,7 @@
           "dots": []
         },
         {
-          "t": 13588.199999988079,
+          "t": 13528.900000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -315,7 +315,7 @@
           "dots": []
         },
         {
-          "t": 13797.699999988079,
+          "t": 13730.900000035763,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -400,7 +400,7 @@
           "background": "rgba(0, 0, 0, 0)",
           "boxShadow": "none",
           "opacity": "1",
-          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+          "transition": "color 0.2s ease-out"
         },
         "subs": []
       },
@@ -411,7 +411,7 @@
           "background": "rgba(0, 0, 0, 0)",
           "boxShadow": "none",
           "opacity": "1",
-          "transition": "0.5s cubic-bezier(0.215, 0.61, 0.355, 1)"
+          "transition": "color 0.2s ease-out"
         },
         "subs": []
       }
@@ -484,20 +484,20 @@
           },
           {
             "el": "a.",
-            "transform": "matrix(1, 0, 0, 1, -1.14689, 0)",
+            "transform": "matrix(1, 0, 0, 1, -1.14683, 0)",
             "color": "rgb(0, 93, 85)",
             "background": "rgba(0, 0, 0, 0)",
             "boxShadow": "none",
-            "opacity": "0.885311",
+            "opacity": "0.885318",
             "transition": "0.5s"
           },
           {
             "el": "a.",
-            "transform": "matrix(1, 0, 0, 1, -1.14689, 0)",
+            "transform": "matrix(1, 0, 0, 1, -1.14683, 0)",
             "color": "rgb(0, 93, 85)",
             "background": "rgba(0, 0, 0, 0)",
             "boxShadow": "none",
-            "opacity": "0.885311",
+            "opacity": "0.885318",
             "transition": "0.5s"
           }
         ]
@@ -649,7 +649,7 @@
       {
         "prop": "bottom",
         "el": "html > body.anniversary > div.page-content > section.isi > div.isi-sticky",
-        "y": 1044,
+        "y": 1070,
         "dur": "0.25s"
       },
       {
@@ -663,6 +663,24 @@
         "el": "html > body.anniversary > div.page-content > section.isi > div.isi-sticky",
         "y": 1200,
         "dur": "0.25s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.next",
+        "y": 738,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "visibility",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.button.prev",
+        "y": 866,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.next",
+        "y": 866,
+        "dur": "0.3s"
       },
       {
         "prop": "height",
@@ -763,7 +781,7 @@
       {
         "prop": "color",
         "el": "nav.hpp-dtc-m-sidebar > ul > li > a.external-social-link > img",
-        "y": 3477,
+        "y": 3503,
         "dur": "0.2s"
       }
     ],

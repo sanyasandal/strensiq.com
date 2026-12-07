@@ -1,0 +1,42 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T14:43:22.378Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://strensiq.com/",
+    "da": {
+      "org": "sanyasandal",
+      "site": "strensiq.com",
+      "ref": "replica-migration"
+    },
+    "liveHost": "replica-migration--strensiq-com--sanyasandal.aem.live",
+    "previewHost": "replica-migration--strensiq-com--sanyasandal.aem.page"
+  },
+  "scope": {
+    "pages": 20,
+    "discovered": 20,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-07T14:43:22.378Z",
+    "pages": {
+      "total": 20,
+      "verified": 0,
+      "deployed": 0,
+      "pending": 7,
+      "contentPending": 13,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 12,
+      "converted": 0,
+      "pending": 12
+    },
+    "verifyFailures": 0
+  }
+}

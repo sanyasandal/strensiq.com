@@ -7,63 +7,9 @@
  * Box model: Bootstrap reboot (border-box) as in canon.css.
  */
 
-/* page-level: the source pins the vertical scrollbar on <html> and clips sideways overflow on <body>
-   (styles_global) — the 452 px submit button overflows a 360 viewport on live and is clipped the same way. */
-html { overflow-y: scroll; }
-body { overflow-x: hidden; }
-
-/* licensed A750-Sans (sub-nav "Jump to", < 1024) → Roboto 900 (OFL); width ratio 0.974 → size-adjust 102.7 % */
-@font-face {
-  font-family: "Roboto A750";
-  src: url("assets/fonts/roboto-900-latin.woff2") format("woff2");
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 102.7%;
-  ascent-override: 90.6%;
-  descent-override: 29.2%;
-  line-gap-override: 0%;
-}
-
-/* ---------- chrome deltas vs canon on this (non-anniversary) template — canon requests filed ---------- */
-/* mobile header: black → transparent over the hero, no rule under it; logo boxed at 102 px (the SVG has no
-   intrinsic width, so canon renders it 0 × 0); right cluster flush right (live padding 0) */
-.mobile-header:not(.mobile-header--visible) { background: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%); }
-.mobile-header { border-bottom: 0; }
-.mobile-header__logo { width: 102px; height: auto; }
-.mobile-header .right-content { padding-right: 0; }
-@media (min-width: 1024px) {
-  /* live nav fits on one row; Mulish 700 is ~1 % wider than Azo, so the flex items shrank and wrapped */
-  .site-header .nav > li > a, .site-header .get-cta a { white-space: nowrap; }
-  /* live: the 65 px line sits on the li (18 px strut) and the link is inline → li 67 px, text box 18 px at y 64 */
-  .site-header .nav > li { line-height: 65px; }
-  .site-header .nav > li > a { display: inline; line-height: 65px; }
-  .site-header .subnav a.active { font-weight: 700; }
-  /* "Visit HCP Site" chevron: 16 px glyph with 7 px lead (live .topmenu .fa) */
-  .site-header .topmenu .fa { padding-left: 7px; font-size: 16px; line-height: 16px; }
-}
-@media (min-width: 1366px) {
-  .hpp-dtc-m-sidebar { height: 413px; }
-}
-/* ISI tray: the header sits above the scroll body (live .isi-header z-index 111) */
-.isi-sticky .isi-header { z-index: 111; }
-
-/* site-wide normalize rule observed live (motion: outline-width transitions on hovered links) — canon request */
-a:active, a:hover { outline-width: 0; }
-
-/* desktop nav: active section underline (.in-flex .activeli:after, >= 992) */
-@media (min-width: 1024px) {
-  .site-header .nav > li.activeli::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background-color: var(--yellow);
-    transition: all .3s ease;
-  }
-}
+/* chrome deltas (overflow clip, non-anniversary mobile header + logo, nav row / nowrap / dropdown active / HCP chevron,
+   activeli underline, side rail = hero-box height, ISI tray stacking, link outlines, play-disc hover) and the A750
+   substitute are canon (canon merge). */
 
 .d-lg-none { display: inline; }
 @media (min-width: 992px) { .d-lg-none { display: none; } }
@@ -187,8 +133,6 @@ a:active, a:hover { outline-width: 0; }
   border-left: 12px solid var(--white);
 }
 .hpp-dtc-m-hero .hero-box .hero-p { margin-bottom: 0; padding-top: 0; }
-/* observed live (motion -b: transform .3s on .video-btn while the link is hovered; styles_core L16513) */
-.hero-box .video-link-container:hover .video-btn { transform: scale(1.2); transform-origin: center; transition: all .3s ease; pointer-events: none; }
 
 @media (min-width: 768px) {
   .hpp-dtc-m-hero .hero-box h3::before { left: -125px; }
@@ -286,7 +230,7 @@ a:active, a:hover { outline-width: 0; }
   width: 100%;
   margin-bottom: 20px;
   color: #000;
-  font-family: "A750-Sans", "Roboto A750", arial, helvetica, sans-serif;
+  font-family: var(--font-a750);
   font-size: 18px;
   font-weight: 900;
   text-align: left;
@@ -745,8 +689,7 @@ a:active, a:hover { outline-width: 0; }
   .next-steps__media .main-image { scale: none; }
   .next-steps__media .brands { width: 404px; max-width: 445px; margin: 0 auto; padding-top: 45px; }
   .sc-form { flex: 0 0 50%; max-width: 50%; padding: 0 85px 0 25px; }
-  /* 1.95 px (source 2 px): League Gothic sets this line 18 px wider than Druk and wraps at 0.1 px over the column */
-  .sc-form .title { font-size: 42px; line-height: 42px; letter-spacing: 1.95px; text-align: left; }
+  .sc-form .title { font-size: 42px; line-height: 42px; letter-spacing: 2px; text-align: left; }
   .sc-form .subtitle,
   .sc-form .instructions,
   .sc-form .requiredText { font-size: 18px; line-height: 30px; text-align: left; }

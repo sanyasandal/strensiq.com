@@ -215,3 +215,55 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
   - mirrored source defect: the stray script text after the footer, clipped as on live;
   - fonts: per-glyph Mulish faces for ® ™ — ’.
 - **Results.** 1440: 6.16%, Δh −2. 360: 4.25%, Δh 0. Both widths: content 0 🔴 / 0 nothing-lost, clip 0, overflow ok, cap-probe PASS at 2560. Residuals are logged in `stardust/replica/progress-getting-started-on-strensiq-strensiq-videos.json`. There are 10 canon requests.
+
+## Canon merge — one canon for 7 archetypes, ISI font residual zeroed on 4 of 7 (2026-12-07)
+- **Canon** (`stardust/prototypes/canon.css` + `canon.js`): non-anniversary mobile header as the base (green bar, border and
+  10 px gutter under `body.anniversary`), logo 102 px, desktop nav row 67 px with inline nowrap labels + nowrap CTAs,
+  dropdown `right:0; min-width:315px`, bold current dropdown link, `.activeli` underline, cyan 16 px HCP chevron, ISI tray
+  header z-index 111 + scroll grid z-index 1 + ≥1366 padding-right 0, `html{overflow-y:scroll} body{overflow-x:hidden}`,
+  site-wide link outline / `a:hover,a:focus` rules, floating sub-nav `a.active`, CTA + play-disc hovers, cookie-disclaimer
+  bar, white-header variant `body.header-alt` (the source switches it with a page-level stylesheet; the body class is
+  the EDS template equivalent). canon.js gained the `.subnav-intersected` observer, `resizeFloatingMenu` (rail = first
+  `.hero-box`, 366 px CSS default) and the "Cookie Code". Page-side copies removed from all 7 page layers;
+  `important-safety-information.js` deleted (fully canon).
+- **Decisions on disagreements**: A750 → Public Sans 700 at 97.8 % (live "Jump to" 362.1 px; Public Sans 1.023 + cap
+  70.7 vs 70.9 after adjust; Roboto 900 1.019 / cap 69.7 — dropped); Lilita Cubano 100 % (live quote ratio 1.000; the
+  1.011 / 1.002 page values were other strings); side rail = JS, not per-page constants. Home live re-probe showed the
+  getting-started CTA hover and the hero play disc DO fire (the original trace was a miss) → canon hovers, home hero
+  cells now carry `.hero-box` as on live. how-strensiq-works + videos load `how-strensiq-helps.css`, whose stray
+  `div>div>div:nth-child(1)>p>strong { letter-spacing:.77px }` reaches all 22 ISI paragraph leads — ported page-side.
+- **Fonts**: League Gothic 100 % (line metrics kept at 91.8 / 21.42). Mulish re-swept with the ® ™ — faces in place,
+  scored on every visible text block of all 7 archetypes vs cached live reads at 1440 + 360
+  (`.work/replica/canon/sa-sweep{2,3,5,6}.mjs`): 400 = 100.7 %, 700 = 101 % lowercase/figures + a capitals-only 700
+  face at 99.2 % (bold caps run narrower: nav labels 0.993, so the nav row stays 846.6 vs 841.7 px; one 700 face at
+  101 % put the CTAs 13 px right). Rejected: punctuation/space faces (worse, 37 vs 27), the ’ face (fixed no line,
+  flipped the home quiz card), the coordinator's 101.0 / 99.4 (50 mismatches on the broad probe).
+- **Gate (canon-final, --full)**: index 3.00 % / 0 · 4.69 % / 0 (cap PASS 0/6); 404 3.87 / 0 · 5.91 / 0; starter-kit
+  2.42 / 0 · 4.32 / 0; what-is-hpp 2.22 / 0 · 8.68 / +40; how-strensiq-works 2.22 / 0 · 10.61 / −28; videos 6.78 / −28
+  (manual, sub-nav hidden) · 3.89 / 0; ISI 4.19 / 0 · 7.91 / +24. Content 0 🔴 / 0 nothing-lost, clip 0, overflow ok
+  everywhere. Remaining |Δh| are single razor-thin wraps (0.1–1.2 px of line slack on live) logged per archetype; the
+  videos card residual was previously cancelled by the ISI −26. Header crop 1440: 4.13 % (home) / 4.33 % (what-is-hpp),
+  glyph texture + CTA Δx +3; footer 1.94 / 1.89 % PASS.
+- **Motion** (index, build re-observed with the recorded pokes): 1440 17 parity / 3 missing (bg-position ×2,
+  outline-width — 4 before) / 0 extra; 360 20 parity / 5 missing (bg-position, bootstrap collapse on the hidden nav —
+  7 before) / 0 extra. 45 canon requests applied, 6 declined (page-specific or advisory) — marked in canon-requests.md.
+
+## Migrate — archetypes rendered into stardust/migrated (2026-12-07)
+- Canon merge landed (45 requests applied / 6 declined); all 7 archetypes approved hands-off; prototype tables
+  (gate-all --stage prototype): 1440 6 PASS + 1 error (videos stitch stall), 360 6 PASS + 1 FAIL (how-strensiq-works
+  11.01 %, font residual accepted — direction.md).
+- Prototypes now wrap their content root in `<main>` (migrate strict 2); videos title gap filled from verbatim site
+  strings (contentDeviation title-gap). `migrate.mjs render --all` → 7 archetypes rendered, 13 siblings pending.
+
+## A-inventory — 20 pages, 7 templates + 3 redirect stubs (2026-12-07)
+- `inventory.mjs --state` (archetypes-only): 7 archetypes pending, 13 content-pending siblings keyed through a
+  `representative` field on their state rows (article ×3 → what-is-hpp, program → how-strensiq-works, listing ×2 →
+  strensiq-videos, form ×3 → request-a-starter-kit, site-map → important-safety-information). The 3 empty source stubs
+  (`/what-is-strensiq`, `/getting-started-on-strensiq`, `/life-with-strensiq`) stay `unique` → redirects (dynamics #20).
+- rollout.json: DA org sanyasandal / site strensiq.com / ref replica-migration; hosts
+  replica-migration--strensiq-com--sanyasandal.aem.{page,live} (the repo's dot folds to a hyphen in the host).
+
+## B-block — Sitecore container names are not the block library; lock deferred to C0 (2026-12-07)
+- `blocks.mjs` + `plan.mjs` deduped 12 "blocks" from the sidecars' `data-module` values (live Sitecore containers:
+  HeroModule ×13, PageSubnav ×13, FullStack …). Those are not EDS blocks; the C0 foundation unit locks the real
+  library (`stardust/eds-block-library.md`) from the 27-module catalog before any cluster converts.

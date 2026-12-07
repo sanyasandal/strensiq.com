@@ -1,7 +1,7 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:replica",
-    "writtenAt": "2026-12-07T13:24:25Z",
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-07T14:42:26Z",
     "stardustVersion": "0.10.0"
   },
   "site": {
@@ -24,7 +24,7 @@
       "url": "https://strensiq.com/",
       "title": "STRENSIQ® (asfotase alfa) | Official Patient Website",
       "type": "landing",
-      "status": "approved",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -38,6 +38,15 @@
           "status": "approved",
           "at": "2026-12-07T11:48:42Z",
           "approvedBy": "hands-off"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -52,7 +61,7 @@
       "url": "https://strensiq.com/what-is-hpp",
       "title": "STRENSIQ® (asfotase alfa) | About Hypophosphatasia",
       "type": "article",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -61,6 +70,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:24Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -94,7 +112,7 @@
       "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
       "title": "STRENSIQ® (asfotase alfa) | How STRENSIQ Works",
       "type": "program",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -103,6 +121,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:24Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -128,7 +155,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/what-is-strensiq-how-strensiq-helps.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "what-is-strensiq-how-strensiq-works"
     },
     {
       "slug": "getting-started-on-strensiq",
@@ -154,7 +182,7 @@
       "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
       "title": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
       "type": "form",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -163,6 +191,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:24Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -188,14 +225,15 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-resources.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "getting-started-on-strensiq-strensiq-videos"
     },
     {
       "slug": "getting-started-on-strensiq-strensiq-videos",
       "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
       "title": "",
       "type": "listing",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -204,6 +242,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:24Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -229,7 +276,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-peer-connects.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "getting-started-on-strensiq-request-a-starter-kit"
     },
     {
       "slug": "life-with-strensiq",
@@ -266,7 +314,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/life-with-strensiq-how-to-use-strensiq.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "what-is-hpp"
     },
     {
       "slug": "life-with-strensiq-tips-for-using-strensiq",
@@ -284,7 +333,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/life-with-strensiq-tips-for-using-strensiq.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "what-is-hpp"
     },
     {
       "slug": "life-with-strensiq-faqs",
@@ -302,7 +352,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/life-with-strensiq-faqs.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "what-is-hpp"
     },
     {
       "slug": "life-with-strensiq-hpp-star",
@@ -321,7 +372,8 @@
       "currentStatePath": "stardust/current/pages/life-with-strensiq-hpp-star.json",
       "prototypePath": null,
       "migratedPath": null,
-      "note": "source <title> says Request a Starter Kit (source defect, preserved)"
+      "note": "source <title> says Request a Starter Kit (source defect, preserved)",
+      "representative": "getting-started-on-strensiq-request-a-starter-kit"
     },
     {
       "slug": "sign-up",
@@ -339,7 +391,8 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/sign-up.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "getting-started-on-strensiq-request-a-starter-kit"
     },
     {
       "slug": "events",
@@ -358,14 +411,15 @@
       "currentStatePath": "stardust/current/pages/events.json",
       "prototypePath": null,
       "migratedPath": null,
-      "note": "events list client-rendered from jitterbit API (empty at capture)"
+      "note": "events list client-rendered from jitterbit API (empty at capture)",
+      "representative": "getting-started-on-strensiq-strensiq-videos"
     },
     {
       "slug": "important-safety-information",
       "url": "https://strensiq.com/important-safety-information",
       "title": "STRENSIQ® (asfotase alfa) | INDICATION & IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING",
       "type": "static",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -374,6 +428,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:24Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:22Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -399,14 +462,15 @@
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/site-map.json",
       "prototypePath": null,
-      "migratedPath": null
+      "migratedPath": null,
+      "representative": "important-safety-information"
     },
     {
       "slug": "404",
       "url": "https://strensiq.com/404",
       "title": "STRENSIQ® (asfotase alfa) | About the Disease",
       "type": "unique",
-      "status": "prototyped",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -415,6 +479,15 @@
         {
           "status": "prototyped",
           "at": "2026-12-07T13:24:25Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:22Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T14:42:26Z"
         }
       ],
       "stale": false,
@@ -425,5 +498,315 @@
       "archetype": true,
       "note": "source /404/ page — maps to EDS 404.html"
     }
-  ]
+  ],
+  "migrate": {
+    "at": "2026-12-07T14:42:05Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/what-is-hpp",
+        "outputPath": "what-is-hpp/index.html",
+        "slug": "what-is-hpp",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/what-is-strensiq",
+        "outputPath": "what-is-strensiq/index.html",
+        "slug": "what-is-strensiq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/what-is-strensiq/how-strensiq-works",
+        "outputPath": "what-is-strensiq/how-strensiq-works/index.html",
+        "slug": "what-is-strensiq-how-strensiq-works",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/what-is-strensiq/how-strensiq-helps",
+        "outputPath": "what-is-strensiq/how-strensiq-helps/index.html",
+        "slug": "what-is-strensiq-how-strensiq-helps",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/getting-started-on-strensiq",
+        "outputPath": "getting-started-on-strensiq/index.html",
+        "slug": "getting-started-on-strensiq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/getting-started-on-strensiq/request-a-starter-kit",
+        "outputPath": "getting-started-on-strensiq/request-a-starter-kit/index.html",
+        "slug": "getting-started-on-strensiq-request-a-starter-kit",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/getting-started-on-strensiq/resources",
+        "outputPath": "getting-started-on-strensiq/resources/index.html",
+        "slug": "getting-started-on-strensiq-resources",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/getting-started-on-strensiq/strensiq-videos",
+        "outputPath": "getting-started-on-strensiq/strensiq-videos/index.html",
+        "slug": "getting-started-on-strensiq-strensiq-videos",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/getting-started-on-strensiq/peer-connects",
+        "outputPath": "getting-started-on-strensiq/peer-connects/index.html",
+        "slug": "getting-started-on-strensiq-peer-connects",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/life-with-strensiq",
+        "outputPath": "life-with-strensiq/index.html",
+        "slug": "life-with-strensiq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/life-with-strensiq/how-to-use-strensiq",
+        "outputPath": "life-with-strensiq/how-to-use-strensiq/index.html",
+        "slug": "life-with-strensiq-how-to-use-strensiq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/life-with-strensiq/tips-for-using-strensiq",
+        "outputPath": "life-with-strensiq/tips-for-using-strensiq/index.html",
+        "slug": "life-with-strensiq-tips-for-using-strensiq",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/life-with-strensiq/faqs",
+        "outputPath": "life-with-strensiq/faqs/index.html",
+        "slug": "life-with-strensiq-faqs",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/life-with-strensiq/hpp-star",
+        "outputPath": "life-with-strensiq/hpp-star/index.html",
+        "slug": "life-with-strensiq-hpp-star",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/sign-up",
+        "outputPath": "sign-up/index.html",
+        "slug": "sign-up",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/events",
+        "outputPath": "events/index.html",
+        "slug": "events",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/important-safety-information",
+        "outputPath": "important-safety-information/index.html",
+        "slug": "important-safety-information",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/site-map",
+        "outputPath": "site-map/index.html",
+        "slug": "site-map",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/404",
+        "outputPath": "404/index.html",
+        "slug": "404",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 119,
+    "bundledAssets": [
+      "404.css",
+      "canon.css",
+      "canon.js",
+      "fonts/fontawesome-webfont.woff2",
+      "fonts/league-gothic-latin.woff2",
+      "fonts/lilita-one-latin.woff2",
+      "fonts/mulish-italic-latin-var.woff2",
+      "fonts/mulish-latin-var.woff2",
+      "fonts/public-sans-700-latin.woff2",
+      "getting-started-on-strensiq-request-a-starter-kit.css",
+      "getting-started-on-strensiq-request-a-starter-kit.js",
+      "getting-started-on-strensiq-strensiq-videos.css",
+      "getting-started-on-strensiq-strensiq-videos.js",
+      "important-safety-information.css",
+      "index.css",
+      "index.js",
+      "media/11th_Anniversary_Hero_graphics-mobile.png",
+      "media/11th_Anniversary_Hero_graphics.png",
+      "media/ALP-Helps-Form-Healthy-Bones.svg",
+      "media/Calcium-and-phosphate-workB.png",
+      "media/Header_Img_How_STRENSIQ_Works_1920.jpg",
+      "media/Header_Img_How_STRENSIQ_Works_375.jpg",
+      "media/Header_Img_How_STRENSIQ_Works_tablet.jpg",
+      "media/Header_Img_What_Is_HPP_1920.jpg",
+      "media/Header_Img_What_Is_HPP_375.jpg",
+      "media/STRENSIQ_logo--green.svg",
+      "media/STRENSIQ_logo--white.svg",
+      "media/adults.svg",
+      "media/aged-old.svg",
+      "media/alexion-logo.svg",
+      "media/arrow-left.svg",
+      "media/arrow-right.svg",
+      "media/arrowdown-icon.svg",
+      "media/becky.png",
+      "media/check-mark.svg",
+      "media/children.svg",
+      "media/dave-sharon.png",
+      "media/diagnosis-journey-mobile.png",
+      "media/endocrinologists.svg",
+      "media/enzyme_level.png",
+      "media/facebook-icon.svg",
+      "media/geneticists.svg",
+      "media/getting-started.svg",
+      "media/icon-magnifying.svg",
+      "media/icon-medical.svg",
+      "media/icon-question.svg",
+      "media/icon_iq.svg",
+      "media/infants.svg",
+      "media/instagram-icon.svg",
+      "media/joint-pain.svg",
+      "media/jump-btn-white.svg",
+      "media/jump-btn.svg",
+      "media/life-with-strensiq.svg",
+      "media/life-with.png",
+      "media/logo-alt.png",
+      "media/missing-alkaline-phosphate-alp.svg",
+      "media/one-source-logo.png",
+      "media/orthopedists.svg",
+      "media/patient-support-manager.png",
+      "media/patient_history.svg",
+      "media/plus.svg",
+      "media/plusicon.svg",
+      "media/privacy-choices-icon.svg",
+      "media/replace-whats-hero-bg.png",
+      "media/resource.png",
+      "media/rheumatologists.svg",
+      "media/sharon.png",
+      "media/sheila_on_water.png",
+      "media/sidebar-calendar-icon.svg",
+      "media/sidebar-facebook-icon.svg",
+      "media/sidebar-hands-icon.svg",
+      "media/sidebar-location-icon.svg",
+      "media/sidebar-share-icon.svg",
+      "media/sk-brands.svg",
+      "media/sk-contact.png",
+      "media/sk-hero-1920.jpg",
+      "media/sk-hero-mobile.png",
+      "media/sk-hero-tablet.jpg",
+      "media/sk-starter-kit.png",
+      "media/sk-video-bg.png",
+      "media/sk-video-mobile.png",
+      "media/sk-video-tablet.jpg",
+      "media/skeleton.svg",
+      "media/square-item.png",
+      "media/strensiq-free-phosphate.svg",
+      "media/strensiq-helps-chart-mobile.svg",
+      "media/strensiq-helps-chart.svg",
+      "media/strensiq-logo.png",
+      "media/strensiq-replaces-the-alp.svg",
+      "media/tablet-hero-tablet-1x.jpg",
+      "media/tablet-what-was-yout-hpp-diagnosis-journey-like-tablet-1x.jpg",
+      "media/tap-to-zoom.svg",
+      "media/tooth-loss.svg",
+      "media/video-library-hero-desktop-3x.png",
+      "media/video-library-hero-desktop-4x.png",
+      "media/video-library-hero-mobile-1x.png",
+      "media/video-library-hero-mobile.png",
+      "media/video-library-hero-tablet.png",
+      "media/weak-bones.svg",
+      "media/wistia-thumb-3fg9byz5fy.webp",
+      "media/wistia-thumb-5ftsyl0rtt.webp",
+      "media/wistia-thumb-dhim2jwc1e.webp",
+      "media/wistia-thumb-dnu6lkzitl.webp",
+      "media/wistia-thumb-dsiu21mrco.webp",
+      "media/wistia-thumb-fr2scysowk.webp",
+      "media/wistia-thumb-gbkh15moo0.webp",
+      "media/wistia-thumb-il1vfp6x61.webp",
+      "media/wistia-thumb-jvrk3obesg.webp",
+      "media/wistia-thumb-kdpkf3u2h6.webp",
+      "media/wistia-thumb-lwumean70z.webp",
+      "media/wistia-thumb-mtm50f22ga.webp",
+      "media/wistia-thumb-ooziso6506.webp",
+      "media/wistia-thumb-v1992ca9s6.webp",
+      "media/wistia-thumb-zrfdtt4rx0.webp",
+      "media/youtube-icon.svg",
+      "what-is-hpp.css",
+      "what-is-hpp.js",
+      "what-is-strensiq-how-strensiq-works.css",
+      "what-is-strensiq-how-strensiq-works.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 40
+      },
+      {
+        "slug": "what-is-hpp",
+        "file": "stardust/migrated/what-is-hpp/index.html",
+        "assetsBundled": 43
+      },
+      {
+        "slug": "what-is-strensiq-how-strensiq-works",
+        "file": "stardust/migrated/what-is-strensiq/how-strensiq-works/index.html",
+        "assetsBundled": 32
+      },
+      {
+        "slug": "getting-started-on-strensiq-request-a-starter-kit",
+        "file": "stardust/migrated/getting-started-on-strensiq/request-a-starter-kit/index.html",
+        "assetsBundled": 27
+      },
+      {
+        "slug": "important-safety-information",
+        "file": "stardust/migrated/important-safety-information/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "404",
+        "file": "stardust/migrated/404/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "getting-started-on-strensiq-strensiq-videos",
+        "file": "stardust/migrated/getting-started-on-strensiq/strensiq-videos/index.html",
+        "assetsBundled": 45
+      }
+    ],
+    "missingAssets": [
+      {
+        "subpath": "media/favicon.ico",
+        "referencedBy": [
+          "404",
+          "getting-started-on-strensiq-request-a-starter-kit",
+          "getting-started-on-strensiq-strensiq-videos",
+          "important-safety-information",
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      }
+    ],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-07T14:42:05Z",
+      "rendered": [
+        "getting-started-on-strensiq-strensiq-videos"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
 }

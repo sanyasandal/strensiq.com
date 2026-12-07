@@ -1,0 +1,190 @@
+{
+  "slug": "getting-started-on-strensiq-request-a-starter-kit",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "HeroModule",
+    "PageSubnav"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-content"
+  ],
+  "canonShas": {
+    "header": "aa94ea54731c",
+    "footer": "bfe9d406fda7",
+    "css": "13b7e63e8ed4"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "asset-missing",
+      "ref": "assets/media/favicon.ico",
+      "subpath": "media/favicon.ico",
+      "_driver": true
+    }
+  ],
+  "metadata": {
+    "title": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
+    "description": "When beginning treatment, request a starter kit equipped with tools and info. Please see Important Safety Information and full Prescribing Information.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
+    "description": "When beginning treatment, request a starter kit equipped with tools and info. Please see Important Safety Information and full Prescribing Information.",
+    "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+  },
+  "migratedAt": "2026-12-07T14:41:36Z",
+  "designMdSha": "064111f2a640",
+  "designJsonSha": "c63eb4c292a6",
+  "sourceCurrentSha": "2b552c4e0d8d",
+  "sourceProposedSha": "1481a4241e15",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 27,
+  "missingAssets": [
+    {
+      "ref": "assets/media/favicon.ico",
+      "subpath": "media/favicon.ico"
+    }
+  ],
+  "brokenInternalLinks": [
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sign-up",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-is-strensiq/how-strensiq-helps",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/tips-for-using-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/hpp-star",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/what-is-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-is-strensiq/how-strensiq-helps",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/tips-for-using-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/hpp-star",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sign-up.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sign-up",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://strensiq.com/getting-started-on-strensiq/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "getting-started-on-strensiq/request-a-starter-kit/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "getting-started-on-strensiq/request-a-starter-kit/_meta.json",
+  "driverVersion": "1"
+}

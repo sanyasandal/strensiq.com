@@ -7,8 +7,7 @@
  *    the target − 130 px (≥ 1024) / − 56 px (< 1024)
  *  - sticky sub-nav (≥ 1024): .pagesubnavstickpoint gets .scrolled between sub-nav top + 60 and the in-page ISI
  *    header, and is hidden below it
- *  - floating sub-nav (< 1024): opens on scroll-down past 150 px once the sub-nav has scrolled out of view (the
- *    page's .subnav-intersected observer, sharing one flag with the in-page ISI observer as on live)
+ *  - (floating sub-nav flag — the .subnav-intersected observer — is canon.js)
  *  - video band: the Wistia popover (media 1ydl2nws1m) opens on click
  */
 (() => {
@@ -96,30 +95,6 @@
     if (y < toSubnav) { stick.style.display = 'block'; stick.classList.remove('scrolled'); }
     else if (y < toIsi) { stick.style.display = 'block'; stick.classList.add('scrolled'); }
     else { stick.style.display = 'none'; stick.classList.remove('scrolled'); }
-  }, { passive: true });
-
-  /* ---------- floating sub-nav (< 1024): the live page's shared showStikySubnav flag ---------- */
-  const floating = document.querySelector('.floating-subnav');
-  const intersected = document.querySelector('.subnav-intersected');
-  let showSticky = false;
-  let lastScroll = window.scrollY;
-  if (intersected) {
-    new IntersectionObserver(([entry]) => {
-      showSticky = !entry.isIntersecting && entry.boundingClientRect.top < 0;
-    }, { rootMargin: '10px', threshold: 0 }).observe(intersected);
-  }
-  if (isiHeader) {
-    new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) showSticky = true;
-      else if (entry.boundingClientRect.top < 0) showSticky = false;
-    }, { threshold: 1 }).observe(isiHeader);
-  }
-  window.addEventListener('scroll', () => {
-    const y = window.scrollY;
-    if (floating && window.matchMedia('(max-width: 1023px)').matches) {
-      floating.classList.toggle('floating-subnav--opened', showSticky && y > lastScroll && y > 150);
-    }
-    lastScroll = y <= 0 ? 0 : y;
   }, { passive: true });
 
   /* ---------- video band: Wistia popover ---------- */

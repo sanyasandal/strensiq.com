@@ -9,35 +9,8 @@
  */
 
 
-/* ---------- glyph-level metric match for the Mulish substitute (fonts policy: metric-matched) ----------
-   Measured on the live page (str-width, 16px, azo-sans-web vs Mulish): ® 7.17 vs 13.04 px (400) / 7.05 vs 13.04 (700),
-   ™ 10.08 vs 14.80 / 10.35 vs 15.26, — 12.58 vs 16.16 / 12.52 vs 16.16, ’ 4.29 vs 3.65 / 4.26 vs 3.97. The canon's
-   whole-face size-adjust leaves these glyphs 30–85 % wider than Azo, which flipped the 360 hero paragraph to 9 lines
-   ("…from OneSource™" did not fit 237.6 px). Per-glyph faces (unicode-range, declared after canon.css so they are
-   matched first) carry each glyph's own ratio; line metrics stay the primary face's. Canon request #9. */
-
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 55.0%; } /* ® */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 54.1%; } /* ® */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 68.1%; } /* ™ */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 67.8%; } /* ™ */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.8%; } /* — */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.5%; } /* — */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2019; size-adjust: 117.5%; } /* ’ */
-@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2019; size-adjust: 107.3%; } /* ’ */
-
-/* ---------- desktop nav: active section underline (styles/main.css `.in-flex .activeli:after`, >=992) ---------- */
-@media (min-width: 1024px) {
-  .site-header .nav > li.activeli::after {
-    content: "";
-    position: absolute;
-    top: 65px; /* live li is 67 px tall (bottom: 0); the canon li box is 130 px, so the edge is pinned */
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background-color: var(--yellow);
-    transition: all .3s ease;
-  }
-}
+/* chrome (non-anniversary mobile header + logo, ISI tray stacking, nav nowrap / activeli underline) and the per-glyph
+   Mulish metric faces (® ™ — ’) are canon (canon merge). */
 
 /* ---------- hero-split (HeroModule .internal-hero) ---------- */
 .hpp-dtc-m-hero {
@@ -222,7 +195,7 @@
   width: 100%;
   margin-bottom: 20px;
   color: #000;
-  font-family: var(--font-body);
+  font-family: var(--font-a750); /* live computed: A750-Sans, Arial, Helvetica, sans-serif (canon merge probe) */
   font-size: 18px;
   font-weight: 900;
   text-align: left;
@@ -418,23 +391,14 @@
 .wistia-popover__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .wistia-popover__close { position: absolute; top: -4px; right: -36px; width: 32px; height: 32px; color: var(--white); font-size: 28px; line-height: 32px; }
 
-/* ---------- chrome on non-anniversary pages (canon carries the body.anniversary variants — see canon-requests.md) ---------- */
-@media (max-width: 1023px) {
-  .strensiq-videos .mobile-header {
-    border-bottom: 0;
-    background: transparent linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%) 0% 0% no-repeat padding-box;
-  }
-  .strensiq-videos .mobile-header.mobile-header--visible { background: none; background-color: var(--white); }
-  .strensiq-videos .mobile-header .right-content { padding-right: 0; }
-}
-.mobile-header__logo.white, .mobile-header--visible .mobile-header__logo.green { width: 102px; }
-.isi-sticky .isi-header { z-index: 111; }
 .hpp-dtc-m-hero .hero-bg { top: 0; left: 0; }
-/* desktop nav labels and the Sign Up/Events buttons stay on one line as on live (Mulish runs ~1% wider than Azo
-   Sans, and the canon li/button boxes are the live widths, so the labels wrapped to two lines) */
-@media (min-width: 1024px) {
-  .site-header .nav > li > a, .site-header .get-cta a { white-space: nowrap; }
-}
 /* the live page's stray script-attribute text after the footer (source defect, mirrored); live clips the unbroken
    hash at the viewport edge (live scrollWidth 360 at 360) */
 .source-defect-text { overflow-x: clip; }
+
+/* canon merge — styles/how-strensiq-helps.css L737 `div>div>div:nth-child(1)>p>strong { font-size: 18px; letter-spacing:
+   .77px }` (this page loads that sheet; the home does not): the selector also reaches every ISI paragraph lead, tray and
+   in-page (live computed 0.77px on all 11 per copy — .work/replica/canon/ls-probe.mjs); "To report SUSPECTED SIDE
+   EFFECTS…" wraps to 6 lines at 360 here vs 5 on the home. Its font-size loses to the ISI's own rules (live strong =
+   paragraph size, 16px in the 16px paragraphs), so only the letter-spacing is ported; the tray banner is not reached */
+:is(.isi-scroll, .isi-inPageWrap) p > strong { letter-spacing: .77px; }

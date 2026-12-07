@@ -6,8 +6,7 @@
  *  - in-page anchor links animate to target − 130px (≤1023: − 56px; #ISI: 0) over 1000 ms, jQuery "swing"
  *  - >=1024: .pagesubnavstickpoint gets .scrolled (fixed top) from subnav top + 60 until the in-page ISI header,
  *    then display:none
- *  - <1024: the floating sub-nav also opens once the page sub-nav is scrolled past (live shares one flag between
- *    the .subnav-intersected observer and the in-page ISI observer; canon.js only carries the ISI half)
+ *  - (<1024 floating sub-nav flag — the .subnav-intersected observer — is canon.js)
  *  - Wistia popover: E-v1.js refuses this origin ("not authorized to be embedded here" — the account's domain
  *    allowlist), so the thumbnails are the harvested deliveries and the click opens the observed lightbox around
  *    Wistia's own iframe player (same media ids) — no player code here.
@@ -50,9 +49,6 @@
   const stick = subNav?.querySelector(':scope > .pagesubnavstickpoint');
   const isiHeader = document.querySelector('.isi-inPageHeader');
   const top = (el) => el.getBoundingClientRect().top + window.scrollY;
-  const floating = document.querySelector('.floating-subnav');
-  let sticky = false;
-  let last = window.scrollY;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     if (stick && isiHeader && window.innerWidth >= 1024) {
@@ -61,23 +57,7 @@
       stick.style.display = y < until || y < from ? 'block' : 'none';
       stick.classList.toggle('scrolled', y >= from && y < until);
     }
-    if (floating && window.matchMedia('(max-width: 1023px)').matches) {
-      if (y > last && y > 150) floating.classList.toggle('floating-subnav--opened', sticky);
-    }
-    last = y <= 0 ? 0 : y;
   }, { passive: true });
-
-  if (subNav) {
-    new IntersectionObserver(([e]) => {
-      sticky = !e.isIntersecting && e.boundingClientRect.top < 0;
-    }, { rootMargin: '10px', threshold: 0 }).observe(subNav);
-  }
-  if (isiHeader) {
-    new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) sticky = true;
-      else if (e.boundingClientRect.top < 0) sticky = false;
-    }, { threshold: 1 }).observe(isiHeader);
-  }
 })();
 
 /* Wistia popover: thumbnail click / Enter / Space opens the lightbox around Wistia's own iframe player */

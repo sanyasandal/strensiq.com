@@ -418,3 +418,8 @@
 @media (min-width: 768px) {
   .hpp-dtc-lets-connect_cards.step-1 .card.selected .icon .img, .hpp-dtc-lets-connect_cards.step-1 .card:hover .icon .img { background-color: #f8f8f8; }
 }
+
+/* canon merge — observed live (motion re-probe .work/replica/canon/index-live-hover.json): the getting-started CTA
+   (`a.cta.link`) turns white on dark green with styles_core `.link { transition: color .2s ease-out }`; the hover
+   colours are canon .cta:hover, the play-disc scale is canon .hero-box (both hero cells carry .hero-box on live) */
+.hpp-dtc-getting-started .cta { transition: color .2s ease-out; }

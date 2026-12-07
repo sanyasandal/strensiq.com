@@ -5,8 +5,6 @@
  *  - page sub-nav (>= 1024): .pagesubnavstickpoint gets .scrolled (position: fixed) from sub-nav top + 60 px
  *    until the in-page ISI header, display:none past it
  *  - sub-nav scroll-spy: a link turns .active when its section crosses the viewport middle (inView, offset h/2)
- *  - floating sub-nav (< 1024): the live flag is also raised once the page sub-nav is scrolled past
- *    (main.js pageSubnavObserver, rootMargin 10px) — canon.js only knows the ISI half of it
  *  - starter-kit hotspots: click → .boxActive on the button, .active on the matching modal entry, the modal
  *    and the area (white 50 % veil); the modal's × removes both
  *  - Sitecore Experience Form: SUBMISSION BLOCKED (regulated PII, dynamic-features.md row 5) — never posts.
@@ -51,26 +49,7 @@
     });
   };
 
-  /* floating sub-nav flag — source: main.js showStikySubnav (page sub-nav + in-page ISI observers) */
-  const floating = document.querySelector('.floating-subnav');
-  let showSticky = false;
-  let last = window.scrollY;
-  if (subNav) {
-    new IntersectionObserver(([e]) => { showSticky = !e.isIntersecting && e.boundingClientRect.top < 0; }, { rootMargin: '10px', threshold: 0 }).observe(subNav);
-  }
-  if (isiHeader) {
-    new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) showSticky = true;
-      else if (e.boundingClientRect.top < 0) showSticky = false;
-    }, { threshold: 1 }).observe(isiHeader);
-  }
-  const floatUpdate = () => {
-    const y = window.scrollY;
-    if (floating && !desktop() && y > last && y > 150) floating.classList.toggle('floating-subnav--opened', showSticky);
-    last = y <= 0 ? 0 : y;
-  };
-
-  window.addEventListener('scroll', () => { stickUpdate(); spy(); floatUpdate(); }, { passive: true });
+  window.addEventListener('scroll', () => { stickUpdate(); spy(); }, { passive: true });
   window.addEventListener('resize', () => { stickUpdate(); spy(); });
   stickUpdate();
 

@@ -4,6 +4,12 @@
  *  - mobile header (<1024): down past 150px → --hidden; scrolling up (y > 0) → --visible; otherwise neither
  *  - mobile menu toggle: --opened on toggle + sidenav, --menu-opened on container; any scroll closes it
  *  - ISI tray: --hidden once the in-page ISI header is reached; +/- toggles --full and locks the page
+ *  - floating sub-nav (<1024): opens on scroll-down past 150px while the shared flag is up — set by the PageSubnav
+ *    (.subnav-intersected) observer once it is scrolled past, and by the in-page ISI observer
+ *  - side rail (scripts/main.js resizeFloatingMenu): height = the first .hero-box outer height (ready, +1000 ms,
+ *    on resize at >= 768); pages without a .hero-box keep the CSS 366px
+ *  - cookie-disclaimer bar ("Cookie Code"): shown until a [data-cookie] click sets cookieDisclaimer=true;
+ *    [role=main] margin-top = the FIRST bar's outer height (the mobile header's → 0 at >= 1024)
  *  - exit interstitial on https links that are not PDFs and not .ignore-popup
  */
 (() => {
@@ -61,6 +67,14 @@
 
   const tray = document.querySelector('.isi-sticky');
   const inPage = document.querySelector('.isi-inPageHeader');
+  // live (scripts/main.js pageSubnavObserver): the same flag is true once the PageSubnav (.subnav-intersected) has
+  // scrolled out above the viewport, false while it is in view (rootMargin 10px, threshold 0)
+  const pageSubnav = document.querySelector('.subnav-intersected');
+  if (pageSubnav) {
+    new IntersectionObserver(([entry]) => {
+      showStickySubnav = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+    }, { rootMargin: '10px', threshold: 0 }).observe(pageSubnav);
+  }
   if (inPage) {
     // live: showStikySubnav is true while the in-page ISI header is fully in view, false once it is scrolled past
     new IntersectionObserver(([entry]) => {
@@ -98,5 +112,40 @@
     });
     modal.addEventListener('click', (e) => { if (e.target.closest('[data-dismiss]')) modal.close(); });
     confirm.addEventListener('click', () => modal.close());
+  }
+
+  // side rail = first .hero-box height (live sets it inline; the CSS value stays where there is no hero-box)
+  const rail = document.querySelector('.hpp-dtc-m-sidebar');
+  const heroBox = document.querySelector('.hero-box');
+  if (rail && heroBox) {
+    const fit = () => { rail.style.height = `${heroBox.offsetHeight}px`; };
+    fit();
+    setTimeout(fit, 1000);
+    if (window.matchMedia('(min-width: 768px)').matches) window.addEventListener('resize', fit);
+  }
+
+  // cookie-disclaimer bar
+  const bars = [...document.querySelectorAll('.cookie-disclaimer')];
+  if (bars.length) {
+    const main = document.querySelector('[role="main"], main');
+    const flagged = () => document.querySelectorAll('.navbar-toggle, .site-header .get-cta');
+    const hideBars = () => {
+      bars.forEach((b) => { b.style.display = 'none'; });
+      if (main) main.style.marginTop = '0';
+    };
+    if (document.cookie.split('; ').some((row) => row.startsWith('cookieDisclaimer='))) {
+      hideBars();
+    } else {
+      bars.forEach((b) => { b.style.display = 'block'; });
+      if (main) main.style.marginTop = `${bars[0].offsetHeight}px`;
+      if (window.matchMedia('(max-width: 1023px)').matches) flagged().forEach((el) => el.classList.toggle('no-cookie'));
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-cookie]')) return;
+      e.preventDefault();
+      document.cookie = 'cookieDisclaimer=true; path=/';
+      hideBars();
+      flagged().forEach((el) => el.classList.remove('no-cookie'));
+    });
   }
 })();

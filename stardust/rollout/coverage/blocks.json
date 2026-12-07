@@ -1,0 +1,289 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-07T14:43:44.479Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-07T14:43:44.479Z",
+  "blocks": [
+    {
+      "id": "404",
+      "label": "404",
+      "kind": "module",
+      "signature": "module:404",
+      "source": null,
+      "usedByTemplates": [
+        "404"
+      ],
+      "usedByPages": [
+        "404"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "404",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "CalloutBlock",
+      "label": "CalloutBlock",
+      "kind": "module",
+      "signature": "module:CalloutBlock",
+      "source": null,
+      "usedByTemplates": [
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "usedByPages": [
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "calloutblock",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "card-carousel",
+      "label": "card-carousel",
+      "kind": "module",
+      "signature": "module:card-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "card-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "CenteredFullStack",
+      "label": "CenteredFullStack",
+      "kind": "module",
+      "signature": "module:CenteredFullStack",
+      "source": null,
+      "usedByTemplates": [
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "usedByPages": [
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "centeredfullstack",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "FullStack",
+      "label": "FullStack",
+      "kind": "module",
+      "signature": "module:FullStack",
+      "source": null,
+      "usedByTemplates": [
+        "important-safety-information",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "usedByPages": [
+        "important-safety-information",
+        "site-map",
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "fullstack",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-home",
+      "label": "hero-home",
+      "kind": "module",
+      "signature": "module:hero-home",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "hero-home",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "HeroModule",
+      "label": "HeroModule",
+      "kind": "module",
+      "signature": "module:HeroModule",
+      "source": null,
+      "usedByTemplates": [
+        "getting-started-on-strensiq-request-a-starter-kit",
+        "getting-started-on-strensiq-strensiq-videos",
+        "what-is-hpp",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "usedByPages": [
+        "events",
+        "getting-started-on-strensiq-peer-connects",
+        "getting-started-on-strensiq-request-a-starter-kit",
+        "getting-started-on-strensiq-resources",
+        "getting-started-on-strensiq-strensiq-videos",
+        "life-with-strensiq-faqs",
+        "life-with-strensiq-how-to-use-strensiq",
+        "life-with-strensiq-hpp-star",
+        "life-with-strensiq-tips-for-using-strensiq",
+        "sign-up",
+        "what-is-hpp",
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "instanceCount": 13,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "heromodule",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "icon-columns",
+      "label": "icon-columns",
+      "kind": "module",
+      "signature": "module:icon-columns",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "icon-columns",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "lets-connect-quiz",
+      "label": "lets-connect-quiz",
+      "kind": "module",
+      "signature": "module:lets-connect-quiz",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "lets-connect-quiz",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "PageSubnav",
+      "label": "PageSubnav",
+      "kind": "module",
+      "signature": "module:PageSubnav",
+      "source": null,
+      "usedByTemplates": [
+        "getting-started-on-strensiq-request-a-starter-kit",
+        "getting-started-on-strensiq-strensiq-videos",
+        "what-is-hpp",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "usedByPages": [
+        "events",
+        "getting-started-on-strensiq-peer-connects",
+        "getting-started-on-strensiq-request-a-starter-kit",
+        "getting-started-on-strensiq-resources",
+        "getting-started-on-strensiq-strensiq-videos",
+        "life-with-strensiq-faqs",
+        "life-with-strensiq-how-to-use-strensiq",
+        "life-with-strensiq-hpp-star",
+        "life-with-strensiq-tips-for-using-strensiq",
+        "sign-up",
+        "what-is-hpp",
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "instanceCount": 13,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "pagesubnav",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "quote-band",
+      "label": "quote-band",
+      "kind": "module",
+      "signature": "module:quote-band",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "quote-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "sign-up-form",
+      "label": "sign-up-form",
+      "kind": "module",
+      "signature": "module:sign-up-form",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "sign-up-form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

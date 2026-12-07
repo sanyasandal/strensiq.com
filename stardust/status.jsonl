@@ -59,3 +59,12 @@
 {"ts":"2026-12-07T12:45:07Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"getting-started-on-strensiq-request-a-starter-kit","detail":"1440: pixel 3.56% dh 26 content 0/0 clip 0 cap PASS iter 3; 360: pixel 5.58% dh -26 content 0/0 clip 0 cap PASS iter 3; residual ISI font wrap (canon)"}
 {"ts":"2026-12-07T13:19:37Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"what-is-hpp","detail":"1440 3.03% Δh-26 content0 clip0 cap PASS; 360 11.20% Δh-8 content0 clip0 (font-wrap offset residual)"}
 {"ts":"2026-12-07T13:23:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"getting-started-on-strensiq-strensiq-videos","detail":"1440: 6.16% Δh -2 content 0/0 clip 0 cap PASS (manual procedure, pagesubnav hidden: live stitch stalls); 360: 4.25% Δh 0 content 0/0 clip 0 cap PASS; chrome crops 1440 hdr 6.25% ftr 1.95%, 360 hdr 3.17% ftr 2.95% (canon)"}
+{"ts":"2026-12-07T13:25:23Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","track":"canon-merge"}
+{"ts":"2026-12-07T14:37:07Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","track":"canon-merge","detail":"canon-final px%/dh 1440·360 — index 3.00/0·4.69/0 cap PASS; 404 3.87/0·5.91/0; starter-kit 2.42/0·4.32/0; what-is-hpp 2.22/0·8.68/+40; how-strensiq-works 2.22/0·10.61/-28; videos 6.78/-28·3.89/0; ISI 4.19/0·7.91/+24; content 0/0, clip 0, overflow ok all; 45 applied / 6 declined"}
+{"ts":"2026-12-07T14:38:31Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"prototype table rows (gate-all --stage prototype) 1440+360"}
+{"ts":"2026-12-07T14:38:48Z","skill":"stardust:migrate","phase":"plan","event":"start","detail":"archetypes-only render (7 approved)"}
+{"ts":"2026-12-07T14:42:40Z","skill":"stardust:migrate","phase":"plan","event":"end","detail":"7 archetypes rendered (branch A); siblings after C-archetype"}
+{"ts":"2026-12-07T14:42:40Z","skill":"stardust:rollout","phase":"A-inventory","event":"start"}
+{"ts":"2026-12-07T14:43:44Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"20 pages: 7 archetypes pending, 10 siblings content-pending, 3 stubs → redirects"}
+{"ts":"2026-12-07T14:43:44Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
+{"ts":"2026-12-07T14:45:17Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"coarse dedup (12 Sitecore containers); real block library locked in C0 → stardust/eds-block-library.md"}

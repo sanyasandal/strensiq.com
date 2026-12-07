@@ -6,60 +6,11 @@
  * stardust/.work/replica/what-is-strensiq-how-strensiq-works/m{a,b}-*-d.txt) and its computed boxes (lift.json).
  * Media steps are the source's own (425 / 576 / 640 / 768 / 992 / 1024 / 1200 / 1300 / 1366 / 1400).
  * Shared-module class names are the live ones (hpp-dtc-m-hero, pagesubnav, iq callout, hpp-dtc-m-hpp-patient-support).
- * Licensed faces: cubano → Lilita One (OFL, width ratio 1.011 on the quote copy), A750-Sans → Public Sans 700
- * (ratio 1.023); brand family first in every stack.
+ * Licensed faces: cubano → "Lilita Cubano", A750-Sans → "Public Sans A750" (declared in canon.css).
  */
-@font-face {
-  font-family: "Lilita Cubano";
-  src: url("assets/fonts/lilita-one-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 98.9%;
-  ascent-override: 101.1%;
-  descent-override: 20.2%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Public Sans A750";
-  src: url("assets/fonts/public-sans-700-latin.woff2") format("woff2");
-  font-weight: 700 900;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 97.7%;
-}
-
-:root {
-  --font-cubano: cubano, Cubano, "Lilita Cubano", sans-serif;
-  --font-a750: "A750-Sans", "Public Sans A750", arial, helvetica, sans-serif;
-  --custom-yellow: #dfdf00;
-}
-
-/* ---------- chrome deltas on this template (see canon-requests.md § what-is-strensiq-how-strensiq-works) ---------- */
-body.body-reset { overflow-x: hidden; }
-@media (max-width: 1023px) {
-  .mobile-header:not(.mobile-header--visible) {
-    background: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%);
-    border-bottom: 0;
-  }
-  .mobile-header .right-content { padding-right: 0; }
-}
-.mobile-header__logo { height: auto; }
-@media (min-width: 992px) {
-  .site-header .nav > li.activeli::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background-color: #dfdf00;
-    transition: all .3s ease;
-  }
-}
+/* chrome deltas on this template — the site-wide ones (fonts, overflow clip, non-anniversary mobile header, logo, nav
+   nowrap/activeli, ISI tray stacking, play-disc hover, link outlines) are canon (canon merge); page-level only below */
 @media (min-width: 1024px) {
-  .site-header .nav > li > a { white-space: nowrap; }
-  .site-header .get-cta a { white-space: nowrap; }
   /* how-strensiq-works.css (>= 992): .site-header .container .d-flex.jcnt-end .logo { margin-left: -5px } */
   .site-header .logo { margin-left: -5px; }
 }
@@ -758,23 +709,19 @@ body.body-reset { overflow-x: hidden; }
 @media (max-width: 1023px) {
   .pagesubnavstickpoint.scrolled { display: none; }
 }
-/* CTA hovers (global.css .cta:hover / .cta.cta__white:hover — hover-diff measured on both CTAs) */
+/* CTA hovers (global.css .cta:hover / .cta.cta__white:hover, canon) restated at this page's module specificity — the
+   page's .page-content-prefixed base rules (0,3,0) would otherwise out-rank the canon :hover rules */
 .page-content .hpp-dtc-m-hpp-patient-support__content .cta:hover { background-color: var(--dark-green); color: var(--white); }
 .page-content .looking-for-strensiq .cta.cta__white:hover { background-color: var(--white); color: var(--dark-green); }
 
-/* ---------- ISI tray deltas vs canon (core.css; see canon-requests.md) ---------- */
-/* core.css .isi-header { position: relative; z-index: 111 } — the bar paints over the absolute .isi-scroll (top 28px) */
-.isi-header { z-index: 111; }
-/* core.css .isi-scroll>.l-grid { position: relative; z-index: 1 } + main.css (>= 1366) padding-right: 0 */
-.isi-scroll > .l-grid { position: relative; z-index: 1; }
-@media (min-width: 1366px) {
-  .isi-scroll > .l-grid { padding-right: 0; }
-}
-/* core.css: .hero-box .video-link-container:hover .video-btn (hover-diff: transform 300 ms on the play disc) */
-.hero-box .video-link-container:hover .video-btn { transform: scale(1.2); transform-origin: center; transition: all .3s ease; pointer-events: none; }
-/* core.css: a, a:active, a:hover { outline: none } (the observed outline-width transitions on hovered/clicked links) */
-.page-content a, .page-content a:active, .page-content a:hover { outline: none; }
 /* core.css (>= 1024): [data-module=PageSubnav] .pagesubnavcntr a.active:after (observed border-top-color 300 ms) */
 @media (min-width: 1024px) {
   .pagesubnavcntr a.active::after { bottom: -10px; border-top-color: #dfdf00; transition: all .3s ease; }
 }
+
+/* canon merge — styles/how-strensiq-helps.css L737 `div>div>div:nth-child(1)>p>strong { font-size: 18px; letter-spacing:
+   .77px }` (this page loads that sheet; the home does not): the selector also reaches every ISI paragraph lead, tray and
+   in-page (live computed 0.77px on all 11 per copy — .work/replica/canon/ls-probe.mjs); "To report SUSPECTED SIDE
+   EFFECTS…" wraps to 6 lines at 360 here vs 5 on the home. Its font-size loses to the ISI's own rules (live strong =
+   paragraph size, 16px in the 16px paragraphs), so only the letter-spacing is ported; the tray banner is not reached */
+:is(.isi-scroll, .isi-inPageWrap) p > strong { letter-spacing: .77px; }

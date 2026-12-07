@@ -1,0 +1,172 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T14:43:22.378Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-07T14:43:22.378Z",
+  "templates": [
+    {
+      "id": "404",
+      "representativeSlug": "404",
+      "pages": [
+        "404"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "404"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "getting-started-on-strensiq-request-a-starter-kit",
+      "representativeSlug": "getting-started-on-strensiq-request-a-starter-kit",
+      "pages": [
+        "getting-started-on-strensiq-peer-connects",
+        "getting-started-on-strensiq-request-a-starter-kit",
+        "life-with-strensiq-hpp-star",
+        "sign-up"
+      ],
+      "pageCount": 4,
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 3,
+        "pending": 1
+      }
+    },
+    {
+      "id": "getting-started-on-strensiq-strensiq-videos",
+      "representativeSlug": "getting-started-on-strensiq-strensiq-videos",
+      "pages": [
+        "events",
+        "getting-started-on-strensiq-resources",
+        "getting-started-on-strensiq-strensiq-videos"
+      ],
+      "pageCount": 3,
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 2,
+        "pending": 1
+      }
+    },
+    {
+      "id": "important-safety-information",
+      "representativeSlug": "important-safety-information",
+      "pages": [
+        "important-safety-information",
+        "site-map"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "FullStack"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 1,
+        "pending": 1
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "card-carousel",
+        "hero-home",
+        "icon-columns",
+        "lets-connect-quiz",
+        "quote-band",
+        "sign-up-form"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 1
+      }
+    },
+    {
+      "id": "unique",
+      "representativeSlug": "getting-started-on-strensiq",
+      "pages": [
+        "getting-started-on-strensiq",
+        "life-with-strensiq",
+        "what-is-strensiq"
+      ],
+      "pageCount": 3,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 3,
+        "pending": 0
+      }
+    },
+    {
+      "id": "what-is-hpp",
+      "representativeSlug": "what-is-hpp",
+      "pages": [
+        "life-with-strensiq-faqs",
+        "life-with-strensiq-how-to-use-strensiq",
+        "life-with-strensiq-tips-for-using-strensiq",
+        "what-is-hpp"
+      ],
+      "pageCount": 4,
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 3,
+        "pending": 1
+      }
+    },
+    {
+      "id": "what-is-strensiq-how-strensiq-works",
+      "representativeSlug": "what-is-strensiq-how-strensiq-works",
+      "pages": [
+        "what-is-strensiq-how-strensiq-helps",
+        "what-is-strensiq-how-strensiq-works"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "CalloutBlock",
+        "CenteredFullStack",
+        "FullStack",
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 0,
+        "contentPending": 1,
+        "pending": 1
+      }
+    }
+  ]
+}

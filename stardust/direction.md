@@ -34,3 +34,13 @@ Named assumptions (hands-off):
   not reached. Captured at the slashless URLs the nav links to (the sitemap's trailing-slash form breaks the
   source's relative CSS/JS); trailing-slash → slashless redirects are a rollout item.
 - First page first: home (https://strensiq.com/) is delivered first.
+- Font residuals accepted (hands-off, 2026-12-07): after the canon merge four archetypes keep ONE single-line wrap flip
+  each from the substitute faces (what-is-hpp 360 Δh +40, how-strensiq-works 360 Δh −28 / 10.61 %, important-safety-
+  information 360 Δh +24, strensiq-videos 1440 Δh −28) and header crop bands 4.1–4.3 % (glyph texture + a 5 px wider
+  nav row). The live lines fit with 0.1–1.2 px slack — no metric-matched substitute can hold them. Logged as permanent
+  residuals flaggedFor user in stardust/replica/progress.json. Owner remedy: allowlist the EDS hosts on the Adobe Fonts
+  kit (zfd3sco / Azo Sans) and license Druk + the self-hosted Azo Sans webfonts for the new domain — the brand family
+  is first in every stack, so the licensed faces win with no code change.
+- Title gap: /getting-started-on-strensiq/strensiq-videos has an empty <title> on the source. The delivered title is
+  composed from two verbatim site strings — the site title prefix "STRENSIQ® (asfotase alfa) | " and the nav label
+  "STRENSIQ Videos" (contentDeviation kind title-gap). Owner may replace it.

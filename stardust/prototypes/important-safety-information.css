@@ -8,58 +8,14 @@
  * Box model: border-box everywhere (canon reset = the source's Bootstrap reboot).
  */
 
-/* the page's inline <style> — global on live, so global here (class rules still win) */
-a { color: #113dcb; text-decoration: underline; }
-/* css_main.css `a:focus, a:hover { color: #343434 }` + `a:hover { text-decoration: none }` — observed live on the
-   links coloured only by the rule above (ISI links, side rail); kept at element specificity so the canon's class
-   rules (nav, CTAs, footer) hold, as their (more specific) live counterparts do */
-a:where(:hover, :focus) { color: #343434; }
-a:where(:hover) { text-decoration: none; }
-
-/* ---------- cookie disclaimer bar (inside both headers; shown by JS until dismissed) ---------- */
-.cookie-disclaimer { display: none; width: 100%; background: #00a8e1; }
-.cookie-banner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100%;
-  padding: 10px;
-  color: var(--white);
-  font-family: "Azo Sans", "Mulish Azo", arial, sans-serif;
-  font-size: 14px;
-  line-height: 22px;
-}
-.cookie-banner .t-white { color: var(--white); }
-.cookie-banner .link { color: var(--white) !important; text-decoration: underline !important; }
-.cookie-closer { min-width: 35px; margin-left: 5px; text-align: center; }
-.cookie-closer a { color: var(--white); font-size: 25px; line-height: 32px; }
-
-/* ---------- mobile header on this template: transparent, green logo, green bars ---------- */
-.mobile-header { border-bottom: 0; background: none; }
-.mobile-header .mobile-header__logo.white,
-.mobile-header.mobile-header--menu-opened .mobile-header__logo.green { display: none; }
-.mobile-header .mobile-header__logo.green,
-.mobile-header.mobile-header--menu-opened .mobile-header__logo.white { display: block; }
-.mobile-header .icon-bar { background-color: var(--dark-green); }
-.mobile-header .right-content { padding-right: 0; }
+/* the page's inline <style> `a { color: #113dcb; text-decoration: underline }` — global on live, so global here (class
+   rules still win). Live, css_main's a:hover / a:focus (0,1,1) beats it; the canon carries that rule at element
+   specificity, so the port stands down on hover/focus instead of out-ordering it */
+a:where(:not(:hover, :focus)) { color: #113dcb; }
+a:where(:not(:hover)) { text-decoration: underline; }
+/* chrome: cookie-disclaimer bar + white-header variant (body.header-alt) are canon; the page's inline link rule above
+   would underline the sidenav group labels, which live keeps plain */
 .sidenav__menu-group > a { text-decoration: none; }
-.mobile-header.mobile-header--menu-opened .icon-bar { background-color: var(--white); }
-
-/* ---------- desktop header on this template: white, green logo + links, nav wraps ---------- */
-@media (min-width: 1024px) {
-  .site-header { background: none; background-color: var(--white); }
-  /* logo-alt at 167px shrinks to 165.64px beside the hedright row (flex shrink on live) */
-  .site-header .logo { width: 165.64px; margin-left: 0; }
-  .site-header .logo img { width: 100%; }
-  .topmenu li a, .navbar-collapse .nav li a { color: var(--dark-green); }
-  .site-header .navrow { justify-content: space-around; }
-  .site-header .navbar-collapse { flex: 0 1 auto; min-width: 0; text-align: right; }
-  .site-header .nav { flex-wrap: wrap; }
-  .site-header .nav > li { height: 67px; }
-  .site-header .get-cta { flex: 0 0 auto; }
-  /* Mulish sets "SIGN UP" ~1 px wider than Azo Sans: keep the live single line in the 62 px content box */
-  .get-cta a { white-space: nowrap; }
-}
 
 /* footer on this template: important-safety-information.css ≥1024 padding-inline 2.15rem; logo capped at 175px */
 @media (min-width: 992px) {
@@ -67,11 +23,6 @@ a:where(:hover) { text-decoration: none; }
 }
 @media (min-width: 1024px) {
   .hpp-dtc-footer__content { padding: 0 2.15rem; }
-}
-
-/* side rail: styles_main.css ≥992 height 36.6rem (the home's 548px comes from anniversary.css) */
-@media (min-width: 1366px) {
-  .hpp-dtc-m-sidebar { height: 366px; }
 }
 
 /* ---------- page body: section[data-fullwidth] > div > .l-grid > .l-row > .l-col-12 ---------- */

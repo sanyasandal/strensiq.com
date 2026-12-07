@@ -5,70 +5,10 @@
  * what-is-hpp.css, css_main.css — cascade order kept) and checked against computed styles at 1440 / 360.
  * Box model: border-box everywhere (the source's reboot). The page's main rules are scoped to the content root and
  * stop at the in-page ISI, which stays the canon's.
- * Fonts: cubano (Adobe kit) → Lilita One (uppercase width ratio 1.002); A750-Sans Bold (self-hosted, licensed) →
- * Public Sans 700 (width ratio 1.030 → size-adjust 97.1%). Brand families stay first in every stack.
+ * Fonts: cubano → "Lilita Cubano", A750-Sans Bold → "Public Sans A750" — both declared in canon.css (canon merge).
  */
-@font-face {
-  font-family: "Lilita Cubano";
-  src: url("assets/fonts/lilita-one-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  ascent-override: 100%;
-  descent-override: 20%;
-  line-gap-override: 0%;
-}
-@font-face {
-  font-family: "Public Sans A750";
-  src: url("assets/fonts/public-sans-700-latin.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  size-adjust: 97.1%;
-  ascent-override: 95.8%;
-  descent-override: 30.9%;
-  line-gap-override: 0%;
-}
-
-:root {
-  --custom-yellow: #dfdf00;
-  --font-cubano: cubano, "Lilita Cubano", sans-serif;
-  --font-a750: "A750-Sans", "Public Sans A750", arial, sans-serif;
-}
-
-/* styles_core.css html { overflow-y: scroll } + css_main.css body { overflow-x: hidden } — the body clips its own horizontal overflow (the skeleton modal's
-   close glyph sits at right: -85%) */
-html { overflow-y: scroll; }
-body { overflow-x: hidden; }
-
-/* desktop nav (canon): the live items sit at max-content with 2px to spare in the 844px nav (Azo widths); the Mulish
-   substitute is ~1px wider per item, so the row shrinks and every item and "SIGN UP" wraps (header 132 → 169px).
-   nowrap keeps the live single line — a substitute-font guard, no design change */
-@media (min-width: 1024px) {
-  .site-header .nav > li > a, .site-header .get-cta a { white-space: nowrap; }
-}
-
-/* desktop nav: the current page's item carries the yellow underline (scripts/main.js → .activeli) */
-@media (min-width: 992px) {
-  .nav > li.activeli::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background-color: #dfdf00; transition: all .3s ease; }
-}
-
-/* mobile header (canon carries home-only values): body.anniversary alone gets the green gradient, the white rule and the
-   10px right gutter on the sign-up pair (styles_anniversary.css); every other page runs styles_main.css's black →
-   transparent fade; the viewBox-only logo SVG needs its rendered width stated (live: 102 × 60) */
-@media (max-width: 1023px) {
-  body:not(.anniversary) .mobile-header { border-bottom: 0; background: transparent linear-gradient(180deg, #000 0%, #0000 100%) 0 0 no-repeat padding-box; }
-  body:not(.anniversary) .mobile-header.mobile-header--visible { background: none; background-color: var(--white); }
-  body:not(.anniversary) .mobile-header .right-content { padding-right: 0; }
-}
-.mobile-header__logo { width: 102px; }
-
-/* ISI tray: the header strip stacks above the scroll body (live: .isi-header z-index 111); the canon lets the scroll
-   body (top: 28px) paint over the 72px mobile header */
-.isi-sticky .isi-header { z-index: 111; }
-
-/* floating sub-nav jump links mirror the in-view state (styles_main.css) */
-section.floating-subnav .floating-subnav__menu a.active { color: #d0d023; transition: all .3s ease; }
+/* chrome, fonts (Lilita Cubano, Public Sans A750, per-glyph Mulish), overflow clip, nav nowrap / activeli, mobile
+   header, ISI tray stacking, floating sub-nav active link and the CTA / play-disc hovers are canon (canon merge). */
 
 /* Wistia popover (media 1ydl2nws1m) — opened from the video band; live (probe at 1440): overlay rgba(0,0,0,.5), the
    player at its 1280 × 720 media size centred in the viewport, × at the player's top-right corner */
@@ -200,9 +140,7 @@ section.floating-subnav .floating-subnav__menu a.active { color: #d0d023; transi
     font-family: var(--font-body); font-size: 16px; font-weight: 700; line-height: 24px; letter-spacing: .1em;
     text-decoration: none !important; text-transform: uppercase;
   }
-  .cta:hover { background-color: var(--dark-green); color: var(--white); }
   .cta.cta__white { border-color: var(--white); color: var(--white); }
-  .cta.cta__white:hover { background-color: var(--white); color: var(--dark-green); }
 
   /* ---------- hero (hpp-dtc-m-hero internal-hero) ---------- */
   .hpp-dtc-m-hero .hero-bg { position: absolute; width: 100%; min-height: 28.4rem; }
@@ -216,7 +154,6 @@ section.floating-subnav .floating-subnav__menu a.active { color: #d0d023; transi
   .hero-box h3::before { content: ""; position: absolute; top: .5rem; left: -11.4rem; width: 9.6rem; height: .2rem; background: #0096c8; }
   .hero-box p { width: 100%; color: var(--white); font-size: 1.6rem; line-height: 2.5rem; text-align: left; }
   .hero-box .video-link-container { display: flex; cursor: pointer; }
-  .hero-box .video-link-container:hover .video-btn { transform: scale(1.2); transform-origin: center; transition: .3s; pointer-events: none; }
   .hero-box .video-link-container > div { display: flex; width: 100% !important; height: auto !important; }
   .hpp-dtc-m-hero .content .video-btn { display: flex; flex-shrink: 0; align-items: center; justify-content: center; width: 4.7rem; height: 4.7rem; margin-right: 1.6rem; border-radius: 50%; background-color: #00a8e1; }
   .hpp-dtc-m-hero .content .video-btn::after { content: ""; position: relative; left: .3rem; width: 0; height: 0; border-top: 1rem solid transparent; border-bottom: 1rem solid transparent; border-left: 1.2rem solid var(--white); }

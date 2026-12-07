@@ -10,17 +10,6 @@
 .isi-header { z-index: initial; }
 .isi-sticky.isi-fullHome { bottom: -40vh; }
 
-/* mobile header: without body.anniversary the bar keeps the default black → transparent gradient, no rule */
-@media (max-width: 1023px) {
-  .mobile-header:not(.mobile-header--visible) {
-    background: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%);
-    border-bottom: 0;
-  }
-  .mobile-header .right-content { padding-right: 0; }
-}
-/* the source img carries width="167" (max-width 102px caps it); height follows the aspect (core.css img) */
-.mobile-header__logo { height: auto; }
-
 /* ---------- section.pushdown[data-module=404] ---------- */
 .pushdown { padding-top: 140px; }
 .pushdown .u-py-5 { padding-top: calc(5 * 1rem + .25vw); padding-bottom: calc(5 * 1rem + .25vw); }
@@ -82,21 +71,4 @@
 @media (min-width: 1200px) {
   .pushdown .t-display3 { font-size: 20px; }
   .pushdown p { font-size: 18px; }
-}
-
-/* desktop nav: Mulish runs ~0.5% wider than Azo Sans, which overflows the 844 px nav row by a few px; the
-   flex items then shrink and every label wraps to two 65 px lines (header 169 px vs 132 px live). Keep the
-   labels on one line as they render live (canon request filed). */
-@media (min-width: 1024px) {
-  .site-header .nav > li > a { white-space: nowrap; }
-  /* css/main.css `.navbar-collapse .nav li { line-height: 65px }` with an inline label: the 18 px strut and the
-     14 px label share one 65 px line box → the row is 67 px tall live (canon 65) and the CTAs centre 1 px lower */
-  .site-header .nav > li { line-height: 65px; }
-  .site-header .nav > li > a { display: inline; }
-  /* css/main.css `.hasSubNav .subnav { right: 0; width: 100%; min-width: 315px }` — the dropdown hangs from the
-     item's RIGHT edge (live x 290 under WHAT IS STRENSIQ?; canon left:-7px put it at 440) */
-  .site-header .subnav { right: 0; left: auto; width: 100%; min-width: 315px; }
-  /* css/main.css: .get-cta a { white-space: nowrap } and .hcp-site .fa (cyan 16 px chevron, 7 px gap, top 2px) */
-  .get-cta a { white-space: nowrap; }
-  .topmenu .hcp-site .fa { position: relative; top: 2px; padding-left: 7px; color: var(--cyan); font-size: 16px; }
 }

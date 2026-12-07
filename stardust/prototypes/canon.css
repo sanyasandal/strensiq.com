@@ -7,17 +7,20 @@
  * metric-matched substitutes; the brand family stays first in every stack.
  */
 /* Azo Sans ships 400 + 700 only: the live page renders 500 as 400 and 600 as 700. Two static faces mirror
-   that matching; size-adjust per face = measured mean width ratio (400: 0.989–0.998 → 100.8%, 700: 0.999–1.014 → 99.2%);
-   ascent/descent overrides divided by the same factor so both faces keep Azo’s 1.03 / 0.27 line metrics. */
+   that matching. size-adjust per face — canon-merge re-sweep WITH the per-glyph faces below (text-block line counts vs
+   live on all 7 archetypes at 1440 + 360, stardust/.work/replica/canon/sa-sweep{2,3,5}.mjs): 400 = 100.7 %, 700 = 101 %
+   for lowercase/figures + 99.2 % for A–Z — fewest mismatches of every tried set (sa-sweep6 broad probe: 26, of
+   which 14 are non-font structure; 100.7/99.8 single bold face 27→ narrow probe 27 vs 15; 101/101 38; 101/99.4 50).
+   Ascent/descent overrides divided by the same factor so every face keeps Azo’s 1.03 / 0.27 line metrics. */
 @font-face {
   font-family: "Mulish Azo";
   src: url("assets/fonts/mulish-latin-var.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  size-adjust: 100.8%;
-  ascent-override: 102.18%;
-  descent-override: 26.79%;
+  size-adjust: 100.7%;
+  ascent-override: 102.28%;
+  descent-override: 26.81%;
   line-gap-override: 0%;
 }
 @font-face {
@@ -26,9 +29,9 @@
   font-weight: 700;
   font-style: normal;
   font-display: swap;
-  size-adjust: 99.2%;
-  ascent-override: 103.83%;
-  descent-override: 27.22%;
+  size-adjust: 101%;
+  ascent-override: 101.98%;
+  descent-override: 26.73%;
   line-gap-override: 0%;
 }
 @font-face {
@@ -37,9 +40,9 @@
   font-weight: 400;
   font-style: italic;
   font-display: swap;
-  size-adjust: 100.8%;
-  ascent-override: 102.18%;
-  descent-override: 26.79%;
+  size-adjust: 100.7%;
+  ascent-override: 102.28%;
+  descent-override: 26.81%;
   line-gap-override: 0%;
 }
 @font-face {
@@ -48,26 +51,77 @@
   font-weight: 700;
   font-style: italic;
   font-display: swap;
-  size-adjust: 99.2%;
-  ascent-override: 103.83%;
-  descent-override: 27.22%;
+  size-adjust: 101%;
+  ascent-override: 101.98%;
+  descent-override: 26.73%;
   line-gap-override: 0%;
 }
+/* League Gothic: raw width ratio vs druk-bold 1.013–1.014 (8 home + 19 what-is-hpp display strings) → 100 %; the
+   line metrics keep the effective 91.8 / 21.42 the gated 102 % face had (90 × 1.02, 21 × 1.02). */
 @font-face {
   font-family: "League Gothic Druk";
   src: url("assets/fonts/league-gothic-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
-  size-adjust: 102%;
-  ascent-override: 90%;
-  descent-override: 21%;
+  size-adjust: 100%;
+  ascent-override: 91.8%;
+  descent-override: 21.42%;
+  line-gap-override: 0%;
+}
+
+/* Per-glyph metric faces (unicode-range, declared after the primary faces so they are matched first): live str-width
+   at 16px, azo-sans-web vs Mulish — ® 0.55 / 0.54, ™ 0.68 / 0.68, — 0.78 / 0.78, ’ 1.17 / 1.07 (400 / 700). The
+   whole-face size-adjust leaves these glyphs 30–85 % off (getting-started-on-strensiq-strensiq-videos § canon #9).
+   ’ (1.17 / 1.07) is NOT carried: in the all-archetype re-sweep it fixed no line and flipped the home quiz card
+   ("…but I don’t know the next steps.") to 5 lines at 360 (+22px) — the rest of that line runs wide in Mulish. */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 55.0%; } /* ® */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+00AE; size-adjust: 54.1%; } /* ® */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 68.1%; } /* ™ */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2122; size-adjust: 67.8%; } /* ™ */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.8%; } /* — */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+2014; size-adjust: 77.5%; } /* — */
+
+/* Bold capitals: Azo 700 A–Z run narrower against Mulish than its lowercase (live canvas ratio over the nav labels 0.993,
+   ISI capitals 0.988, ISI lowercase 1.001); a capitals-only 700 face at 99.2 % keeps the 844px desktop nav row near
+   live (846.6 vs 841.7px, Sign Up Δx +3; 101 % for all bold put it at 857px / Δx +13) and the starter-kit hotspot
+   labels on their live wraps, while the lowercase face carries the body-copy factor. */
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-latin-var.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0041-005A; size-adjust: 99.2%; ascent-override: 103.83%; descent-override: 27.22%; line-gap-override: 0%; }
+@font-face { font-family: "Mulish Azo"; src: url("assets/fonts/mulish-italic-latin-var.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; unicode-range: U+0041-005A; size-adjust: 99.2%; ascent-override: 103.83%; descent-override: 27.22%; line-gap-override: 0%; }
+
+/* cubano (Adobe kit) → Lilita One: live quote copy (what-is-hpp / how-strensiq-works, 16.5px) width ratio 1.000,
+   cap 70.1 vs 70; ascent/descent = cubano's 100 / 20 (canvas fontBoundingBox on the live page). */
+@font-face {
+  font-family: "Lilita Cubano";
+  src: url("assets/fonts/lilita-one-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 20%;
+  line-gap-override: 0%;
+}
+/* A750-Sans Bold (self-hosted, licensed; PageSubnav "Jump to" < 1024, rule weight 900) → Public Sans 700: live
+   "Jump to" 370.3 vs 362.1 px (ratio 1.023 → 97.8 %), cap 72.3 → 70.7 vs 70.9 (Roboto 900: 1.019, cap 69.7 after
+   adjust — rejected); ascent/descent = A750's 93 / 30 divided by the factor. */
+@font-face {
+  font-family: "Public Sans A750";
+  src: url("assets/fonts/public-sans-700-latin.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 97.8%;
+  ascent-override: 95.09%;
+  descent-override: 30.67%;
   line-gap-override: 0%;
 }
 
 :root {
   --font-body: azo-sans-web, "Azo Sans", "Mulish Azo", arial, sans-serif;
   --font-display: druk-bold, "Druk Web", "League Gothic Druk", "Arial Black", sans-serif;
+  --font-cubano: cubano, "Lilita Cubano", sans-serif;
+  --font-a750: "A750-Sans", "Public Sans A750", arial, helvetica, sans-serif;
+  --custom-yellow: #dfdf00;
   --dark-green: #005d55;
   --green-900: #004a43;
   --green-800: #004f48;
@@ -86,7 +140,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { font-size: 62.5%; -webkit-text-size-adjust: 100%; }
+/* styles_core.css html { overflow-y: scroll } + css_main.css body { overflow-x: hidden } — the source clips sideways
+   overflow on the body site-wide (skeleton legend, 452 px submit at 360) */
+html { font-size: 62.5%; -webkit-text-size-adjust: 100%; overflow-y: scroll; }
 
 body {
   margin: 0;
@@ -97,6 +153,7 @@ body {
   color: var(--text);
   background: var(--white);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote { margin: 0; }
@@ -104,6 +161,13 @@ h1, h2, h3, h4, h5, h6 { font-weight: 400; }
 ul, ol { padding: 0; list-style: none; }
 img { max-width: 100%; vertical-align: middle; border-style: none; }
 a { color: inherit; text-decoration: none; transition: .5s cubic-bezier(.215, .61, .355, 1); }
+/* styles_core.css a, a:active, a:hover { outline: none } / a:focus { outline: thin dotted } */
+a, a:active, a:hover { outline: none; }
+a:focus { outline: thin dotted; }
+/* css_main.css a:focus, a:hover { color: #343434 } + a:hover { text-decoration: none } — observed live on links coloured
+   only by element rules (ISI links, side rail); element specificity so the canon's class rules keep their live wins */
+a:where(:hover, :focus) { color: #343434; }
+a:where(:hover) { text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; top: -.5em; }
 [hidden] { display: none !important; }
@@ -130,6 +194,14 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
 @media (min-width: 768px) {
   .cta { padding: 5px 23px; }
 }
+/* styles_global.css .cta:hover / .cta.cta__white:hover — hover-diff fired on home (getting-started CTA, colour .2s),
+   how-strensiq-works (both CTAs, 500 ms) and what-is-hpp */
+.cta.cta__white { border-color: var(--white); color: var(--white); }
+.cta:hover { background-color: var(--dark-green); color: var(--white); }
+.cta.cta__white:hover { background-color: var(--white); color: var(--dark-green); }
+/* styles_core.css — the hero play disc grows on hover (observed transform 300 ms on home, how-strensiq-works,
+   request-a-starter-kit) */
+.hero-box .video-link-container:hover .video-btn { transform: scale(1.2); transform-origin: center; transition: all .3s ease; pointer-events: none; }
 
 /* chevron replacing the source's Font Awesome fa-angle-right */
 .chev::after {
@@ -151,12 +223,12 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   display: flex;
   flex-direction: column;
   width: 100%;
-  background: linear-gradient(180deg, #002b27 0%, #005a52 100%);
-  border-bottom: 1px solid var(--white);
+  /* styles_main.css header.mobile-header — every page; the green bar is home's (body.anniversary, below) */
+  background: transparent linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%) 0% 0% no-repeat padding-box;
   transition: all 200ms ease-in-out;
 }
 .mobile-header--hidden { top: -100%; }
-.mobile-header--visible { background: var(--white); box-shadow: 0 0 10px 5px rgb(52 52 52 / 10%); }
+.mobile-header.mobile-header--visible { background: none; background-color: var(--white); box-shadow: 0 0 10px 5px rgb(52 52 52 / 10%); }
 .top-nav-mobile {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -179,14 +251,18 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   padding-left: 30px;
 }
 .mobile-header .left-content, .mobile-header .right-content { display: flex; align-items: center; }
-.mobile-header .right-content { padding-right: 10px; }
+/* styles_anniversary.css (max-width: 1023px): body.anniversary header.mobile-header — home only */
+body.anniversary .mobile-header { background: linear-gradient(180deg, #002b27 0%, #005a52 100%); border-bottom: 1px solid var(--white); }
+body.anniversary .mobile-header .right-content { padding-right: 10px; }
 .mobile-header__toggle { display: block; }
 .mobile-header__toggle .icon-bar { display: block; width: 25px; height: 2px; margin: 5px 0; background-color: var(--white); transition: all .3s ease; }
 .mobile-header--visible .icon-bar { background-color: var(--dark-green); }
 .mobile-header__toggle[aria-expanded="true"] .icon-bar:nth-child(1) { position: relative; top: 6px; transform: rotate(45deg); }
 .mobile-header__toggle[aria-expanded="true"] .icon-bar:nth-child(2) { display: none; }
 .mobile-header__toggle[aria-expanded="true"] .icon-bar:nth-child(3) { position: relative; top: -1px; transform: rotate(-40deg); }
-.mobile-header__logo { display: block; max-width: 102px; }
+/* the viewBox-only SVG gets no width inside the shrink-to-fit flex <a> (0 × 0); live renders 102 × 60
+   (width="167" capped by max-width 102px, core.css img height auto) */
+.mobile-header__logo { display: block; width: 102px; max-width: 102px; height: auto; }
 .mobile-header__logo.green { display: none; }
 .mobile-header--visible .mobile-header__logo.white { display: none; }
 .mobile-header--visible .mobile-header__logo.green { display: block; }
@@ -282,9 +358,12 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   .topmenu .hcp-site a { font-weight: 700; }
   .navrow { display: flex; align-items: center; justify-content: flex-end; }
   .nav { display: inline-flex; font-family: var(--font-body); font-size: 18px; line-height: 22px; }
-  .nav > li { position: relative; margin-right: 40px; }
+  /* css/main.css .navbar-collapse .nav li { line-height: 65px } with an INLINE label: 18px strut + 14px label in one
+     65px line box → the live row is 67px */
+  .nav > li { position: relative; margin-right: 40px; line-height: 65px; }
   .nav > li > a {
-    display: inline-block;
+    display: inline;
+    white-space: nowrap;
     color: var(--white);
     font-family: var(--font-body);
     font-size: 14px;
@@ -296,11 +375,12 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   .subnav {
     position: absolute;
     top: 67px;
-    left: -7px;
+    right: 0;
     z-index: 10;
     display: flex;
     flex-direction: column;
-    width: 315px;
+    width: 100%;
+    min-width: 315px;
     padding: 10px 30px;
     background-color: var(--white);
     border-radius: 30px 0;
@@ -314,6 +394,12 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   .hasSubNav:hover .subnav, .hasSubNav:focus-within .subnav { z-index: 5; max-height: 50vh; opacity: 1; pointer-events: auto; }
   .subnav a { position: relative; display: block; padding: 15px 0; color: var(--dark-green); font-size: 16px; line-height: 20px; opacity: 0; transform: translateX(-10px); transition: all .5s ease; }
   .hasSubNav:hover .subnav a, .hasSubNav:focus-within .subnav a { opacity: 1; transform: translateX(0); }
+  /* core.css .hasSubNav .subnav li a.active { font-weight: 700 } — the current page (live 700 vs 400 siblings) */
+  .subnav a.active { font-weight: 700; }
+  /* styles_main.css .in-flex .activeli:after (>= 992) — the current section's 2px yellow underline */
+  .nav > li.activeli::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background-color: #dfdf00; transition: all .3s ease; }
+  /* css/main.css .hcp-site .fa — cyan 16px chevron, 7px lead (live 12.7 × 16 at 1440) */
+  .topmenu .hcp-site .fa { position: relative; top: 2px; padding-left: 7px; color: var(--cyan); font-size: 16px; }
   .get-cta { display: flex; }
   .get-cta a {
     display: flex;
@@ -329,6 +415,7 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
     line-height: 22px;
     letter-spacing: 1px;
     text-transform: uppercase;
+    white-space: nowrap;
   }
   .get-cta a.events-button { margin-left: 20px; background-color: var(--yellow); color: var(--dark-green); }
   .get-cta a:hover { background: #0084b1 !important; }
@@ -345,7 +432,8 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
     z-index: 999;
     display: block;
     width: 48px;
-    height: 548px;
+    /* styles_main.css (>= 992) 36.6rem; canon.js resizeFloatingMenu sets the first .hero-box height (home 548) */
+    height: 366px;
     padding: 38px 0 42px;
     background-color: var(--cyan);
   }
@@ -371,7 +459,8 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   transition: all .25s linear;
 }
 .isi-sticky--hidden { bottom: -40vh; }
-.isi-header { position: relative; color: var(--white); font-family: "Azo Sans", "Mulish Azo", arial, sans-serif; font-size: 16px; font-weight: 600; line-height: 19px; }
+/* core.css .isi-header { position: relative; z-index: 111 } — the bar paints over the absolute .isi-scroll (top 28px) */
+.isi-header { position: relative; z-index: 111; color: var(--white); font-family: "Azo Sans", "Mulish Azo", arial, sans-serif; font-size: 16px; font-weight: 600; line-height: 19px; }
 .isi-header .l-grid {
   position: relative;
   display: flex;
@@ -408,7 +497,7 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   scrollbar-width: none;
 }
 .isi-scroll::-webkit-scrollbar { display: none; }
-.isi-scroll > .l-grid { padding: 65px 29px 40px 33.5px; color: var(--text); }
+.isi-scroll > .l-grid { position: relative; z-index: 1; padding: 65px 29px 40px 33.5px; color: var(--text); }
 .isi-inPageWrap .l-grid { max-width: 1200px; margin: 0 auto; padding: 20px 29px 0 33.5px; font-family: "Azo Sans", "Mulish Azo", arial, sans-serif; font-size: 16px; }
 .isi .isi__paragraph, .isi .isi__header, .isi li { font-family: var(--font-body); font-size: 16px; line-height: 22px; letter-spacing: .16px; }
 .isi .isi__paragraph { margin-bottom: 20px; }
@@ -446,6 +535,11 @@ sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseli
   .isi-header .l-grid { max-width: 1160px; margin: 0 auto; padding-left: 31px; }
   .isi-scroll > .l-grid { max-width: 1160px; margin: 0 auto; padding: 40px 25.6px; }
   .isi-inPageWrap .l-grid { max-width: 1160px; padding: 20px 25.6px 0; }
+}
+
+/* css_main.css (>= 1366) .isi-scroll > .l-grid { padding-right: 0 } (live tray column 40px 0 40px 25.6px) */
+@media (min-width: 1366px) {
+  .isi-scroll > .l-grid { padding-right: 0; }
 }
 
 /* ---------- footer ---------- */
@@ -603,7 +697,55 @@ html.u-lockPage, body.noscroll { overflow: hidden; }
 .floating-subnav__menu--opened { height: auto; padding-right: 10px; padding-bottom: 10px; overflow: auto; }
 .floating-subnav__menu a { display: flex; gap: 5px; align-items: center; justify-content: flex-start; width: 100%; padding: 25px 0; color: var(--dark-green); font-family: var(--font-body); font-size: 14px; font-weight: 700; letter-spacing: 1px; text-align: left; transition: all .3s ease; }
 .floating-subnav__menu a:not(:last-of-type) { border-bottom: 1px solid #eaeaea; }
+/* styles_main.css section.floating-subnav .floating-subnav__menu a.active — the in-view jump link */
+.floating-subnav .floating-subnav__menu a.active { color: #d0d023; transition: all .3s ease; }
 
 @media (min-width: 1024px) {
   .floating-subnav { display: none; }
+}
+
+/* ---------- cookie-disclaimer bar (first child of both headers on pages whose server HTML carries it — the home has
+   none); shown by canon.js until a [data-cookie] click (scripts/main.js "Cookie Code") ---------- */
+.cookie-disclaimer { display: none; width: 100%; background: #00a8e1; }
+.cookie-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px;
+  color: var(--white);
+  font-family: "Azo Sans", "Mulish Azo", arial, sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+}
+.cookie-banner .t-white { color: var(--white); }
+.cookie-banner .link { color: var(--white) !important; text-decoration: underline !important; }
+.cookie-closer { min-width: 35px; margin-left: 5px; text-align: center; }
+.cookie-closer a { color: var(--white); font-size: 25px; line-height: 32px; }
+
+/* ---------- white-header chrome variant (body.header-alt) ----------
+   On the source this is a page-level stylesheet (styles/important-safety-information.css) loaded by that page only —
+   the body class is the shared hpp-dtc-p-what-is-hpp, so no body class switches it. The canon keys it on a body class
+   (EDS: the page template → body class), authored on the pages whose source loads that sheet. Markup: logo-alt image in
+   the desktop header. */
+body.header-alt .mobile-header { border-bottom: 0; background: none; }
+body.header-alt .mobile-header .mobile-header__logo.white,
+body.header-alt .mobile-header.mobile-header--menu-opened .mobile-header__logo.green { display: none; }
+body.header-alt .mobile-header .mobile-header__logo.green,
+body.header-alt .mobile-header.mobile-header--menu-opened .mobile-header__logo.white { display: block; }
+body.header-alt .mobile-header .icon-bar { background-color: var(--dark-green); }
+body.header-alt .mobile-header.mobile-header--menu-opened .icon-bar { background-color: var(--white); }
+
+@media (min-width: 1024px) {
+  body.header-alt .site-header { background: none; background-color: var(--white); }
+  /* logo-alt at 167px shrinks to 165.64px beside the hedright row (flex shrink on live); margin-left 0 (>= 992) */
+  body.header-alt .site-header .logo { width: 165.64px; margin-left: 0; }
+  body.header-alt .site-header .logo img { width: 100%; }
+  body.header-alt .topmenu li a, body.header-alt .site-header .nav > li > a { color: var(--dark-green); }
+  /* the green row wraps "LIFE WITH STRENSIQ" onto a second 67px row (header 225px with the cookie bar) */
+  body.header-alt .site-header .navrow { justify-content: space-around; }
+  body.header-alt .site-header .navbar-collapse { flex: 0 1 auto; min-width: 0; text-align: right; }
+  body.header-alt .site-header .nav { flex-wrap: wrap; }
+  body.header-alt .site-header .nav > li { height: 67px; }
+  body.header-alt .site-header .get-cta { flex: 0 0 auto; }
 }

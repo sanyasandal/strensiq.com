@@ -1,0 +1,181 @@
+{
+  "slug": "important-safety-information",
+  "type": "static",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "FullStack"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-main"
+  ],
+  "canonShas": {
+    "header": "5e699c34f027",
+    "footer": "bfe9d406fda7",
+    "css": "13b7e63e8ed4"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "asset-missing",
+      "ref": "assets/media/favicon.ico",
+      "subpath": "media/favicon.ico",
+      "_driver": true
+    }
+  ],
+  "metadata": {
+    "title": "STRENSIQ® (asfotase alfa) | INDICATION &amp; IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING",
+    "description": "Hypophosphatasia (HPP) is a rare, inherited disease that affects the bones and other parts of the body. Please see Important Safety Information and full Prescribing Information.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "STRENSIQ® (asfotase alfa) | INDICATION &amp; IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING",
+    "description": "Hypophosphatasia (HPP) is a rare, inherited disease that affects the bones and other parts of the body. Please see Important Safety Information and full Prescribing Information.",
+    "url": "https://strensiq.com/important-safety-information"
+  },
+  "migratedAt": "2026-12-07T14:41:36Z",
+  "designMdSha": "064111f2a640",
+  "designJsonSha": "c63eb4c292a6",
+  "sourceCurrentSha": "0923de8ef026",
+  "sourceProposedSha": "e0e478285191",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 16,
+  "missingAssets": [
+    {
+      "ref": "assets/media/favicon.ico",
+      "subpath": "media/favicon.ico"
+    }
+  ],
+  "brokenInternalLinks": [
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sign-up",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/events.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/what-is-strensiq/how-strensiq-helps",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/tips-for-using-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/hpp-star",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/what-is-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/what-is-strensiq/how-strensiq-helps",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/resources",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/tips-for-using-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/hpp-star",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sign-up.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sign-up",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/getting-started-on-strensiq/peer-connects",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/life-with-strensiq/how-to-use-strensiq",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/events",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "important-safety-information/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "important-safety-information/_meta.json",
+  "driverVersion": "1"
+}

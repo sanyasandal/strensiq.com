@@ -1,0 +1,518 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T14:43:22.378Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-07T14:43:22.378Z",
+  "pages": [
+    {
+      "slug": "404",
+      "path": "/404",
+      "title": "STRENSIQ® (asfotase alfa) | About the Disease",
+      "templateId": "404",
+      "source": {
+        "migratedHtml": "stardust/migrated/404/index.html",
+        "metaJson": "stardust/migrated/404/_meta.json",
+        "sourceHash": "sha256:dc27ebb819b0e99a13f55846395f4d805fca46f2c5f2f0132a22fd248348dba7",
+        "sourceUrl": "https://strensiq.com/404"
+      },
+      "blocks": [
+        "404"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "events",
+      "path": "/events",
+      "title": "STRENSIQ® (asfotase alfa) | Events on HPP and STRENSIQ",
+      "templateId": "getting-started-on-strensiq-strensiq-videos",
+      "representative": "getting-started-on-strensiq-strensiq-videos",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7e692b812b9d49f69005916baf21c24d14f52ac7db92611d6baf58c8c3d0c8de",
+        "currentStatePath": "stardust/current/pages/events.json",
+        "sourceUrl": "https://strensiq.com/events"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "getting-started-on-strensiq",
+      "path": "/getting-started-on-strensiq",
+      "title": "getting-started-on-strensiq",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6410fba86ca575a938071eadaa31b4ee95ca13bf920c3c01411ca4f719beea60",
+        "currentStatePath": "stardust/current/pages/getting-started-on-strensiq.json",
+        "sourceUrl": "https://strensiq.com/getting-started-on-strensiq"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "getting-started-on-strensiq-peer-connects",
+      "path": "/getting-started-on-strensiq/peer-connects",
+      "title": "STRENSIQ® (asfotase alfa) | Peer Connects",
+      "templateId": "getting-started-on-strensiq-request-a-starter-kit",
+      "representative": "getting-started-on-strensiq-request-a-starter-kit",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:311237f1be97439695189a59c7d0cc88d2d3e95e18b30506e47980111a787122",
+        "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-peer-connects.json",
+        "sourceUrl": "https://strensiq.com/getting-started-on-strensiq/peer-connects"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "getting-started-on-strensiq-request-a-starter-kit",
+      "path": "/getting-started-on-strensiq/request-a-starter-kit",
+      "title": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
+      "templateId": "getting-started-on-strensiq-request-a-starter-kit",
+      "source": {
+        "migratedHtml": "stardust/migrated/getting-started-on-strensiq/request-a-starter-kit/index.html",
+        "metaJson": "stardust/migrated/getting-started-on-strensiq/request-a-starter-kit/_meta.json",
+        "sourceHash": "sha256:32d389061b30d8276a4b0663e0974919ba745d02ab757d5b41d96cde1a6e7b4a",
+        "sourceUrl": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "getting-started-on-strensiq-resources",
+      "path": "/getting-started-on-strensiq/resources",
+      "title": "STRENSIQ® (asfotase alfa) | Resources",
+      "templateId": "getting-started-on-strensiq-strensiq-videos",
+      "representative": "getting-started-on-strensiq-strensiq-videos",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5a488058b35e566c54cfb18d27e50c518d76b8fcb52cf3fdef8d9e92d3b649b3",
+        "currentStatePath": "stardust/current/pages/getting-started-on-strensiq-resources.json",
+        "sourceUrl": "https://strensiq.com/getting-started-on-strensiq/resources"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "getting-started-on-strensiq-strensiq-videos",
+      "path": "/getting-started-on-strensiq/strensiq-videos",
+      "title": "STRENSIQ® (asfotase alfa) | STRENSIQ Videos",
+      "templateId": "getting-started-on-strensiq-strensiq-videos",
+      "source": {
+        "migratedHtml": "stardust/migrated/getting-started-on-strensiq/strensiq-videos/index.html",
+        "metaJson": "stardust/migrated/getting-started-on-strensiq/strensiq-videos/_meta.json",
+        "sourceHash": "sha256:8719b559e307210fbbd768913f70b6db46a11c1c0d91717082898483a152c6dd",
+        "sourceUrl": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "important-safety-information",
+      "path": "/important-safety-information",
+      "title": "STRENSIQ® (asfotase alfa) | INDICATION &amp; IMPORTANT SAFETY INFORMATION INCLUDING BOXED WARNING",
+      "templateId": "important-safety-information",
+      "source": {
+        "migratedHtml": "stardust/migrated/important-safety-information/index.html",
+        "metaJson": "stardust/migrated/important-safety-information/_meta.json",
+        "sourceHash": "sha256:c8ee42e17416ecae30d8b951754474c631180b7f21c9939ebff5ff160a4c8a62",
+        "sourceUrl": "https://strensiq.com/important-safety-information"
+      },
+      "blocks": [
+        "FullStack"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "STRENSIQ® (asfotase alfa) | Official Patient Website",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:e7c132331d0247592bb5bb96c4b6f613cca64ef397e835c2cc129b65ceabc697",
+        "sourceUrl": "https://strensiq.com/"
+      },
+      "blocks": [
+        "hero-home",
+        "lets-connect-quiz",
+        "card-carousel",
+        "sign-up-form",
+        "icon-columns",
+        "quote-band"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "life-with-strensiq",
+      "path": "/life-with-strensiq",
+      "title": "life-with-strensiq",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8f373342c38fd60109b9c416b4c3b841d0db677de2fa6e8c20150945e2b1d4f3",
+        "currentStatePath": "stardust/current/pages/life-with-strensiq.json",
+        "sourceUrl": "https://strensiq.com/life-with-strensiq"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "life-with-strensiq-faqs",
+      "path": "/life-with-strensiq/faqs",
+      "title": "STRENSIQ® (asfotase alfa) | Frequently Asked Questions",
+      "templateId": "what-is-hpp",
+      "representative": "what-is-hpp",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dfb19c2d0ad9cc44766166d2ab4d8b652b42d3f1e46842d3b7cd45e8d894c7d7",
+        "currentStatePath": "stardust/current/pages/life-with-strensiq-faqs.json",
+        "sourceUrl": "https://strensiq.com/life-with-strensiq/faqs"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "life-with-strensiq-how-to-use-strensiq",
+      "path": "/life-with-strensiq/how-to-use-strensiq",
+      "title": "STRENSIQ® (asfotase alfa) | How to Use STRENSIQ",
+      "templateId": "what-is-hpp",
+      "representative": "what-is-hpp",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0bc5df890e2fb83c8d0a8293e58f2c0a6047012189fb39bf54544b1ba5101713",
+        "currentStatePath": "stardust/current/pages/life-with-strensiq-how-to-use-strensiq.json",
+        "sourceUrl": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "life-with-strensiq-hpp-star",
+      "path": "/life-with-strensiq/hpp-star",
+      "title": "STRENSIQ® (asfotase alfa) | Request a Starter Kit",
+      "templateId": "getting-started-on-strensiq-request-a-starter-kit",
+      "representative": "getting-started-on-strensiq-request-a-starter-kit",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5c0d565a7d820824e27e2f259fd96567a8eaaaa4219cbfa5a8b09c7189dd0852",
+        "currentStatePath": "stardust/current/pages/life-with-strensiq-hpp-star.json",
+        "sourceUrl": "https://strensiq.com/life-with-strensiq/hpp-star"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "life-with-strensiq-tips-for-using-strensiq",
+      "path": "/life-with-strensiq/tips-for-using-strensiq",
+      "title": "STRENSIQ® (asfotase alfa) | Tips for Using STRENSIQ",
+      "templateId": "what-is-hpp",
+      "representative": "what-is-hpp",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:293f125626d513659064633fb62fc5d45c95adf6a5b42b42852406651517df98",
+        "currentStatePath": "stardust/current/pages/life-with-strensiq-tips-for-using-strensiq.json",
+        "sourceUrl": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "sign-up",
+      "path": "/sign-up",
+      "title": "STRENSIQ® (asfotase alfa) | Sign up for the Newsletter",
+      "templateId": "getting-started-on-strensiq-request-a-starter-kit",
+      "representative": "getting-started-on-strensiq-request-a-starter-kit",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:92f17391647c3b2f260ba74e469230292052ccb82c3720dd54d5888a5fa7bfd6",
+        "currentStatePath": "stardust/current/pages/sign-up.json",
+        "sourceUrl": "https://strensiq.com/sign-up"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "site-map",
+      "path": "/site-map",
+      "title": "Site Map | NMOSD HCP Website",
+      "templateId": "important-safety-information",
+      "representative": "important-safety-information",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f0716fdf5585dc541c2bdf32b65e2fd37bdce1c9576111c6fe8c314fd39b9ea6",
+        "currentStatePath": "stardust/current/pages/site-map.json",
+        "sourceUrl": "https://strensiq.com/site-map"
+      },
+      "blocks": [
+        "FullStack"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "what-is-hpp",
+      "path": "/what-is-hpp",
+      "title": "STRENSIQ® (asfotase alfa) | About Hypophosphatasia",
+      "templateId": "what-is-hpp",
+      "source": {
+        "migratedHtml": "stardust/migrated/what-is-hpp/index.html",
+        "metaJson": "stardust/migrated/what-is-hpp/_meta.json",
+        "sourceHash": "sha256:b3e0aacfd75446c92d064d3bd5e2e75b292871bfecc9fedba1f99dcaedb203e8",
+        "sourceUrl": "https://strensiq.com/what-is-hpp"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "what-is-strensiq",
+      "path": "/what-is-strensiq",
+      "title": "STRENSIQ® (asfotase alfa) | About the Disease",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5e16e27fb435752d381a2e24dc00aba10930651e5eb81a8f45fbaa0759fe325f",
+        "currentStatePath": "stardust/current/pages/what-is-strensiq.json",
+        "sourceUrl": "https://strensiq.com/what-is-strensiq"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "what-is-strensiq-how-strensiq-helps",
+      "path": "/what-is-strensiq/how-strensiq-helps",
+      "title": "STRENSIQ® (asfotase alfa) | How STRENSIQ Helps",
+      "templateId": "what-is-strensiq-how-strensiq-works",
+      "representative": "what-is-strensiq-how-strensiq-works",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a43559a3c19892c555ef90aa05927e3196c3dca07c7ab2ad83944292a386a0ce",
+        "currentStatePath": "stardust/current/pages/what-is-strensiq-how-strensiq-helps.json",
+        "sourceUrl": "https://strensiq.com/what-is-strensiq/how-strensiq-helps"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav",
+        "FullStack",
+        "CalloutBlock",
+        "CenteredFullStack"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "content-pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    },
+    {
+      "slug": "what-is-strensiq-how-strensiq-works",
+      "path": "/what-is-strensiq/how-strensiq-works",
+      "title": "STRENSIQ® (asfotase alfa) | How STRENSIQ Works",
+      "templateId": "what-is-strensiq-how-strensiq-works",
+      "source": {
+        "migratedHtml": "stardust/migrated/what-is-strensiq/how-strensiq-works/index.html",
+        "metaJson": "stardust/migrated/what-is-strensiq/how-strensiq-works/_meta.json",
+        "sourceHash": "sha256:90bc8f39f8fc7c21719923cc745712246883a745f051df96defa525e6cc7cf66",
+        "sourceUrl": "https://strensiq.com/what-is-strensiq/how-strensiq-works"
+      },
+      "blocks": [
+        "HeroModule",
+        "PageSubnav",
+        "FullStack",
+        "CalloutBlock",
+        "CenteredFullStack"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "pending",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": null,
+        "error": null
+      }
+    }
+  ]
+}

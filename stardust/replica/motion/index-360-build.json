@@ -91,7 +91,7 @@
       "headerCount": 2
     },
     {
-      "y": 6259,
+      "y": 6233,
       "cls": "mobile-header mobile-header--visible",
       "position": "fixed",
       "height": "133px",
@@ -102,7 +102,7 @@
       "headerCount": 2
     },
     {
-      "y": 4759,
+      "y": 4733,
       "cls": "mobile-header mobile-header--visible",
       "position": "fixed",
       "height": "133px",
@@ -250,7 +250,7 @@
       "sel": ".mobile-header__toggle",
       "frames": [
         {
-          "t": 11547,
+          "t": 11543.300000011921,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": null,
@@ -258,7 +258,7 @@
           "dots": []
         },
         {
-          "t": 11752.900000035763,
+          "t": 11748.399999976158,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": null,
@@ -266,7 +266,7 @@
           "dots": []
         },
         {
-          "t": 11958.300000011921,
+          "t": 11953.800000011921,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": null,
@@ -274,7 +274,7 @@
           "dots": []
         },
         {
-          "t": 12163.800000011921,
+          "t": 12159.199999988079,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": null,
@@ -287,7 +287,7 @@
       "sel": ".step-1 .card:nth-child(2)",
       "frames": [
         {
-          "t": 13172.300000011921,
+          "t": 13170.300000011921,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -295,7 +295,7 @@
           "dots": []
         },
         {
-          "t": 13375.400000035763,
+          "t": 13374.599999964237,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -303,7 +303,7 @@
           "dots": []
         },
         {
-          "t": 13580.600000023842,
+          "t": 13578.300000011921,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -311,7 +311,7 @@
           "dots": []
         },
         {
-          "t": 13786.300000011921,
+          "t": 13780.199999988079,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -324,7 +324,7 @@
       "sel": ".hpp-dtc-lets-connect_button.next",
       "frames": [
         {
-          "t": 14804.200000047684,
+          "t": 14793.599999964237,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -332,7 +332,7 @@
           "dots": []
         },
         {
-          "t": 15009.600000023842,
+          "t": 14996.599999964237,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -340,7 +340,7 @@
           "dots": []
         },
         {
-          "t": 15215.5,
+          "t": 15199.599999964237,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -348,7 +348,7 @@
           "dots": []
         },
         {
-          "t": 15421.5,
+          "t": 15404.399999976158,
           "trackTransform": null,
           "trackTransition": null,
           "boxScrollLeft": 0,
@@ -394,37 +394,31 @@
       {
         "prop": "background-color",
         "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
-        "y": 6259,
+        "y": 6233,
         "dur": "0.3s"
       },
       {
         "prop": "background-color",
         "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
-        "y": 6259,
+        "y": 6233,
         "dur": "0.3s"
       },
       {
         "prop": "background-color",
         "el": "header.mobile-header.mobile-header--visible > div.mobile-header__container > div.left-content > button.mobile-header__toggle > span.icon-bar",
-        "y": 6259,
+        "y": 6233,
         "dur": "0.3s"
       },
       {
         "prop": "box-shadow",
         "el": "html > body.anniversary > header.mobile-header.mobile-header--visible",
-        "y": 6259,
+        "y": 6233,
         "dur": "0.2s"
       },
       {
         "prop": "top",
         "el": "html > body.anniversary > header.mobile-header.mobile-header--visible",
-        "y": 6259,
-        "dur": "0.2s"
-      },
-      {
-        "prop": "background-color",
-        "el": "html > body.anniversary > header.mobile-header.mobile-header--visible",
-        "y": 6259,
+        "y": 6233,
         "dur": "0.2s"
       },
       {
@@ -447,12 +441,6 @@
       },
       {
         "prop": "box-shadow",
-        "el": "html > body.anniversary > header.mobile-header",
-        "y": 0,
-        "dur": "0.2s"
-      },
-      {
-        "prop": "background-color",
         "el": "html > body.anniversary > header.mobile-header",
         "y": 0,
         "dur": "0.2s"
@@ -498,6 +486,24 @@
         "el": "html > body.anniversary.noscroll > header.mobile-header.mobile-header--hidden",
         "y": 906,
         "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.next",
+        "y": 906,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "visibility",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.button.prev",
+        "y": 1638,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.page-content > section.hpp-dtc-lets-connect.container-fluid > div.container > div.hpp-dtc-lets-connect_slide-pagination > button.hpp-dtc-lets-connect_button.next",
+        "y": 1638,
+        "dur": "0.3s"
       }
     ],
     "classMutations": [
@@ -541,14 +547,14 @@
           "mobile-header--visible"
         ],
         "el": "html > body.anniversary > header.mobile-header.mobile-header--visible",
-        "y": 6259
+        "y": 6233
       },
       {
         "added": [
           "mobile-header--visible"
         ],
         "el": "html > body.anniversary > header.mobile-header.mobile-header--visible",
-        "y": 6259
+        "y": 6233
       },
       {
         "added": [
