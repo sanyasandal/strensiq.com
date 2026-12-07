@@ -186,7 +186,10 @@
     flex-direction: row-reverse;
   }
 
+  /* live img.patient_history is the flex item itself (min-width auto = its 12.8rem); the
+     wrapper must not shrink below the image, or the img's max-width: 100% collapses it */
   .how-doctor-diagnose .figure-img {
+    flex: none;
     line-height: 0;
   }
 

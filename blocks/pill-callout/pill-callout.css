@@ -7,12 +7,17 @@
   font-family: var(--font-body);
 }
 
-.pill-callout .callout-container,
-.pill-callout .callout-fill-block {
+.pill-callout .callout-container {
   width: 100%;
   max-width: 1190px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
+/* live section.hpp-dtc-callout-fill-block is not a .container: no padding of its own (the
+   86 % pill measures off the .callout-container content box) */
+.pill-callout .callout-fill-block {
+  padding: 0;
 }
 
 .pill-callout .callout-fill {
@@ -80,15 +85,13 @@
 }
 
 @media (width >= 1366px) {
-  .pill-callout .callout-container,
-  .pill-callout .callout-fill-block {
+  .pill-callout .callout-container {
     padding-right: 0;
   }
 }
 
 @media (width <= 767px) {
-  .pill-callout .callout-container,
-  .pill-callout .callout-fill-block {
+  .pill-callout .callout-container {
     padding: 0 0.9375rem;
   }
 

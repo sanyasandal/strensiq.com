@@ -236,6 +236,14 @@
 }
 
 @media (width <= 767px) {
+  /* .ps-content clips (overflow hidden): the League Gothic substitute's content area overhangs
+     the 42 px title line by ~3 px at its top edge, where Druk's does not. Raise only the clip
+     edge (prototype how-strensiq-works.css § patient-support-promo) — no box moves. */
+  .patient-support-promo .ps-content {
+    margin-top: -4px;
+    padding-top: 4px;
+  }
+
   .patient-support-promo .quote-container {
     height: 303px;
   }
