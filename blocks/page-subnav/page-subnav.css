@@ -18,7 +18,12 @@
   width: 62px;
   height: 62px;
   margin: -100px auto 10px;
-  background: url("jump-btn.svg") center / 62px 62px no-repeat;
+}
+
+.page-subnav .jumpbtn img {
+  display: block;
+  width: 62px;
+  height: 62px;
 }
 
 .page-subnav .l-grid {

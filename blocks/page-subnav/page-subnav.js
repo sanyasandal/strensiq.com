@@ -162,7 +162,14 @@ export default function decorate(block) {
   const titles = rest.filter((el) => !linkParas.includes(el));
 
   const links = wrap('pagesubnav-links');
-  if (titles.length) links.append(wrap('accordion-title', ...titles));
+  if (titles.length) {
+    // live: the title is the accordion header <button role=tab>; EW7 keeps authored text out of
+    // <button>, so the wrapper carries the role (same pattern as sign-up-form's submit)
+    const title = wrap('accordion-title', ...titles);
+    title.setAttribute('role', 'button');
+    title.setAttribute('tabindex', '0');
+    links.append(title);
+  }
   // links authored one per paragraph (no list) are kept as paragraphs
   links.append(wrap('accordion-panel', ...lists, ...linkParas));
 
@@ -170,7 +177,12 @@ export default function decorate(block) {
   const jump = document.createElement('a');
   jump.className = 'jumpbtn';
   jump.href = first ? first.getAttribute('href') : '#';
-  jump.setAttribute('aria-label', 'Jump to content');
+  const icon = document.createElement('img');
+  icon.src = `${window.hlx?.codeBasePath || ''}/blocks/page-subnav/jump-btn.svg`;
+  icon.alt = 'Jump Btn'; // verbatim live alt (a.jumpbtn > img)
+  icon.width = 62;
+  icon.height = 62;
+  jump.append(icon);
   if (first) first.classList.add('active');
 
   const stick = wrap(

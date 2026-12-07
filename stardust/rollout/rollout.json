@@ -10,11 +10,11 @@
     "da": {
       "org": "sanyasandal",
       "site": "strensiq-com",
-      "ref": "replica-migration",
+      "ref": "main",
       "note": "DA repo + AEM site are strensiq-com (the GitHub repo strensiq.com); content.da.live/sanyasandal/strensiq-com"
     },
-    "liveHost": "replica-migration--strensiq-com--sanyasandal.aem.live",
-    "previewHost": "replica-migration--strensiq-com--sanyasandal.aem.page"
+    "liveHost": "main--strensiq-com--sanyasandal.aem.live",
+    "previewHost": "main--strensiq-com--sanyasandal.aem.page"
   },
   "scope": {
     "pages": 20,

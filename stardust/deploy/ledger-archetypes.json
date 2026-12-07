@@ -1,0 +1,56 @@
+{
+  "/getting-started-on-strensiq/request-a-starter-kit": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:16.216Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/getting-started-on-strensiq/strensiq-videos": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:16.217Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/important-safety-information": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:25.633Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:25.839Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/what-is-hpp": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:34.273Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/what-is-strensiq/how-strensiq-works": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T17:55:36.928Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

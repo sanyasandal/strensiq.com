@@ -1,0 +1,53 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-07T17:56:43.640Z",
+    "note": "published-origin gate roster (C-archetype); liveUrl = main EDS origin"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://strensiq.com/",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/"
+    },
+    {
+      "slug": "what-is-hpp",
+      "url": "https://strensiq.com/what-is-hpp",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/what-is-hpp"
+    },
+    {
+      "slug": "what-is-strensiq-how-strensiq-works",
+      "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/what-is-strensiq/how-strensiq-works"
+    },
+    {
+      "slug": "getting-started-on-strensiq-strensiq-videos",
+      "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/getting-started-on-strensiq/strensiq-videos"
+    },
+    {
+      "slug": "getting-started-on-strensiq-request-a-starter-kit",
+      "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/getting-started-on-strensiq/request-a-starter-kit"
+    },
+    {
+      "slug": "important-safety-information",
+      "url": "https://strensiq.com/important-safety-information",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/important-safety-information"
+    },
+    {
+      "slug": "404",
+      "url": "https://strensiq.com/404",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/404"
+    }
+  ]
+}

@@ -1,42 +1,47 @@
 {
   "/footer": {
-    "status": "preview-fail",
+    "status": "live",
     "attempts": 1,
-    "ts": "2026-12-07T17:49:52.894Z",
+    "ts": "2026-12-07T17:54:34.494Z",
     "put": 200,
-    "preview": 404,
-    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
   },
   "/fragments/exit-modal": {
-    "status": "preview-fail",
+    "status": "live",
     "attempts": 1,
-    "ts": "2026-12-07T17:49:52.895Z",
-    "put": 200,
-    "preview": 404,
-    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+    "ts": "2026-12-07T17:54:34.494Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
   },
   "/fragments/isi": {
-    "status": "preview-fail",
+    "status": "live",
     "attempts": 1,
-    "ts": "2026-12-07T17:49:57.284Z",
+    "ts": "2026-12-07T17:54:43.591Z",
     "put": 201,
-    "preview": 404,
-    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
   },
   "/nav-isi": {
-    "status": "preview-fail",
+    "status": "live",
     "attempts": 1,
-    "ts": "2026-12-07T17:49:58.358Z",
+    "ts": "2026-12-07T17:54:45.456Z",
     "put": 201,
-    "preview": 404,
-    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
   },
   "/nav": {
-    "status": "preview-fail",
+    "status": "live",
     "attempts": 1,
-    "ts": "2026-12-07T17:50:01.285Z",
-    "put": 201,
-    "preview": 404,
-    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+    "ts": "2026-12-07T17:54:51.996Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
   }
 }

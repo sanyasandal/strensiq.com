@@ -561,6 +561,11 @@ export const CONSENT_CANDIDATES = [
   '.iubenda-cs-accept-btn',
   '.cmplz-accept',
   '.cky-btn-accept',
+  // replica INSTRUMENT FIX (strensiq.com run, 2026-12-07 — flag for upstreaming): Cookie Reports
+  // (policy.cookiereports.com) renders its accept control as <a class="wscrOk">Accept All</a>,
+  // which no candidate matched, so gate-all (no --consent flag) captured every live 360 page with
+  // the Privacy Preferences panel + white wash open — 27–42 % false pixel diffs.
+  'a.wscrOk',
   'button:has-text("Accept all")',
   'button:has-text("Accept All")',
   // an unlisted manager's "Allow all": the label must START the button text
