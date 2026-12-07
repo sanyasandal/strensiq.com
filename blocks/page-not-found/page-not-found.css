@@ -1,0 +1,105 @@
+/*
+ * page-not-found — live /404 `section.pushdown[data-module=404]` (prototype 404.css; values from
+ * styles_core.css / styles_global.css and the live computed styles at 1440 / 360).
+ * The grid column FLOATS on the source, so the section's height excludes it and the ISI that
+ * follows (a flex BFC) clears it — reproduced as-is.
+ */
+
+/* .pushdown { padding-top: 140px } — clears the overlay chrome */
+.page-not-found {
+  padding-top: 140px;
+}
+
+/* .u-py-5 (0 below 768: .u-py-0--sm) */
+.page-not-found .pushdown-inner {
+  padding: calc(5 * 1rem + 0.25vw) 0;
+}
+
+/* .l-col.l-col-12.t-center.mb-5 */
+.page-not-found .pushdown-col {
+  position: relative;
+  float: left;
+  width: 100%;
+  min-height: 1px;
+  margin-bottom: 3rem;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* h1.t-display3.t-accent */
+.page-not-found .headline h1 {
+  margin: 0;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: calc(18px + 2 * ((100vw - 320px) / 880));
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 2.25px;
+}
+
+/* p.u-my-3 */
+.page-not-found .body p {
+  margin: calc(3 * 1rem + 0.25vw) 0;
+  font-family: var(--font-body);
+  font-size: calc(16px + 2 * ((100vw - 320px) / 880));
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.page-not-found .actions p {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+/* a.btn — the cyan outline button (not the site's dark-green .cta) */
+.page-not-found .actions a:any-link {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  height: auto;
+  min-height: 42px;
+  padding: 10px 20px;
+  border: 1px solid var(--cyan);
+  border-radius: 0;
+  background: transparent;
+  color: var(--cyan);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease-out;
+}
+
+.page-not-found .actions a:any-link:hover {
+  background-color: var(--dark-green);
+  color: var(--white);
+}
+
+@media (width < 768px) {
+  .page-not-found .pushdown-inner {
+    padding: 0;
+  }
+
+  .page-not-found .pushdown-col {
+    padding: 0 10px;
+  }
+}
+
+@media (width >= 1200px) {
+  .page-not-found .headline h1 {
+    font-size: 20px;
+  }
+
+  .page-not-found .body p {
+    font-size: 18px;
+  }
+}

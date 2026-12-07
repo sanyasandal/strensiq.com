@@ -1,0 +1,133 @@
+/*
+ * icon-columns — base layout + the home `getting-started` look (live hpp-dtc-getting-started,
+ * values from the gated prototype stardust/prototypes/index.css). Other variants
+ * (symptoms, conditions) are styled by their template cluster.
+ */
+.icon-columns {
+  padding: 0 15px;
+  font-family: var(--font-body);
+}
+
+.icon-columns .icon-columns-content {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.icon-columns .content-holder {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  padding: 50px 0;
+}
+
+.icon-columns .content-holder-child {
+  position: relative;
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.icon-columns .image-holder {
+  text-align: center;
+}
+
+.icon-columns .title :is(h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.icon-columns .description p {
+  margin: 0;
+}
+
+.icon-columns .button-holder {
+  text-align: center;
+}
+
+/* ---------- getting-started (home "HPP Support" 2-up) ---------- */
+.icon-columns.getting-started .content-holder-child + .content-holder-child {
+  margin-top: 35px;
+}
+
+.icon-columns.getting-started .image-holder img {
+  width: 160px;
+  height: 194px;
+  padding: 17px 0;
+}
+
+.icon-columns.getting-started .title {
+  margin: 15px 0;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 30px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.icon-columns.getting-started .description {
+  width: 95%;
+  margin: 0 auto 30px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+  text-align: center;
+}
+
+.icon-columns.getting-started .description br {
+  display: none;
+}
+
+/* canon merge: the CTA colour eases in .2s (styles_core .link) */
+.icon-columns.getting-started .button-holder a.button {
+  transition: color 0.2s ease-out;
+}
+
+@media (width >= 576px) {
+  .icon-columns .content-holder-child {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .icon-columns.getting-started .content-holder-child + .content-holder-child {
+    margin-top: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .icon-columns .icon-columns-content {
+    padding: 0 0 0 15px;
+  }
+
+  .icon-columns.getting-started .content-holder {
+    padding: 100px 0;
+  }
+
+  .icon-columns.getting-started .image-holder img {
+    width: 184px;
+    height: 218px;
+  }
+
+  .icon-columns.getting-started .title {
+    font-size: 28px;
+    line-height: 28px;
+    letter-spacing: 0.56px;
+  }
+
+  .icon-columns.getting-started .description {
+    width: auto;
+    margin: 0 0 30px;
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  .icon-columns.getting-started .description br {
+    display: inline;
+  }
+}

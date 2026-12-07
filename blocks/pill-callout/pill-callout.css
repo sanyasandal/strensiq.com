@@ -1,0 +1,113 @@
+/* pill-callout — live .hpp-dtc-callout-fill (what-is-hpp symptoms panel), values from the gated
+   prototype (what-is-hpp.css § icon columns: callout rules, cascade resolved). Live → block:
+   .hpp-dtc-icons-panel__content.container → .callout-container, .container →
+   .callout-fill-block, img.hpp-dtc-callout-fill_logo → .callout-fill-logo (wrapper),
+   p.hpp-dtc-callout-fill_description → .callout-fill-description (wrapper). */
+.pill-callout {
+  font-family: var(--font-body);
+}
+
+.pill-callout .callout-container,
+.pill-callout .callout-fill-block {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.pill-callout .callout-fill {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 86%;
+  margin: 5rem auto 0;
+  padding: 2.2rem 4rem;
+  border-radius: 3.6rem;
+  background: var(--dark-green);
+  color: var(--white);
+  text-align: left;
+}
+
+.pill-callout .callout-fill-logo {
+  flex: none;
+  max-width: 7.5rem;
+  margin-right: auto;
+  margin-bottom: 1.1rem;
+  line-height: 0;
+}
+
+.pill-callout .callout-fill-logo img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}
+
+.pill-callout .callout-fill-description {
+  margin: 0;
+  padding-left: 3rem;
+  text-align: left;
+}
+
+.pill-callout .callout-fill-description p {
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 2.6rem;
+  letter-spacing: 0.01em;
+}
+
+@media (width >= 768px) {
+  .pill-callout .callout-fill {
+    flex-direction: row;
+  }
+
+  .pill-callout .callout-fill-logo {
+    max-width: 8.5rem;
+    margin-bottom: 0;
+  }
+
+  .pill-callout .callout-fill-description p {
+    font-size: 1.8rem;
+  }
+}
+
+@media (width >= 992px) {
+  .pill-callout .callout-fill {
+    max-width: 95.8rem;
+  }
+}
+
+@media (width >= 1366px) {
+  .pill-callout .callout-container,
+  .pill-callout .callout-fill-block {
+    padding-right: 0;
+  }
+}
+
+@media (width <= 767px) {
+  .pill-callout .callout-container,
+  .pill-callout .callout-fill-block {
+    padding: 0 0.9375rem;
+  }
+
+  .pill-callout .callout-fill {
+    flex-wrap: wrap;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .pill-callout .callout-fill-logo {
+    max-width: 8.5rem;
+    margin-right: 0;
+  }
+
+  .pill-callout .callout-fill-description {
+    padding: 3rem 0 0;
+    text-align: center;
+  }
+
+  .pill-callout .callout-fill-description p {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,154 @@
+/*
+ * static template — /important-safety-information (archetype) and /site-map.
+ * Loaded by scripts.js from page metadata `template: static` (body.static). Chrome variants
+ * (theme header-alt: white header, footer padding/logo cap, page link colour; nav /nav-isi:
+ * cookie bar) are foundation; this file carries the page body only.
+ *
+ * The ISI page body is default content in three styled sections (section-metadata `style`):
+ *   isi-lead       — <h1> boxed-warning title, lead <p>, 2-column rounded <ul>
+ *   isi-details    — side-effect <p>/<ul> run
+ *   isi-indication — INDICATION <p>, Prescribing Information <p>
+ * Source: section[data-fullwidth] > div (padding-top 140) > .l-grid (1200 cap; gutters 30 / 60 /
+ * 20) > .l-col-12 > .isi-body > .isi-block ×2 (prototype important-safety-information.css). The
+ * source's standalone <br> lines (one 22 px body line between blocks, one list line after each
+ * .isi-graph <ul>) are modelled as margins/padding — whitespace never survives authoring.
+ * Selectors stay wrapper-descendant (EW2/EW10): section style class → element type.
+ */
+
+body.static main .section:is(.isi-lead, .isi-details, .isi-indication) .default-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  color: var(--text);
+}
+
+/* .isi-page__inner padding-top 140 + .isi-header [data-module] margin-top calc(6rem + .25vw) */
+body.static main .section.isi-lead {
+  padding-top: calc(140px + 6rem + 0.25vw);
+  padding-bottom: 14px;
+}
+
+body.static main .section.isi-indication {
+  padding-top: 42px;
+  padding-bottom: 6rem;
+}
+
+/* .isi-header h2 (Druk 700, fluid 41 → 45 px); the header box's right inset narrows the line */
+body.static main .section.isi-lead h1 {
+  margin: 0 10px 40px 0;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: calc(41px + 4 * ((100vw - 320px) / 880));
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+body.static main .section:is(.isi-lead, .isi-details, .isi-indication) p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: calc(16px + 2 * ((100vw - 320px) / 880));
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+body.static main .section:is(.isi-lead, .isi-details, .isi-indication) strong {
+  font-weight: 700;
+}
+
+/* consecutive paragraphs: the source's <br> line (body 14 px / 22 px) between them */
+body.static main .section:is(.isi-details, .isi-indication) p + p {
+  margin-top: 22px;
+}
+
+/* .isi__list--rounded: inline style columns 2, circle bullets, padding-left 60 */
+body.static main .section.isi-lead ul {
+  margin: 22px 0 0;
+  padding: 0 0 0 60px;
+  columns: 2;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 22px;
+  list-style: circle;
+}
+
+body.static main .section.isi-lead li {
+  display: list-item;
+}
+
+/* .isi-graph: custom bullet; the trailing <br> inside the source list = one list line */
+body.static main .section.isi-details ul {
+  margin: 0;
+  padding: 0 0 24px 20px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  list-style: none;
+}
+
+body.static main .section.isi-details li {
+  position: relative;
+  padding: 0 0 0 15px;
+}
+
+body.static main .section.isi-details li::before {
+  content: "\2022";
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 16px;
+}
+
+/* Experience Workspace edit mode: the foundation CTA repaint matches every p > strong > a; the
+   Prescribing Information link sits inside a bold sentence and is not a CTA (foundation
+   request filed) — keep it an inline link while editing */
+body.static main .section.isi-indication .prosemirror-editor a:any-link {
+  display: inline;
+  height: auto;
+  padding: 0;
+  border: 0;
+  color: var(--link-blue);
+  font: inherit;
+  letter-spacing: normal;
+  text-decoration: underline;
+  text-transform: none;
+}
+
+@media (width >= 768px) {
+  body.static main .section:is(.isi-lead, .isi-details, .isi-indication) .default-content-wrapper {
+    padding: 0 60px;
+  }
+
+  body.static main .section.isi-lead h1 {
+    margin-right: 60px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.static main .section:is(.isi-lead, .isi-details, .isi-indication) .default-content-wrapper {
+    padding: 0 20px;
+  }
+
+  body.static main .section.isi-lead h1 {
+    margin-right: 20px;
+  }
+
+  body.static main .section.isi-details ul {
+    padding-bottom: 27px;
+    font-size: 18px;
+  }
+
+  body.static main .section.isi-indication {
+    padding-top: 37px;
+  }
+}
+
+@media (width >= 1200px) {
+  body.static main .section.isi-lead h1 {
+    font-size: 45px;
+  }
+
+  body.static main .section:is(.isi-lead, .isi-details, .isi-indication) p {
+    font-size: 18px;
+  }
+}

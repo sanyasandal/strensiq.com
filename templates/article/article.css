@@ -1,0 +1,611 @@
+/* stylelint-disable no-descending-specificity -- each rule group targets one disjoint section
+   style (.hpp-alp / .icon-panel / .diagnose / .specialists); no two groups match one element */
+
+/* article template — section styles for the default-content sections of the article pages
+   (what-is-hpp + the life-with-strensiq siblings). Loaded by scripts.js from page metadata
+   `template: article`. Values from the gated prototype (stardust/prototypes/what-is-hpp.css),
+   cascade resolved per width. Section styles (section-metadata `style`):
+     hpp-alp     — "HPP AND ALP": the live .container > .col-lg-11 frame for the copy + IQ callout
+     icon-panel  — the live .hpp-dtc-icons-panel frame around an icon-columns block and its head
+                   (+ `symptoms` = the grey ground, `conditions` = the conditions head)
+     diagnose    — "How a doctor may diagnose HPP": the head above the how-doctor-diagnose block
+     specialists — "Specialists who can help": the head above the specialist-help block
+   Selectors reach authored prose by descendant/attribute only (EW10); `.button-wrapper` is the
+   runtime's CTA paragraph class. */
+
+/* ---------- shared section-head type (live .h2.mainTitle / .body.mainDescription) ---------- */
+body.article main .section:is(.hpp-alp, .icon-panel, .diagnose, .specialists)
+  .default-content-wrapper h2 {
+  margin: 0 0 0.5rem;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 42px;
+  letter-spacing: 1.22px;
+  text-transform: uppercase;
+}
+
+body.article main .section:is(.icon-panel, .diagnose, .specialists) .default-content-wrapper p {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+}
+
+@media (width <= 767px) {
+  body.article main .section:is(.icon-panel, .diagnose, .specialists) .default-content-wrapper p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
+
+/* ---------- hpp-alp (live .hpp-dtc-hpp-alp: container-fluid > .container > .col-lg-11) ---------- */
+body.article main .section.hpp-alp {
+  padding: 0 15px;
+}
+
+/* the wrapper = .container (15 px) + .col-lg-11 (15 px, 91.67 % of the container from 992) */
+body.article main .section.hpp-alp :is(.default-content-wrapper, .iq-callout-wrapper) {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+body.article main .section.hpp-alp .default-content-wrapper {
+  padding-top: 3rem;
+}
+
+body.article main .section.hpp-alp .default-content-wrapper p {
+  margin: 0;
+  padding-top: 3rem;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+  text-align: left;
+}
+
+/* live p.hpp-alp-p: the bold prompt keeps the base p size/line-height */
+body.article main .section.hpp-alp .default-content-wrapper p:has(> strong:only-child) {
+  padding-top: 16px;
+  font-size: calc(15.2727px + 0.2273vw);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0.18px;
+}
+
+body.article main .section.hpp-alp .default-content-wrapper p.button-wrapper {
+  padding-top: 3rem;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+body.article main .section.hpp-alp .default-content-wrapper a.button:any-link {
+  width: max-content;
+  height: auto;
+  min-height: 42px;
+  padding: 0.5rem 2.3rem;
+  letter-spacing: 0.1em;
+}
+
+@media (width >= 992px) {
+  body.article main .section.hpp-alp :is(.default-content-wrapper, .iq-callout-wrapper) {
+    padding-right: calc(min(1190px, 100%) * 0.0833 + 27.5px);
+  }
+}
+
+@media (width >= 1200px) {
+  body.article main .section.hpp-alp .default-content-wrapper p:has(> strong:only-child) {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1366px) {
+  body.article main .section.hpp-alp :is(.default-content-wrapper, .iq-callout-wrapper) {
+    padding-right: calc(min(1190px, 100%) * 0.0833 + 13.75px);
+  }
+}
+
+@media (width <= 767px) {
+  body.article main .section.hpp-alp .default-content-wrapper {
+    padding-left: 15px;
+  }
+
+  body.article main .section.hpp-alp .default-content-wrapper p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  body.article main .section.hpp-alp .default-content-wrapper p:has(> strong:only-child) {
+    font-size: calc(15.2727px + 0.2273vw);
+    line-height: 1.65;
+  }
+
+  body.article main .section.hpp-alp .default-content-wrapper p.button-wrapper {
+    text-align: center;
+  }
+
+  body.article main .section.hpp-alp .default-content-wrapper a.button:any-link {
+    padding: 0.5rem 2rem;
+    font-size: 15px;
+  }
+}
+
+/* ---------- icon-panel (live .hpp-dtc-icons-panel-wrapper > .hpp-dtc-icons-panel > __content) */
+body.article main .section.icon-panel {
+  margin-top: 6rem;
+  padding: 10rem 15px;
+  text-align: center;
+}
+
+body.article main .section.icon-panel.symptoms {
+  background-color: #f8f8f8;
+}
+
+body.article main .section.icon-panel > div {
+  max-width: 1190px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body.article main .section.icon-panel .default-content-wrapper {
+  margin-bottom: 8rem;
+}
+
+body.article main .section.icon-panel .default-content-wrapper h2 {
+  padding: 0 18rem;
+}
+
+body.article main .section.icon-panel.conditions .default-content-wrapper {
+  margin-bottom: 0;
+}
+
+body.article main .section.icon-panel.conditions .default-content-wrapper h2 {
+  padding: 0 1.5rem;
+}
+
+body.article main .section.icon-panel .default-content-wrapper p {
+  margin: 4rem 0 0.5rem;
+  padding: 0 15rem;
+  text-align: center;
+}
+
+/* live br.d-none.d-lg-block in the conditions intro */
+body.article main .section.icon-panel .default-content-wrapper br {
+  display: none;
+}
+
+@media (width >= 992px) {
+  body.article main .section.icon-panel .default-content-wrapper p {
+    margin-bottom: 3rem;
+    padding: 0;
+  }
+
+  body.article main .section.icon-panel .default-content-wrapper br {
+    display: inline;
+  }
+}
+
+@media (width <= 767px) {
+  body.article main .section.icon-panel {
+    padding: 0 15px;
+  }
+
+  body.article main .section.icon-panel > div {
+    padding: 0 0.9375rem;
+  }
+
+  body.article main .section.icon-panel .default-content-wrapper {
+    margin-bottom: 0;
+  }
+
+  body.article main .section.icon-panel .default-content-wrapper h2 {
+    padding: 0;
+    text-align: center;
+  }
+
+  body.article main .section.icon-panel .default-content-wrapper p {
+    margin-top: 3rem;
+    padding: 0 4rem;
+  }
+}
+
+/* ---------- diagnose (live .hpp-dtc-how-doctor-diagnose > __content.container.p-md-0) ---------- */
+body.article main .section.diagnose {
+  margin: 13rem 0;
+  padding: 0 15px;
+  text-align: center;
+}
+
+body.article main .section.diagnose > div {
+  max-width: 1190px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0;
+}
+
+body.article main .section.diagnose .default-content-wrapper h2 {
+  margin-bottom: 4.5rem;
+}
+
+body.article main .section.diagnose .default-content-wrapper p {
+  margin: 0 0 6rem;
+  padding: 0 13rem;
+}
+
+@media (width <= 767px) {
+  body.article main .section.diagnose {
+    margin: 5.5rem 0;
+  }
+
+  body.article main .section.diagnose .default-content-wrapper {
+    margin: 0 16px;
+  }
+
+  /* substitute-face guard from the prototype: League Gothic's content box sits ~3 px above
+     the 42 px line, so the live 9rem clip edge is raised by 4 px (no glyph moves) */
+  body.article main .section.diagnose .default-content-wrapper h2 {
+    height: calc(9rem + 4px);
+    margin-top: -4px;
+    margin-bottom: 3.5rem;
+    padding-top: 4px;
+    overflow: hidden;
+  }
+
+  body.article main .section.diagnose .default-content-wrapper p {
+    padding: 0;
+  }
+}
+
+/* ---------- specialists (live .hpp-dtc-specialist-help > __content > .container) ---------- */
+body.article main .section.specialists {
+  margin-top: 30px;
+  padding: 0 0 10rem;
+  text-align: center;
+}
+
+body.article main .section.specialists > div {
+  max-width: 1190px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0 15px;
+}
+
+body.article main .section.specialists .default-content-wrapper {
+  margin-bottom: 8rem;
+}
+
+body.article main .section.specialists .default-content-wrapper h2 {
+  padding: 0 18rem;
+}
+
+body.article main .section.specialists .default-content-wrapper p {
+  margin: 4rem 0;
+  padding: 0 15rem;
+  text-align: center;
+}
+
+@media (width >= 992px) {
+  body.article main .section.specialists .default-content-wrapper p {
+    margin-bottom: 3rem;
+    padding: 0;
+  }
+}
+
+@media (width >= 1366px) {
+  body.article main .section.specialists > div {
+    padding-right: 0;
+  }
+}
+
+@media (width <= 767px) {
+  body.article main .section.specialists {
+    padding-bottom: 5.4rem;
+  }
+
+  body.article main .section.specialists .default-content-wrapper {
+    margin-bottom: 0;
+    padding: 0 10px;
+  }
+
+  body.article main .section.specialists .default-content-wrapper h2 {
+    padding: 0;
+    text-align: center;
+  }
+
+  body.article main .section.specialists .default-content-wrapper p {
+    margin-top: 3rem;
+    padding: 0 4rem;
+  }
+}
+
+/* ---------- icon-columns symptoms / conditions (blocks/icon-columns ships the base + the home
+   look; the article variants are this template's — live .hpp-dtc-icons-panel .content-holder
+   > .secondary-content > .row > (.col-md-4 image, .col-md-8 content)) ---------- */
+body.article .icon-columns:is(.symptoms, .conditions) {
+  padding: 0;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .icon-columns-content {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .content-holder {
+  margin: 0 -15px;
+  padding: 0;
+  text-align: center;
+}
+
+body.article .icon-columns.conditions .content-holder {
+  padding: 0 3rem;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .content-holder-child {
+  display: flex;
+  flex: 0 0 100%;
+  flex-wrap: wrap;
+  max-width: 100%;
+  padding: 0;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) :is(.image-holder, .content) {
+  position: relative;
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .image-holder {
+  text-align: center;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .image-holder img {
+  height: auto;
+  margin: 0 50px 3.4rem 0;
+  padding: 17px 0;
+  vertical-align: top;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .title {
+  margin-bottom: 0.5rem;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .description {
+  margin-top: 3rem;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 4rem;
+  letter-spacing: 0.1px;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .description ul {
+  margin: 0;
+  padding: 0 3rem 0 0;
+  font-family: var(--font-body);
+  font-size: 1.8rem;
+  line-height: 2.6rem;
+  letter-spacing: 0.01em;
+  list-style: none;
+  text-align: left;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .description li {
+  margin-bottom: 3.5rem;
+}
+
+body.article .icon-columns:is(.symptoms, .conditions) .description li::before {
+  content: "\2022";
+  display: inline-block;
+  width: 2rem;
+  margin: auto auto auto -2rem;
+  padding: 0 1rem;
+  color: var(--lime);
+}
+
+@media (width >= 576px) {
+  body.article .icon-columns:is(.symptoms, .conditions) .content-holder-child {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media (width >= 768px) {
+  body.article .icon-columns:is(.symptoms, .conditions) .image-holder {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .content {
+    flex: 0 0 66.6667%;
+    max-width: 66.6667%;
+  }
+}
+
+@media (width >= 992px) {
+  body.article .icon-columns.conditions .content-holder {
+    padding: 0;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .content-holder-child {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) :is(.image-holder, .content) {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .image-holder img {
+    max-width: 164px;
+    margin-right: 0;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .title {
+    font-size: 2.2rem;
+    line-height: 2.2rem;
+    letter-spacing: 0.044rem;
+  }
+
+  body.article .icon-columns.conditions .description {
+    margin-bottom: 5rem;
+  }
+}
+
+@media (width <= 767px) {
+  body.article .icon-columns:is(.symptoms, .conditions) .content-holder-child {
+    max-width: 90%;
+    margin: 4rem auto 1rem;
+    padding: 0 0 5rem;
+    border-bottom: 1px solid rgb(150 150 150 / 50%);
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .content-holder-child:last-child {
+    border-bottom: none;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) :is(.image-holder, .content) {
+    padding: 0;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .image-holder img {
+    width: 16.4rem;
+    margin: 0 0 3.4rem;
+    padding: 0;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .title {
+    margin-bottom: 2rem;
+    line-height: 2.6rem;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .description {
+    margin-bottom: 0;
+    font-size: 16px;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .description ul {
+    padding: 0 1rem 0 2rem;
+  }
+
+  body.article .icon-columns:is(.symptoms, .conditions) .description li:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* ---------- quote-band article (blocks/quote-band ships the home look; live
+   .hpp-dtc-life-with.what-is-hpp-quote, the page's !important quote-mark offsets resolved) ---------- */
+body.article .quote-band.article .quote-band-content {
+  align-items: stretch;
+  padding: 6rem 0 5rem;
+}
+
+body.article .quote-band.article :is(.image-holder, .content) {
+  padding: 0 15px;
+}
+
+body.article .quote-band.article .content {
+  position: relative;
+  margin: auto;
+}
+
+body.article .quote-band.article .title {
+  margin: 0 0 2rem;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.035em;
+}
+
+body.article .quote-band.article .description {
+  position: static;
+}
+
+body.article .quote-band.article .description::before {
+  top: 16rem;
+  left: 1rem;
+  font-size: 20rem;
+}
+
+/* the quote's line break shows from 992 (live br.d-lg-block); the title's below 768 only */
+body.article .quote-band.article .description br {
+  display: none;
+}
+
+@media (width <= 375px) {
+  body.article .quote-band.article .description {
+    margin-bottom: 1.8rem;
+    padding: 0 0 0 7rem;
+  }
+
+  body.article .quote-band.article .description::before {
+    font-size: 18rem;
+  }
+}
+
+@media (width <= 767px) {
+  body.article .quote-band.article .quote-band-content {
+    padding-bottom: 0;
+  }
+
+  body.article .quote-band.article .image-holder img {
+    width: 25rem;
+    margin: 0 0 3rem;
+    padding: 0;
+  }
+
+  body.article .quote-band.article .content {
+    margin: auto auto auto 0;
+    padding-right: 0;
+  }
+}
+
+@media (width >= 768px) {
+  body.article .quote-band.article .title {
+    margin-bottom: 3.5rem;
+    font-size: 45px;
+  }
+
+  body.article .quote-band.article .title br {
+    display: none;
+  }
+
+  body.article .quote-band.article .description {
+    margin-bottom: 2rem;
+  }
+
+  body.article .quote-band.article .description::before {
+    top: 15rem;
+    left: -6rem;
+  }
+}
+
+@media (width >= 992px) {
+  body.article .quote-band.article .description br {
+    display: inline;
+  }
+
+  body.article .quote-band.article .description::before {
+    top: 12.4rem;
+  }
+}
+
+@media (width >= 1200px) {
+  body.article .quote-band.article .description::before {
+    top: 12rem;
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "file": "stardust/prototypes/assets/media/11th_Anniversary_Hero_graphics.png",
+    "name": "11th_Anniversary_Hero_graphics.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/11th_Anniversary_Hero_graphics-mobile.png",
+    "name": "11th_Anniversary_Hero_graphics-mobile.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/icon-question.svg",
+    "name": "icon-question.svg"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/icon-magnifying.svg",
+    "name": "icon-magnifying.svg"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/icon-medical.svg",
+    "name": "icon-medical.svg"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/becky.png",
+    "name": "becky.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/sharon.png",
+    "name": "sharon.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/dave-sharon.png",
+    "name": "dave-sharon.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/becky-juliana.png",
+    "name": "becky-juliana.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/resource.png",
+    "name": "resource.png"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/getting-started.svg",
+    "name": "getting-started.svg"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/life-with-strensiq.svg",
+    "name": "life-with-strensiq.svg"
+  },
+  {
+    "file": "stardust/prototypes/assets/media/life-with.png",
+    "name": "life-with.png"
+  }
+]

@@ -1,0 +1,149 @@
+/* cta-band — live .hpp-dtc-looking-for-resources, values from the gated prototype
+   (what-is-hpp.css § cta band). Live → block: __content.container → .cta-content, .row →
+   .cta-row, .l-ten.green-bar-section → .green-bar-section, h2.title → .title (wrapper),
+   p.description → .description (wrapper), a.cta.cta__white → the authored secondary button. */
+.cta-band {
+  padding: 0 15px;
+  background-color: var(--dark-green);
+  font-family: var(--font-body);
+}
+
+.cta-band .cta-content {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 8rem;
+}
+
+.cta-band .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.cta-band .green-bar-section {
+  position: relative;
+  left: 8.3333%;
+  width: 83.3333%;
+  min-height: 1px;
+  padding: 0 20px;
+}
+
+.cta-band .title {
+  margin-bottom: 2.5rem;
+  color: var(--custom-yellow);
+  font-family: var(--font-display);
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.cta-band .title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.cta-band .description {
+  width: 84%;
+  margin-bottom: 4.5rem;
+  color: var(--white);
+  text-align: left;
+}
+
+.cta-band .description p {
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+}
+
+/* live br.d-none.d-lg-block (first) and br.d-none.d-lg-block.d-xl-none (second) */
+.cta-band .description br {
+  display: none;
+}
+
+.cta-band .button-holder p {
+  margin: 0;
+}
+
+.cta-band .button-holder a.button:any-link {
+  width: max-content;
+  height: auto;
+  min-height: 42px;
+  padding: 0.5rem 2.3rem;
+  letter-spacing: 0.1em;
+  overflow-wrap: anywhere;
+}
+
+@media (width >= 992px) {
+  .cta-band .description br {
+    display: inline;
+  }
+}
+
+@media (width >= 1200px) {
+  .cta-band .description br:nth-of-type(2) {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .cta-band .green-bar-section {
+    padding: 0;
+    text-align: left;
+  }
+
+  .cta-band .description {
+    padding: 0;
+    text-align: left;
+  }
+}
+
+@media (width <= 1023px) {
+  .cta-band .green-bar-section {
+    left: 0;
+    width: 100%;
+  }
+}
+
+@media (width <= 767px) {
+  .cta-band .cta-content {
+    padding: 6rem 1rem;
+    text-align: center;
+  }
+
+  .cta-band .green-bar-section {
+    padding: 0 10px;
+  }
+
+  .cta-band .title {
+    margin-bottom: 2rem;
+    padding: 0 2rem;
+  }
+
+  .cta-band .description {
+    width: 100%;
+    margin: 3rem 0;
+    padding: 0 2rem;
+    text-align: center;
+  }
+
+  .cta-band .description p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .cta-band .button-holder a.button:any-link {
+    max-width: 70%;
+    height: auto;
+    font-size: 1.4rem;
+  }
+}

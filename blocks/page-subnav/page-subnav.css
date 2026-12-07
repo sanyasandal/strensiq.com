@@ -1,0 +1,279 @@
+/* page-subnav — the live PageSubnav, values from the gated prototype
+   (stardust/prototypes/what-is-hpp.css § page sub-nav). Live → block: .pagesubnav → .page-subnav,
+   .pagesubnavstickpoint → .pagesubnav-stickpoint, .pagesubnavcntr → .pagesubnav-cntr,
+   .pagesubnavlinks → .pagesubnav-links, span.accordion__title > button → .accordion-title (the
+   authored <p> inherits), .accordion__panel > a → .accordion-panel ul a (li are display:contents,
+   so the anchors lay out exactly as the live panel's). */
+.page-subnav {
+  position: relative;
+  z-index: 100;
+  min-height: 112px;
+  margin-top: 0;
+  margin-bottom: 60px;
+  font-family: var(--font-body);
+}
+
+.page-subnav .jumpbtn {
+  display: block;
+  width: 62px;
+  height: 62px;
+  margin: -100px auto 10px;
+  background: url("jump-btn.svg") center / 62px 62px no-repeat;
+}
+
+.page-subnav .l-grid {
+  width: 100%;
+  min-width: 320px;
+  max-width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.page-subnav .l-grid::before,
+.page-subnav .l-grid::after,
+.page-subnav .l-row::before,
+.page-subnav .l-row::after {
+  content: " ";
+  display: table;
+}
+
+.page-subnav .l-grid::after,
+.page-subnav .l-row::after {
+  clear: both;
+}
+
+.page-subnav .l-row {
+  position: relative;
+  margin-right: -20px;
+  margin-left: -20px;
+}
+
+.page-subnav .l-col {
+  position: relative;
+  z-index: 1;
+  float: left;
+  width: 100%;
+  min-height: 1px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.page-subnav .pagesubnav-cntr {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.page-subnav .pagesubnav-links {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.page-subnav .accordion-title {
+  position: relative;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.page-subnav .accordion-title :is(p, h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.page-subnav .accordion-panel {
+  display: flex;
+}
+
+.page-subnav .accordion-panel :is(ul, ol) {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-subnav .accordion-panel li {
+  display: contents;
+}
+
+.page-subnav .accordion-panel a:any-link {
+  position: relative;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: left;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.page-subnav .accordion-panel p {
+  margin: 0;
+}
+
+.page-subnav .pagesubnav-stickpoint.scrolled {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: var(--white);
+}
+
+@media (width >= 992px) {
+  .page-subnav .pagesubnav-stickpoint {
+    background-color: var(--white);
+  }
+
+  .page-subnav .pagesubnav-stickpoint .l-grid {
+    padding-left: 15px;
+  }
+}
+
+@media (width >= 1200px) {
+  .page-subnav .pagesubnav-stickpoint .l-grid {
+    padding-left: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  .page-subnav {
+    min-height: auto;
+  }
+
+  .page-subnav .pagesubnav-stickpoint {
+    min-height: 65px;
+  }
+
+  .page-subnav .pagesubnav-stickpoint.pagesubnav-hidden {
+    display: none;
+  }
+
+  .page-subnav .accordion-title {
+    display: flex;
+    align-items: center;
+    margin-right: 46px;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .page-subnav .accordion-panel a:any-link {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .page-subnav .accordion-panel a:any-link::after {
+    content: "|";
+    padding: 0 25px;
+    color: var(--dark-green);
+  }
+
+  .page-subnav .accordion-panel li:last-child a:any-link::after {
+    content: none;
+  }
+
+  .page-subnav .accordion-panel a:any-link:hover,
+  .page-subnav .accordion-panel a.active:any-link {
+    color: #d0d023;
+    transition: 0.3s;
+  }
+
+  .page-subnav .pagesubnav-stickpoint.scrolled .pagesubnav-cntr {
+    border-bottom: none;
+  }
+}
+
+@media (width <= 1023px) {
+  .page-subnav .l-grid {
+    padding-right: 60px;
+    padding-left: 60px;
+  }
+
+  .page-subnav .jumpbtn {
+    margin-top: -100px;
+    margin-bottom: 30px;
+  }
+
+  .page-subnav .accordion-panel,
+  .page-subnav .accordion-panel :is(ul, ol) {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .page-subnav .pagesubnav-cntr {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    padding: 5px 0;
+    border-bottom: 0;
+    background: none;
+  }
+
+  .page-subnav .accordion-title {
+    display: none;
+  }
+
+  .page-subnav .pagesubnav-links {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+  }
+
+  .page-subnav .pagesubnav-links::before {
+    content: "Jump to";
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    color: #000;
+    font-family: var(--font-a750);
+    font-size: 18px;
+    font-weight: 900;
+    text-align: left;
+  }
+
+  .page-subnav .accordion-panel a:any-link {
+    display: block;
+    width: 100%;
+    padding: 25px 0;
+    border-bottom: 1px solid #eaeaea;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .page-subnav .pagesubnav-stickpoint.scrolled {
+    box-shadow: 0 0 5px 5px rgb(52 52 52 / 15%);
+  }
+}
+
+@media (width <= 767px) {
+  .page-subnav .l-grid {
+    padding-right: 30px;
+    padding-left: 30px;
+  }
+
+  .page-subnav .l-row {
+    margin-right: -10px;
+    margin-left: -10px;
+  }
+
+  .page-subnav .l-col {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}

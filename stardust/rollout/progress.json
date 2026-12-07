@@ -15,6 +15,79 @@
       "startedAt": "2026-12-07T14:45:38.057Z",
       "endedAt": "2026-12-07T15:21:57.632Z",
       "verdict": "C0: foundation code live on branch (lint clean, local chrome probe 46/46, block library 26 units); chrome docs authored, DA PUT + published shell gate pending DA token"
+    },
+    "home": {
+      "status": "converted",
+      "kind": "archetype",
+      "templates": [
+        "index"
+      ],
+      "pages": 1,
+      "blocks": 4,
+      "gates": {},
+      "startedAt": "2026-12-07T15:22:58.342Z",
+      "endedAt": null,
+      "verdict": "home: blocks 4 (hero-home, lets-connect, icon-columns, quote-band), content 1 (content/index.html → /), roundtrip ✓ (117/143 editable, 26 row-key exempt), qa-gate ✓ (C0-expected header h=0), lint ✓, media 13, requests 1 — PUT pending DA token"
+    },
+    "article": {
+      "status": "converted",
+      "kind": "archetype",
+      "templates": [
+        "what-is-hpp"
+      ],
+      "pages": 1,
+      "blocks": 11,
+      "gates": {},
+      "startedAt": "2026-12-07T15:22:58.342Z",
+      "endedAt": null,
+      "verdict": "article: blocks 11 (hero-split, page-subnav, skeleton-hotspots, video-promo-band, patient-support-promo, cta-band, pill-callout, faq, do-dont, how-doctor-diagnose, specialist-help) + templates/article, content 1, roundtrip ✓ (EW 78/78), qa-gate ✓, lint ✓, media 24, requests 0 — PUT pending DA token"
+    },
+    "static-404": {
+      "status": "converted",
+      "kind": "archetype",
+      "templates": [
+        "important-safety-information",
+        "404"
+      ],
+      "pages": 2,
+      "blocks": 1,
+      "gates": {},
+      "startedAt": "2026-12-07T15:22:58.342Z",
+      "endedAt": null,
+      "verdict": "static-404: blocks 1 (page-not-found), content 1 + 404.html (code), roundtrip ✓, qa-gate ✓ (C0-expected fails only), lint ✓, media 0, requests 1 — PUT pending DA token"
+    },
+    "program": {
+      "status": "pending",
+      "kind": "archetype",
+      "templates": [],
+      "pages": 1,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": null,
+      "endedAt": null,
+      "verdict": null
+    },
+    "listing": {
+      "status": "pending",
+      "kind": "archetype",
+      "templates": [],
+      "pages": 1,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": null,
+      "endedAt": null,
+      "verdict": null
+    },
+    "form": {
+      "status": "pending",
+      "kind": "archetype",
+      "templates": [],
+      "pages": 1,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": null,
+      "endedAt": null,
+      "verdict": null
     }
   }
 }

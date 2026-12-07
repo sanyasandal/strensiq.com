@@ -296,3 +296,41 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
   exit modal both copies + ignore-popup new tab, header-alt + cookie bar + margin, 404 tray); qa-gate 11 ok / 2
   expected fails (header block h=0 = overlay chrome; cap probe on a content-less page sees only the ISI 1160 cap).
 - Stopped before any DA PUT / preview (DA_TOKEN not yet issued).
+
+## static-404 cluster — ISI page as default content + static template CSS, 404.html with page-not-found block (2026-12-07)
+- `content/important-safety-information.html`: 3 default-content sections (`isi-lead` / `isi-details` /
+  `isi-indication` section styles), regulatory copy verbatim, metadata Title (source title verbatim) ·
+  Description · `template: static` · `theme: header-alt` · `nav: /nav-isi` · `isi: off`. The source h2 title is
+  authored as the page h1 (one-h1 rule; same look). `templates/static/static.css` models the source `<br>` lines
+  as margins. Harness geometry is identical to the prototype at 1440, and at 360 after the cookie-bar offset.
+- `404.html` (code bus): `page-not-found` block (template-slotted), source title verbatim, CSP matches head.html,
+  stock Go-back script and inline styles removed, ISI tray parked by C0. HOMEPAGE `/Strensiq-Home` → `/`
+  (live alias; redirect row suggested). Harness geometry is identical at 1440 (docH 2318).
+- Gates (local, structural): lint clean; davids-model / delivery-lint / localize-links `--check` 0;
+  EW probe 13/13 (ISI), roundtrip 3/3 (404); qa-gate fails only on the C0-expected header h=0 / ISI cap.
+  1 foundation request: the EW edit-mode CTA repaint matches inline `strong > a`. Media 0. Stopped before PUT.
+
+## home cluster (7-blocks + 9-content) — hero-home, lets-connect, icon-columns, quote-band + content/index.html, stopped before PUT (2026-12-07)
+- 4 blocks (owner index): `hero-home` (template-slotted; lede + video line moved between desktop/mobile slots,
+  artwork as an authored `.hero-bg` layer, Wistia caption → player dialog), `lets-connect` (keyed interactive
+  rows; quiz state machine ported over authored nodes; recommendation copy from the source JS authored as 10
+  option rows + 3 `multi` rows; hidden results section folded in; form submission-blocked with client
+  validation), `icon-columns` (getting-started look; symptoms/conditions left to the article template),
+  `quote-band` (home default; `article` variant left to its template).
+- `content/index.html`: metadata Title/Description + `template: home`, `theme: anniversary`; source heading
+  outline kept (quiz h1, hero h2); ASCII-only after sanitise. 13 editorial images → `stardust/deploy/media-home.json`.
+- Local structural gates: roundtrip --ew exit 0 (117/143 editable, 26 exempt row keys), edit-mode drift 0,
+  qa-gate 27/1 (header overlay h=0), box parity 1440/768/360 exact, quiz drive 6 paths 0 pageerror, lint clean.
+- Request filed: DESIGN.json containerMaxWidth (static shell cap) fails qa-gate's cap row on full-bleed templates.
+
+## article cluster — what-is-hpp converted, 11 blocks + article template, local gates green (2026-12-07)
+- Blocks: hero-split + page-subnav first (authoring note in stardust/eds-conversion-log-article.md), then
+  skeleton-hotspots, video-promo-band (Wistia popover, same media id), patient-support-promo, cta-band, pill-callout,
+  faq + do-dont (from the sibling captures + live computed styles), and two new repeat-group blocks named after the
+  live classes: how-doctor-diagnose, specialist-help. templates/article/article.css: section styles hpp-alp /
+  icon-panel / diagnose / specialists + the article looks of home's icon-columns and quote-band.
+- content/what-is-hpp.html (template article, section ids via section-metadata `id`); media manifest
+  stardust/deploy/media-article.json (24 files, scope article; skeleton.svg minified under the 40 KB limit).
+- restoreAtDelivery: sub-nav in-view active state machine (100 ms throttle, mirrors the floating sub-nav), ISI tray
+  (C0), Wistia popover on click (overlay, 1280x720, close/Esc). Roundtrip 0 🔴 whole page, EW 78/78; qa-gate only the
+  known header h=0; lint clean; freeze unchanged. Pending: program's iq-callout block for #hppandalp.

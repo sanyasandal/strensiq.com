@@ -1,0 +1,502 @@
+/* patient-support-promo — live .hpp-dtc-m-hpp-patient-support, values from the gated prototype
+   (what-is-hpp.css § patient support promo, cascade resolved: the section's !important padding
+   wins over every media padding). Live → block: __content.container → .ps-content,
+   .row.px-4.flex-column-reverse → .ps-row, __content_img_container → .ps-img-container,
+   __content_container → .ps-content-container, .col-lg-5 → .ps-col-text, .col-lg-7 →
+   .ps-col-quote, h2.mainTitle → .ps-title (wrapper), a.cta → the authored primary button. */
+.patient-support-promo {
+  padding: 5.8rem 0 0;
+  background: rgb(236 248 254);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.patient-support-promo img {
+  height: auto;
+  vertical-align: top;
+}
+
+.patient-support-promo a[href^="tel"] {
+  border: none;
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+.patient-support-promo .ps-content {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+  overflow: hidden;
+}
+
+.patient-support-promo .ps-row {
+  display: flex;
+  flex-flow: column-reverse wrap;
+  margin: 0 -15px;
+  padding: 0 1.5rem;
+}
+
+.patient-support-promo .ps-img-container {
+  display: flex;
+  width: 100%;
+}
+
+.patient-support-promo .ps-img-container img {
+  width: 100%;
+  max-width: 340px;
+  margin-top: 1rem;
+  margin-inline: auto;
+  transform: initial;
+}
+
+.patient-support-promo .ps-col-text,
+.patient-support-promo .ps-col-quote {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 15px;
+  text-align: center;
+}
+
+.patient-support-promo .ps-title {
+  margin-bottom: 1.3rem;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 1.22px;
+  text-align: center;
+}
+
+.patient-support-promo .ps-title :is(h1, h2, h3) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.patient-support-promo .ps-body p {
+  margin: 0 0 3rem;
+  font-family: var(--font-body);
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+}
+
+.patient-support-promo .ps-actions p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.patient-support-promo .ps-actions a.button:any-link {
+  width: 100%;
+  height: auto;
+  min-height: 42px;
+  margin-bottom: 4.4rem;
+  padding: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+}
+
+.patient-support-promo .logos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 30rem;
+  margin: 0 auto;
+}
+
+.patient-support-promo .logos-alt {
+  display: none;
+  justify-content: flex-end;
+}
+
+.patient-support-promo .logos .division {
+  flex-shrink: 0;
+  width: 0.0625rem;
+  height: 6.3rem;
+  margin: 0 0.5rem;
+  background-color: #526592;
+}
+
+.patient-support-promo .logos .logo {
+  width: 100%;
+  min-width: 0;
+  line-height: 0;
+}
+
+.patient-support-promo .logos .logo img {
+  width: 100%;
+}
+
+.patient-support-promo .logos .logo-1 {
+  max-width: 16rem;
+}
+
+.patient-support-promo .logos .logo-2 {
+  max-width: 11.6rem;
+}
+
+.patient-support-promo .quote-container {
+  position: relative;
+  margin-top: 6rem;
+}
+
+.patient-support-promo .quote-box,
+.patient-support-promo .quote-box-shadow {
+  position: relative;
+  padding: 2.7rem 3.6rem 2.2rem 4rem;
+  border: 0.5rem solid #17487c;
+  border-radius: 1.5rem;
+  background-color: var(--white);
+}
+
+.patient-support-promo .quote-box {
+  z-index: 1;
+  padding: 3.2rem 2.8rem 3.1rem 3.6rem;
+  border-color: #005850;
+  font-weight: 700;
+}
+
+.patient-support-promo .quote-box-shadow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #17487c;
+  transform: skew(3deg, -5deg);
+}
+
+.patient-support-promo .arrow {
+  position: absolute;
+  bottom: -5rem;
+  left: 4.8rem;
+  border-right: 3.8rem solid transparent;
+  border-left: 0 solid transparent;
+}
+
+.patient-support-promo .arrow::after {
+  content: "";
+  position: absolute;
+  bottom: 1.5rem;
+  left: 0.5rem;
+  width: 0;
+  height: 0;
+  border-top: 4.8rem solid var(--white);
+  border-right: 3.8rem solid transparent;
+  border-left: 0 solid transparent;
+}
+
+.patient-support-promo .quote-box .arrow {
+  border-top: 4.8rem solid #005850;
+}
+
+.patient-support-promo .quote-box-shadow .arrow {
+  bottom: -4rem;
+  border-top: 4.8rem solid #17487c;
+}
+
+.patient-support-promo .quote-box-shadow .arrow::after {
+  border-top-color: var(--dark-green);
+}
+
+.patient-support-promo .quote-box p {
+  max-width: none;
+  margin: 0 0 0.1rem;
+  padding: 0;
+  color: var(--dark-green);
+  font-family: var(--font-cubano);
+  font-size: 16.5px;
+  font-weight: 400;
+  line-height: 145.9%;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.patient-support-promo .quote-box .manager p {
+  margin-bottom: 0;
+  color: var(--lime);
+  font-size: 1.7rem;
+  line-height: 2.4rem;
+  text-align: right;
+}
+
+@media (width <= 640px) {
+  .patient-support-promo .ps-actions a.button:any-link {
+    font-size: 14px;
+  }
+}
+
+@media (width <= 767px) {
+  .patient-support-promo .quote-container {
+    height: 303px;
+  }
+
+  .patient-support-promo .quote-container .quote-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+}
+
+@media (width >= 325px) and (width <= 424px) {
+  .patient-support-promo .quote-container .quote-box p {
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (width >= 768px) {
+  .patient-support-promo .ps-content {
+    position: relative;
+    overflow: visible;
+  }
+
+  .patient-support-promo .ps-img-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: auto;
+  }
+
+  .patient-support-promo .ps-img-container img {
+    width: auto;
+    max-height: 30.3rem;
+    transform: none;
+  }
+
+  .patient-support-promo .ps-content-container {
+    padding-bottom: 6rem;
+  }
+
+  .patient-support-promo .ps-title {
+    margin-bottom: 2.5rem;
+  }
+
+  .patient-support-promo .ps-actions a.button:any-link {
+    max-width: 36.3rem;
+    font-size: 1.6rem;
+  }
+
+  .patient-support-promo .ps-body p {
+    margin-bottom: 2.4rem;
+    padding: 0 7rem;
+    font-size: 1.8rem;
+    line-height: 3rem;
+  }
+
+  .patient-support-promo .logos {
+    max-width: 100%;
+    margin-top: 8.6rem;
+    padding: 0 0.5rem;
+  }
+
+  .patient-support-promo .logos-main {
+    display: none;
+  }
+
+  .patient-support-promo .logos-alt {
+    display: flex;
+  }
+
+  .patient-support-promo .logos .division {
+    height: 7.3rem;
+    margin: 0 1rem 0 1.6rem;
+  }
+
+  .patient-support-promo .logos .logo-1 {
+    max-width: 19.1rem;
+  }
+
+  .patient-support-promo .logos .logo-2 {
+    max-width: 13.9rem;
+  }
+
+  .patient-support-promo .quote-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+  }
+
+  .patient-support-promo .quote-box,
+  .patient-support-promo .quote-box-shadow {
+    max-width: 40.9rem;
+    margin-right: 0.7rem;
+    padding: 3.6rem 3.8rem 4.6rem 3.6rem;
+  }
+
+  .patient-support-promo .quote-box {
+    padding: 3.2rem 2.8rem 3.1rem 3.6rem;
+  }
+
+  .patient-support-promo .quote-box p {
+    max-width: 95%;
+    margin-bottom: 1.4rem;
+  }
+
+  .patient-support-promo .quote-box .manager p {
+    max-width: 100%;
+    margin-bottom: 0;
+    font-size: 1.9rem;
+  }
+
+  .patient-support-promo .quote-box-shadow {
+    right: 0;
+    left: auto;
+  }
+}
+
+@media (width >= 992px) {
+  .patient-support-promo .ps-img-container {
+    left: -2%;
+    width: auto;
+  }
+
+  .patient-support-promo .ps-img-container img {
+    width: auto;
+    max-width: 410px;
+    max-height: 30.4rem;
+    transform: none;
+  }
+
+  .patient-support-promo .ps-content-container {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  .patient-support-promo .ps-col-text {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+    text-align: left;
+  }
+
+  .patient-support-promo .ps-col-quote {
+    flex: 0 0 58.3333%;
+    max-width: 58.3333%;
+  }
+
+  .patient-support-promo .ps-title {
+    margin-top: 11.1rem;
+    margin-bottom: 2.2rem;
+    text-align: left;
+  }
+
+  .patient-support-promo .ps-body p {
+    margin-bottom: 1.4rem;
+    padding: 0;
+    text-align: left;
+  }
+
+  .patient-support-promo .logos {
+    margin-top: 3.2rem;
+    padding-right: 6.6rem;
+    padding-left: 0;
+  }
+
+  .patient-support-promo .logos-main {
+    display: flex;
+  }
+
+  .patient-support-promo .logos-alt {
+    display: none;
+  }
+
+  .patient-support-promo .logos .division {
+    margin: 0 0.8rem 0 1rem;
+  }
+
+  .patient-support-promo .logos .logo-1 {
+    width: 19.1rem;
+  }
+
+  .patient-support-promo .logos .logo-2 {
+    width: 13.9rem;
+  }
+
+  .patient-support-promo .quote-box,
+  .patient-support-promo .quote-box-shadow {
+    max-width: 32rem;
+    margin-right: 0.2rem;
+    padding-top: 3.3rem;
+    padding-bottom: 4rem;
+  }
+
+  .patient-support-promo .quote-box {
+    padding: 2.8rem 3.2rem 3.1rem 2.8rem;
+  }
+
+  .patient-support-promo .quote-box p {
+    max-width: 100%;
+    margin-bottom: 0.3rem;
+    line-height: 150%;
+    letter-spacing: 0.9px;
+  }
+
+  .patient-support-promo .quote-box .manager p {
+    max-width: 100%;
+    margin-bottom: 0;
+    font-size: 15.7px;
+  }
+}
+
+@media (width >= 1200px) {
+  .patient-support-promo .ps-img-container {
+    left: -15%;
+  }
+
+  .patient-support-promo .ps-img-container img {
+    max-height: 38.4rem;
+  }
+
+  .patient-support-promo .quote-box,
+  .patient-support-promo .quote-box-shadow {
+    margin-right: 3.2rem;
+  }
+}
+
+@media (width >= 1300px) {
+  .patient-support-promo .ps-img-container {
+    left: -12%;
+  }
+
+  .patient-support-promo .ps-img-container img {
+    max-width: 551px;
+    max-height: 469px;
+  }
+
+  .patient-support-promo .quote-box p {
+    margin-bottom: 1.8rem;
+  }
+
+  .patient-support-promo .quote-box .manager p {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1366px) {
+  .patient-support-promo .ps-content {
+    padding-right: 0;
+  }
+
+  .patient-support-promo .quote-container {
+    margin-top: 74px;
+  }
+}
+
+@media (width >= 1400px) {
+  .patient-support-promo .ps-img-container {
+    left: -16%;
+  }
+
+  .patient-support-promo .ps-img-container img {
+    max-width: 629px;
+  }
+}

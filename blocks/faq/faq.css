@@ -1,0 +1,162 @@
+/* faq — live section.hpp-dtc-faqs-textContent (/life-with-strensiq/faqs), values from the live
+   computed styles at 1440 / 360 (styles_main.css / styles_faqs.css / css_tablet.css rules).
+   Live → block: .l-grid#idQuestions → .faq-grid, .row → .faq-row, .col-12 → .faq-container,
+   _group → .faq-group, _title h2 → .faq-question (wrapper), _description p → .faq-answer p,
+   hr._separator → hr.faq-separator (generated). */
+.faq {
+  color: var(--text);
+  font-family: var(--font-azo);
+}
+
+.faq .faq-grid {
+  width: 100%;
+  min-width: 320px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.faq .faq-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.faq .faq-container {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.faq .faq-group {
+  margin: 8rem 12rem;
+}
+
+.faq .faq-group:first-child {
+  margin-top: 10rem;
+}
+
+.faq .faq-question {
+  margin-bottom: 0.5rem;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  font-weight: 400;
+  line-height: 4.2rem;
+  letter-spacing: 0.1575px;
+}
+
+.faq .faq-question :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.faq .faq-answer p {
+  margin: 2rem auto 5rem;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 3rem;
+  letter-spacing: 0.0018rem;
+}
+
+.faq .faq-answer ul {
+  margin: 2rem 0 5rem;
+  padding-left: 2rem;
+  font-family: var(--font-body);
+  font-size: 1.8rem;
+  line-height: 3rem;
+  list-style: disc;
+}
+
+.faq .faq-answer a:any-link {
+  color: var(--cyan);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease-out;
+}
+
+.faq .faq-separator {
+  margin: 10px 0;
+  border-top: 0.002rem solid #969696;
+  opacity: 0.5;
+}
+
+@media (width >= 768px) and (width <= 991px) {
+  .faq .faq-group {
+    margin: 5rem 0;
+  }
+}
+
+@media (width <= 1023px) {
+  .faq .faq-grid {
+    padding: 0 60px;
+  }
+
+  .faq .faq-group:first-child {
+    margin-top: 1rem;
+  }
+}
+
+@media (width <= 767px) {
+  .faq .faq-grid {
+    margin-top: 40px;
+    padding: 0 30px;
+  }
+
+  .faq .faq-group {
+    margin: 5rem 2rem;
+  }
+
+  .faq .faq-group:first-child {
+    margin-top: 1rem;
+  }
+
+  .faq .faq-answer p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
+
+/* the video popover (appended inside the block, position fixed over the page) */
+.faq .wistia-popover {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 50%);
+}
+
+.faq .wistia-popover-frame {
+  position: relative;
+  width: min(1280px, calc(100vw - 40px), calc((100vh - 40px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+
+.faq .wistia-popover-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.faq .wistia-popover-close {
+  position: absolute;
+  top: 0;
+  right: -26px;
+  color: var(--white);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.faq .wistia-popover-close::before {
+  content: "\00d7";
+}

@@ -1,0 +1,150 @@
+/* do-dont — live #howtostorestrensiq two-up (tips-for-using-strensiq), values from the live
+   computed styles at 1440 / 360. Live → block: .l-row.u-mt-3 → .dd-row, .l-col.l-col-5
+   .l-col-push-1 → .dd-col, picture > img.img-mbl-scale → .dd-head, .d-flex → .dd-item,
+   img.storeimg → .dd-icon (wrapper), .textcntr → .dd-text. */
+.do-dont {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  color: var(--text);
+  font-family: var(--font-azo);
+}
+
+.do-dont img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}
+
+.do-dont .dd-row {
+  position: relative;
+  margin: calc(3rem + 0.25vw) -20px 0;
+}
+
+.do-dont .dd-row::before,
+.do-dont .dd-row::after {
+  content: " ";
+  display: table;
+}
+
+.do-dont .dd-row::after {
+  clear: both;
+}
+
+.do-dont .dd-col {
+  position: relative;
+  left: 8.3333%;
+  float: left;
+  width: 41.6667%;
+  min-height: 1px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.do-dont .dd-head {
+  line-height: 0;
+}
+
+.do-dont .dd-head img {
+  display: block;
+  width: 100%;
+}
+
+.do-dont .dd-col-2 .dd-head img {
+  margin-top: -4px;
+}
+
+.do-dont .dd-item {
+  display: flex;
+  min-height: 120px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.do-dont .dd-item-2 {
+  align-items: center;
+  margin-top: 10px;
+}
+
+.do-dont .dd-icon {
+  flex: none;
+  margin-right: 25px;
+  line-height: 0;
+}
+
+.do-dont .dd-item .dd-icon img {
+  width: 100px;
+  max-width: 100px;
+}
+
+.do-dont .dd-text p {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-azo);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  text-align: left;
+}
+
+@media (width <= 1023px) {
+  .do-dont {
+    padding: 0 60px;
+  }
+
+  .do-dont .dd-col {
+    left: 0;
+    width: 100%;
+  }
+
+  .do-dont .dd-col + .dd-col {
+    margin-top: 30px;
+  }
+
+  .do-dont .dd-col-2 .dd-head img {
+    margin-top: 0;
+  }
+}
+
+@media (width <= 767px) {
+  .do-dont {
+    padding: 0 30px;
+  }
+
+  .do-dont .dd-row {
+    margin-right: -10px;
+    margin-left: -10px;
+  }
+
+  .do-dont .dd-col {
+    padding: 0 10px;
+  }
+
+  .do-dont .dd-head {
+    line-height: inherit;
+  }
+
+  .do-dont .dd-head img {
+    padding: 0 50px;
+    transform: scale(1.5);
+  }
+
+  .do-dont .dd-item {
+    min-height: 0;
+    margin-top: 50px;
+  }
+
+  .do-dont .dd-item-1 {
+    margin-top: 30px;
+  }
+
+  .do-dont .dd-item .dd-icon img {
+    width: 50px;
+    max-width: 50px;
+  }
+
+  .do-dont .dd-text p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,120 @@
+/* specialist-help — live .hpp-dtc-specialist-help .two-cols-hpp rows, values from the gated
+   prototype (what-is-hpp.css § specialists). Live → block: .row.px-5.px-lg-0.two-cols-hpp →
+   .two-cols-hpp (.two-cols-next = the second row's pt-3), .col-lg-6.hpp-flex → .hpp-flex,
+   img.hpp-image → .hpp-image (wrapper), .content.pl-5 → .content, h2.hpp-spl-heading → the
+   authored h3, p.hpp-spl-p → .content p. */
+.specialist-help {
+  color: var(--text);
+  font-family: var(--font-body);
+  text-align: center;
+}
+
+.specialist-help .two-cols-hpp {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  padding: 0 3rem;
+}
+
+.specialist-help .two-cols-next {
+  padding-top: 1rem;
+}
+
+.specialist-help .hpp-flex {
+  position: relative;
+  display: flex;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.specialist-help .hpp-image {
+  flex: none;
+  width: 100px;
+  line-height: 0;
+}
+
+.specialist-help .hpp-image img {
+  width: 100px;
+  height: auto;
+  vertical-align: top;
+}
+
+.specialist-help .content {
+  padding-left: 3rem;
+}
+
+.specialist-help .content :is(h2, h3, h4) {
+  margin: 0;
+  color: #005d55;
+  font: 400 30px / 22px var(--font-display);
+  letter-spacing: 0.44px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.specialist-help .content p {
+  max-width: 250px;
+  margin: 0;
+  padding-top: 5px;
+  font-family: var(--font-azo);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  text-align: left;
+}
+
+@media (width >= 992px) {
+  .specialist-help .two-cols-hpp {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .specialist-help .hpp-flex {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media (width <= 767px) {
+  .specialist-help .hpp-flex {
+    display: block;
+    margin-bottom: 56px;
+    border-bottom: 3px solid #f8f8f8;
+  }
+
+  .specialist-help .hpp-flex-last {
+    margin-bottom: 0;
+    border-bottom: none;
+  }
+
+  .specialist-help .hpp-image {
+    width: auto;
+    margin-bottom: 4rem;
+    line-height: inherit;
+  }
+
+  .specialist-help .hpp-image img {
+    transform: scale(1.5);
+  }
+
+  .specialist-help .content {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .specialist-help .content :is(h2, h3, h4) {
+    font-size: 30px;
+    line-height: 26px;
+    letter-spacing: 1.29px;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .specialist-help .content p {
+    max-width: 100%;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+}

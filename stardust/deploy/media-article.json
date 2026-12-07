@@ -1,0 +1,98 @@
+[
+ {
+  "file": "stardust/prototypes/assets/media/Header_Img_What_Is_HPP_1920.jpg",
+  "name": "what-is-hpp-hero-1920.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/tablet-hero-tablet-1x.jpg",
+  "name": "what-is-hpp-hero-tablet.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/Header_Img_What_Is_HPP_375.jpg",
+  "name": "what-is-hpp-hero-375.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/icon_iq.svg",
+  "name": "icon-iq.svg"
+ },
+ {
+  "file": "stardust/deploy/media-article/skeleton.svg",
+  "name": "skeleton.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/infants.svg",
+  "name": "infants.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/children.svg",
+  "name": "children.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/adults.svg",
+  "name": "adults.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/aged-old.svg",
+  "name": "aged-old.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/patient_history.svg",
+  "name": "patient-history.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/enzyme_level.png",
+  "name": "enzyme-level.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/sheila_on_water.png",
+  "name": "sheila-on-water.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/weak-bones.svg",
+  "name": "weak-bones.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/joint-pain.svg",
+  "name": "joint-pain.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/tooth-loss.svg",
+  "name": "tooth-loss.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/tablet-what-was-yout-hpp-diagnosis-journey-like-tablet-1x.jpg",
+  "name": "diagnosis-journey-tablet.jpg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/diagnosis-journey-mobile.png",
+  "name": "diagnosis-journey-mobile.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/geneticists.svg",
+  "name": "geneticists.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/orthopedists.svg",
+  "name": "orthopedists.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/endocrinologists.svg",
+  "name": "endocrinologists.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/rheumatologists.svg",
+  "name": "rheumatologists.svg"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/patient-support-manager.png",
+  "name": "patient-support-manager.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/one-source-logo.png",
+  "name": "one-source-logo.png"
+ },
+ {
+  "file": "stardust/prototypes/assets/media/strensiq-logo.png",
+  "name": "strensiq-logo.png"
+ }
+]

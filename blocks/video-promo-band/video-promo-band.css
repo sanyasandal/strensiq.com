@@ -1,0 +1,336 @@
+/* video-promo-band — live `hpp-dtc-m-hero internal-hero live-with-confidence-hero` on
+   /what-is-hpp (the default look), values from the gated prototype (what-is-hpp.css § hero +
+   § the video band, with the page's !important content offsets resolved). Live → block:
+   .row.mx-0 → .hero-row, .container.col-12.content → .content, h3.header → .header (the
+   authored heading inherits), .wistia_embed.video-link-container → .video-link-container. */
+.video-promo-band {
+  position: relative;
+  font-family: var(--font-body);
+}
+
+.video-promo-band img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}
+
+.video-promo-band .hero-bg {
+  position: absolute;
+  width: 100%;
+  min-height: 28.4rem;
+}
+
+.video-promo-band .hero-bg::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 7.8rem;
+  opacity: 0.6;
+  background: linear-gradient(0deg, rgb(0 0 0 / 0%) 0, #000 100%);
+}
+
+.video-promo-band .hero-bg-item {
+  height: 100%;
+}
+
+.video-promo-band .hero-bg-item + .hero-bg-item {
+  display: none;
+}
+
+.video-promo-band .hero-bg img {
+  width: 100%;
+  height: 28.4rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.video-promo-band .hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.video-promo-band .content {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 1190px;
+  margin: 18rem auto 2rem;
+  padding: 0 3rem;
+}
+
+.video-promo-band .hero-box {
+  position: relative;
+  z-index: 2;
+  margin-top: 1.6rem;
+  padding: 4.5rem 3rem 3rem;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-family: var(--font-body);
+}
+
+.video-promo-band .hero-box .header {
+  position: relative;
+  right: 0;
+  left: 0;
+  z-index: 9;
+  margin-bottom: 2rem;
+  color: var(--custom-yellow);
+  font-family: var(--font-display);
+  font-size: 3.9rem;
+  font-weight: 400;
+  line-height: 4.4rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+
+.video-promo-band .hero-box .header::before {
+  content: "";
+  position: absolute;
+  top: 0.9rem;
+  left: -11.4rem;
+  width: 9.6rem;
+  height: 0.2rem;
+  background: var(--cyan-dark);
+}
+
+.video-promo-band .hero-box .header :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.video-promo-band .hero-box p {
+  width: 100%;
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.6rem;
+  text-align: left;
+}
+
+.video-promo-band .video-link-container {
+  display: flex;
+  margin-top: 1.8rem;
+  cursor: pointer;
+}
+
+.video-promo-band .video-btn {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 4.7rem;
+  height: 4.7rem;
+  margin-right: 1.6rem;
+  border-radius: 50%;
+  background-color: var(--cyan);
+}
+
+.video-promo-band .video-btn::after {
+  content: "";
+  position: relative;
+  left: 0.3rem;
+  width: 0;
+  height: 0;
+  border-top: 1rem solid transparent;
+  border-bottom: 1rem solid transparent;
+  border-left: 1.2rem solid var(--white);
+}
+
+.video-promo-band .video-link-container:hover .video-btn {
+  transform: scale(1.2);
+  transform-origin: center;
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+@media (width >= 653px) {
+  .video-promo-band .content {
+    margin-top: 22rem;
+  }
+}
+
+@media (width >= 768px) {
+  .video-promo-band .hero-bg {
+    min-height: 37.1rem;
+  }
+
+  .video-promo-band .hero-bg img {
+    height: 100%;
+    max-height: 37.1rem;
+    object-position: center top;
+  }
+
+  .video-promo-band .content {
+    margin-top: 26rem;
+    padding: 0 6rem;
+  }
+
+  .video-promo-band .hero-box {
+    min-height: 37.3rem;
+    margin-top: 2rem;
+  }
+
+  .video-promo-band .hero-box .header {
+    font-size: 5.6rem;
+    line-height: 5.6rem;
+  }
+
+  .video-promo-band .hero-box .header::before {
+    top: 0.5rem;
+    left: -12.5rem;
+  }
+
+  .video-promo-band .hero-box p {
+    font-size: 1.8rem;
+    line-height: 3rem;
+  }
+
+  .video-promo-band .video-link-container {
+    margin-top: 3rem;
+  }
+
+  .video-promo-band .video-btn {
+    margin-top: 0.5rem;
+  }
+}
+
+/* image set: 1 = >= 768, 2 = below */
+@media (width <= 767px) {
+  .video-promo-band .hero-bg-count-2 .hero-bg-item-1 {
+    display: none;
+  }
+
+  .video-promo-band .hero-bg-count-2 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width <= 1023px) {
+  .video-promo-band .hero-bg img {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .video-promo-band {
+    display: flex;
+    align-items: stretch;
+    min-height: 71.7rem;
+  }
+
+  .video-promo-band .hero-bg {
+    height: 100%;
+  }
+
+  .video-promo-band .hero-bg img {
+    height: 100%;
+    max-height: fit-content;
+  }
+
+  .video-promo-band .hero-row {
+    z-index: 2;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .video-promo-band .content {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    margin-bottom: 13.3rem;
+    padding: 0 1.5rem 0 11rem;
+  }
+
+  .video-promo-band .hero-box {
+    align-self: flex-end;
+    min-height: auto;
+    max-width: 500px;
+    margin-top: 0;
+    padding: 5.7rem 5rem 5rem 8rem;
+  }
+
+  .video-promo-band .hero-box .header {
+    margin-bottom: 2rem;
+    font-size: 45px;
+    line-height: 42px;
+  }
+
+  .video-promo-band .hero-box .header::before {
+    top: 2.3rem;
+    left: -12rem;
+  }
+
+  .video-promo-band .hero-box p {
+    margin-bottom: 0;
+    letter-spacing: 0.02rem;
+  }
+
+  .video-promo-band .video-link-container {
+    max-width: 100%;
+    margin-top: 2.4rem;
+  }
+
+  .video-promo-band .video-btn {
+    margin-top: 0.6rem;
+    margin-right: 2.2rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .video-promo-band .content {
+    z-index: auto;
+  }
+}
+
+/* the popover (appended inside the block, position fixed over the page) */
+.video-promo-band .wistia-popover {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 50%);
+}
+
+.video-promo-band .wistia-popover-frame {
+  position: relative;
+  width: min(1280px, calc(100vw - 40px), calc((100vh - 40px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+
+.video-promo-band .wistia-popover-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-promo-band .wistia-popover-close {
+  position: absolute;
+  top: 0;
+  right: -26px;
+  color: var(--white);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.video-promo-band .wistia-popover-close::before {
+  content: "\00d7";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-promo-band .video-link-container:hover .video-btn {
+    transition: none;
+  }
+}

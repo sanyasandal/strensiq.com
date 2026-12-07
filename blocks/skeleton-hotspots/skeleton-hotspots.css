@@ -1,0 +1,432 @@
+/* skeleton-hotspots — live #signsandsymptoms (hpp-dtc-hpp-signs-panel), values from the gated
+   prototype (stardust/prototypes/what-is-hpp.css § signs and symptoms + skeleton hotspots).
+   Live → block: .container → .signs-container, .row → .signs-row, .col-lg-6.signs-copy →
+   .signs-copy (reabsorbed default content), .container.col-lg-5.skeletonsection → .skeletonsection,
+   .spancallout:nth-of-type(n) → .spancallout-n, legend → .skeletonmodal-close, div[hidden] →
+   .skeletonmodal-panel. */
+.skeleton-hotspots {
+  padding: 0 15px;
+  background-color: #f8f8f8;
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.skeleton-hotspots .signs-container {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px 90px;
+  border-bottom: 1px solid rgb(150 150 150 / 50%);
+}
+
+.skeleton-hotspots .signs-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.skeleton-hotspots .signs-copy {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.skeleton-hotspots .signs-copy h2 {
+  margin: 0;
+  padding-top: 25%;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 1.57px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.skeleton-hotspots .signs-copy p {
+  margin: 0;
+  padding-top: 15px;
+  color: var(--text);
+  font-family: var(--font-azo);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0.18px;
+  text-align: left;
+}
+
+.skeleton-hotspots .signs-copy p strong {
+  font-weight: 700;
+}
+
+/* live p.hpp-p-impact: the base p line-height (1.65) and no letter-spacing */
+.skeleton-hotspots .signs-copy .signs-impact p {
+  font-family: var(--font-body);
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+
+/* the live note follows three <br> line boxes (3 × 22 px) and carries no padding-top */
+.skeleton-hotspots .signs-copy .signs-note {
+  margin-top: 66px;
+}
+
+.skeleton-hotspots .signs-copy .signs-note p {
+  padding-top: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+
+.skeleton-hotspots .skeletonsection {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 40px 15px 0;
+  text-align: center;
+}
+
+.skeleton-hotspots .skeletonarea {
+  position: relative;
+  width: 100%;
+  min-width: 300px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.skeleton-hotspots .skeleton-diagram img {
+  max-width: 180px;
+  height: auto;
+  margin-top: 20px;
+  vertical-align: top;
+}
+
+.skeleton-hotspots .skeletonarea::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -25%;
+  z-index: 21;
+  width: 200%;
+  height: 100%;
+  opacity: 0;
+  background: rgb(247 247 247 / 50%);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.skeleton-hotspots .skeletonarea.active::before {
+  opacity: 1;
+}
+
+.skeleton-hotspots .spancallout {
+  position: absolute;
+  top: 0;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.skeleton-hotspots .spancallout:hover {
+  color: var(--cyan);
+}
+
+.skeleton-hotspots .spancallout :is(h2, h3, h4, p) {
+  max-width: 100px;
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: bolder;
+  line-height: inherit;
+  letter-spacing: normal;
+}
+
+.skeleton-hotspots .skeletonarea.active .spancallout {
+  pointer-events: none;
+}
+
+.skeleton-hotspots .spancallout::before {
+  content: "";
+  display: block;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: url("plusicon.svg") 50% / contain no-repeat;
+}
+
+.skeleton-hotspots .spancallout::after {
+  content: "";
+  display: block;
+  flex: none;
+  width: 130px;
+  height: 1px;
+  background: rgb(112 112 112 / 50%);
+}
+
+.skeleton-hotspots .spancallout.spanleft :is(h2, h3, h4, p) {
+  order: 1;
+  text-align: right;
+}
+
+.skeleton-hotspots .spancallout.spanleft::before {
+  order: 2;
+  margin-left: 10px;
+}
+
+.skeleton-hotspots .spancallout.spanleft::after {
+  order: 3;
+}
+
+.skeleton-hotspots .spancallout.spanright {
+  justify-content: flex-end;
+}
+
+.skeleton-hotspots .spancallout.spanright :is(h2, h3, h4, p) {
+  order: 3;
+  text-align: left;
+}
+
+.skeleton-hotspots .spancallout.spanright::before {
+  order: 2;
+  margin-right: 10px;
+  line-height: 1;
+}
+
+.skeleton-hotspots .spancallout.spanright::after {
+  order: 1;
+}
+
+.skeleton-hotspots .spancallout-1 {
+  top: 35px;
+  left: -20px;
+}
+
+.skeleton-hotspots .spancallout-1 :is(h2, h3, h4, p) {
+  max-width: 60px;
+}
+
+.skeleton-hotspots .spancallout-1::after {
+  width: 60px;
+}
+
+.skeleton-hotspots .spancallout-2 {
+  top: 95px;
+  right: -20px;
+}
+
+.skeleton-hotspots .spancallout-2 :is(h2, h3, h4, p) {
+  max-width: 60px;
+}
+
+.skeleton-hotspots .spancallout-2::after {
+  width: 70px;
+}
+
+.skeleton-hotspots .spancallout-3 {
+  top: 150px;
+  right: -10px;
+}
+
+.skeleton-hotspots .spancallout-3 :is(h2, h3, h4, p) {
+  max-width: 46px;
+}
+
+.skeleton-hotspots .spancallout-3::after {
+  width: 55px;
+}
+
+.skeleton-hotspots .spancallout-4 {
+  top: 242px;
+  left: -26px;
+}
+
+.skeleton-hotspots .spancallout-4::after {
+  width: 64px;
+}
+
+.skeleton-hotspots .spancallout-5 {
+  top: 358px;
+  right: -22px;
+}
+
+.skeleton-hotspots .spancallout-5 :is(h2, h3, h4, p) {
+  max-width: 55px;
+}
+
+.skeleton-hotspots .spancallout-5::after {
+  width: 50px;
+}
+
+.skeleton-hotspots .spancallout-6 {
+  top: 465px;
+  left: 0;
+}
+
+.skeleton-hotspots .spancallout-6::after {
+  width: 43px;
+}
+
+.skeleton-hotspots .skeletonmodal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 340px;
+  padding: 40px;
+  border-radius: 36px;
+  background: var(--custom-yellow);
+  opacity: 0;
+  text-align: left;
+  transform: translate(-50%, -50%);
+  transition: all 0.3s ease;
+}
+
+.skeleton-hotspots .skeletonmodal.active {
+  z-index: 21;
+  opacity: 1;
+}
+
+/* live <legend>×</legend>: width 100 % of the panel, pushed right by -85 % */
+.skeleton-hotspots .skeletonmodal-close {
+  position: absolute;
+  top: 10px;
+  right: -85%;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #005d55;
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.skeleton-hotspots .skeletonmodal-close::before {
+  content: "\00d7";
+}
+
+.skeleton-hotspots .skeletonmodal .skeletonmodal-panel p {
+  margin: 0;
+  color: #005d55;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.skeleton-hotspots .skeletonmodal .skeletonmodal-panel p strong {
+  display: block;
+  color: #005d55;
+  font-weight: 700;
+}
+
+.skeleton-hotspots .skeletonmodal-panel ul {
+  margin: 5px 0 0;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.skeleton-hotspots .skeletonmodal-panel li {
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 30px;
+  list-style: disc;
+}
+
+@media (width >= 600px) {
+  .skeleton-hotspots .spancallout-4 {
+    left: -53px;
+  }
+
+  .skeleton-hotspots .spancallout-4::after {
+    width: 90px;
+  }
+}
+
+@media (width >= 768px) {
+  .skeleton-hotspots .skeletonarea {
+    max-width: 302px;
+  }
+}
+
+@media (width >= 992px) {
+  .skeleton-hotspots .signs-copy {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .skeleton-hotspots .skeletonsection {
+    flex: 0 0 41.6667%;
+  }
+}
+
+@media (width >= 1024px) {
+  .skeleton-hotspots .spancallout {
+    cursor: pointer;
+  }
+
+  .skeleton-hotspots .spancallout::before {
+    transform: scale(1);
+    transform-origin: center;
+    transition: all 0.3s ease;
+    backface-visibility: hidden;
+  }
+
+  .skeleton-hotspots .spancallout:hover::before {
+    transform: scale(1.25);
+  }
+
+  .skeleton-hotspots .spancallout-6::after {
+    width: 38px;
+  }
+}
+
+@media (width >= 1366px) {
+  .skeleton-hotspots .signs-container,
+  .skeleton-hotspots .skeletonsection {
+    padding-right: 0;
+  }
+}
+
+@media (width <= 1023px) {
+  .skeleton-hotspots .signs-copy h2 {
+    padding-top: 80px;
+  }
+
+  .skeleton-hotspots .spancallout.spanleft::before {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (width <= 767px) {
+  .skeleton-hotspots .signs-copy p {
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0.16px;
+  }
+
+  .skeleton-hotspots .signs-copy .signs-impact p,
+  .skeleton-hotspots .signs-copy .signs-note p {
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0.16px;
+  }
+}

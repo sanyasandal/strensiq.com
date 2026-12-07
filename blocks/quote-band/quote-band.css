@@ -1,0 +1,144 @@
+/*
+ * quote-band — home "Life with STRENSIQ" band (live hpp-dtc-life-with), values from the gated
+ * prototype stardust/prototypes/index.css. The `article` variant is styled by its template.
+ */
+.quote-band {
+  padding: 0 15px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-family: var(--font-body);
+}
+
+.quote-band .quote-band-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 60px 0 0;
+}
+
+.quote-band .image-holder,
+.quote-band .content {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding-left: 15px;
+}
+
+.quote-band .image-holder {
+  padding-right: 15px;
+  text-align: center;
+}
+
+.quote-band .image-holder img {
+  width: 250px;
+  padding: 17px 0 40px;
+}
+
+.quote-band .content {
+  position: relative;
+}
+
+.quote-band .title {
+  margin: 0 0 20px;
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 38px;
+  line-height: 38px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.quote-band .title :is(h1, h2, h3, h4) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.quote-band .description {
+  margin: 0 0 28px;
+  padding: 0 60px 0 70px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+}
+
+.quote-band .description p,
+.quote-band .quote-by p {
+  margin: 0;
+}
+
+.quote-band .description::before {
+  content: "\201c";
+  position: absolute;
+  top: 130px;
+  left: 12px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 200px;
+}
+
+.quote-band .quote-by {
+  margin: 0 0 40px;
+  padding-left: 70px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+}
+
+@media (width >= 768px) {
+  .quote-band .quote-band-content {
+    padding: 60px 0 50px;
+  }
+
+  .quote-band .image-holder,
+  .quote-band .content {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .quote-band .image-holder {
+    padding-right: 0;
+    text-align: left;
+  }
+
+  .quote-band .image-holder img {
+    width: 320px;
+    margin: 0 50px 0 80px;
+    padding: 17px 0;
+  }
+
+  .quote-band .content {
+    position: static;
+  }
+
+  .quote-band .title {
+    margin-bottom: 35px;
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  .quote-band .description {
+    position: relative;
+    margin-bottom: 20px;
+    padding: 0;
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  .quote-band .description::before {
+    top: 40px;
+    left: -90px;
+  }
+
+  .quote-band .quote-by {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    line-height: 30px;
+  }
+}

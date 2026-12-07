@@ -1,0 +1,508 @@
+/*
+ * hero-home — home "anniversary" hero (live section#anniversary). Values lifted from the gated
+ * prototype stardust/prototypes/index.css (styles_anniversary.css + computed styles); the
+ * source's background images are the authored artwork rendered as a .hero-bg layer
+ * (cover / contain, center bottom), the gradients stay CSS.
+ */
+.hero-home {
+  position: relative;
+  margin-top: 30px;
+  overflow: hidden;
+  font-family: var(--font-body);
+}
+
+.hero-home .hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.75fr 1.8fr;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #004f48 0%, #005d55 27.17%, #69be28 100%);
+}
+
+/* artwork layer (the source's background-image) */
+.hero-home .hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-home .hero-bg-desktop,
+.hero-home .hero-bg-mobile {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-home .hero-bg picture,
+.hero-home .hero-bg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.hero-home .hero-bg img {
+  object-position: center bottom;
+}
+
+.hero-home .hero-bg-desktop {
+  display: none;
+}
+
+.hero-home .hero-bg-desktop img {
+  object-fit: contain;
+}
+
+.hero-home .hero-bg-mobile img {
+  object-fit: cover;
+}
+
+/* promo box */
+.hero-home .hero-promo {
+  position: relative;
+  top: 89px;
+  left: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80.8px;
+  height: 106px;
+  padding: 33px 9.62px 9.62px;
+  background: linear-gradient(52deg, #ffffce -0.04%, #f9f9a4 36.88%, #e0e008 111.26%);
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 6%);
+  color: var(--white);
+}
+
+.hero-home .hero-promo-inner {
+  position: relative;
+  z-index: 1;
+  color: var(--dark-green);
+  text-align: center;
+}
+
+.hero-home .hero-promo p,
+.hero-home .fda-text p,
+.hero-home .approval-date p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.hero-home .hero-promo-badge {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--dark-green);
+  font-size: 7.2px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.hero-home .hero-promo-years {
+  display: inline-block;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 25.73px;
+  font-weight: 700;
+  line-height: 25.73px;
+  letter-spacing: 0.75px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* copy column */
+.hero-home .hero-copy {
+  position: relative;
+  top: -129px;
+  margin-right: 40px;
+  padding-top: 236px;
+  color: var(--white);
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 0.5px;
+}
+
+.hero-home .hero-headline {
+  max-width: 680px;
+  margin: 0 0 18px;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 1.47px;
+  text-transform: uppercase;
+}
+
+.hero-home .hero-headline :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.hero-home .hero-desktop-slot {
+  display: none;
+}
+
+.hero-home .hero-lede p {
+  max-width: 550px;
+  margin: 0 0 20px;
+  color: rgb(255 255 255 / 95%);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+}
+
+.hero-home .video-link-container {
+  display: flex;
+  align-items: center;
+  max-width: 420px;
+  margin-bottom: 25px;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.hero-home .video-btn {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  margin-right: 16px;
+  border-radius: 50%;
+  background-color: var(--cyan);
+}
+
+.hero-home .video-btn::after {
+  content: "";
+  position: relative;
+  left: 3px;
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 12px solid var(--white);
+}
+
+/* canon: styles_global .hero-box .video-link-container:hover .video-btn */
+.hero-home .hero-box .video-link-container:hover .video-btn {
+  transform: scale(1.2);
+  transform-origin: center;
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.hero-home .video-desc {
+  display: block;
+  max-width: 550px;
+  margin: 0;
+  color: var(--white);
+}
+
+.hero-home .video-desc p {
+  margin: 0;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: 0.1px;
+}
+
+/* mobile copy band under the grid */
+.hero-home .hero-mobile-content {
+  padding: 20px 30px 0;
+  background: linear-gradient(360deg, #004f48 2.6%, #005d55 31.26%, #69be28 108.12%);
+  border-bottom: 6px solid #ff0;
+}
+
+.hero-home .hero-mobile-content p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.hero-home .fda-text,
+.hero-home .approval-date {
+  position: absolute;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0.79px;
+}
+
+.hero-home .fda-text {
+  bottom: 47%;
+  margin-left: 84%;
+  font-size: 9px;
+  line-height: 11px;
+}
+
+.hero-home .approval-date {
+  bottom: 40%;
+  left: 65%;
+  color: rgb(255 255 255 / 75%);
+  font-size: 7px;
+  line-height: 7.84px;
+}
+
+/* player dialog (live: Wistia popover) */
+dialog.hero-home-player {
+  width: min(90vw, 960px);
+  max-width: none;
+  padding: 0;
+  border: 0;
+  background: #000;
+  overflow: visible;
+}
+
+dialog.hero-home-player::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+
+.hero-home-player .hero-home-player-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.hero-home-player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.hero-home-player .hero-home-player-close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  color: var(--white);
+  font-size: 28px;
+  line-height: 32px;
+}
+
+.hero-home-player .hero-home-player-close::before {
+  content: "\00d7";
+}
+
+@media (width >= 387px) {
+  .hero-home .hero-grid {
+    grid-template-columns: 0.65fr 1.8fr;
+  }
+
+  .hero-home .fda-text {
+    bottom: 46%;
+    margin-left: 86%;
+  }
+
+  .hero-home .approval-date {
+    bottom: 38%;
+    left: 68%;
+  }
+}
+
+@media (width >= 461px) {
+  .hero-home .hero-grid {
+    grid-template-columns: 0.5fr 1.8fr;
+  }
+
+  .hero-home .hero-bg-desktop {
+    display: block;
+  }
+
+  .hero-home .hero-bg-mobile {
+    display: none;
+  }
+
+  .hero-home .fda-text {
+    bottom: 43%;
+  }
+
+  .hero-home .approval-date {
+    bottom: 37%;
+  }
+}
+
+@media (width >= 661px) {
+  .hero-home {
+    display: flex;
+    min-height: 550px;
+    margin-top: 0;
+    background: linear-gradient(180deg, #004f48 0%, #005d55 27.17%, #69be28 100%);
+    background-color: var(--teal);
+  }
+
+  /* the artwork now sits on the section box, as the source's background did */
+  .hero-home .hero-grid {
+    position: static;
+    grid-template-columns: 0.8fr 1.8fr;
+    background: none;
+  }
+
+  .hero-home .hero-desktop-slot {
+    display: block;
+  }
+
+  .hero-home .hero-mobile-content {
+    display: none;
+  }
+
+  .hero-home .hero-promo {
+    top: 89px;
+    width: 150px;
+    height: 250px;
+    padding: 33px 9.62px 0;
+  }
+
+  .hero-home .hero-promo-badge {
+    font-size: 15px;
+    line-height: 100%;
+  }
+
+  .hero-home .hero-promo-years {
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 50px;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-home .hero-copy {
+    margin-right: 0;
+    padding-top: 270px;
+  }
+
+  .hero-home .hero-headline {
+    font-size: 40px;
+    line-height: 1;
+  }
+
+  .hero-home .video-link-container {
+    margin-bottom: 0;
+  }
+
+  .hero-home .video-desc p {
+    margin: 0 0 20px;
+    line-height: 30px;
+  }
+
+  .hero-home .hero-copy p {
+    font-size: 16px;
+  }
+
+  .hero-home .fda-text {
+    bottom: 8%;
+    margin-left: 86%;
+    font-size: 12px;
+  }
+
+  .hero-home .approval-date {
+    bottom: 10px;
+    left: 50%;
+    margin-left: 27%;
+    font-size: 8px;
+  }
+}
+
+@media (width >= 901px) {
+  .hero-home {
+    min-height: 676px;
+  }
+
+  .hero-home .hero-promo {
+    width: 200px;
+    height: 320px;
+  }
+
+  .hero-home .hero-promo-years {
+    font-size: 60px;
+    line-height: 60px;
+  }
+
+  .hero-home .hero-copy {
+    padding-top: 280px;
+  }
+
+  .hero-home .hero-headline {
+    font-size: 50px;
+  }
+
+  .hero-home .hero-copy p {
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-home .hero-promo {
+    top: -129px;
+    left: 10px;
+    width: 283px;
+    height: 548px;
+    min-height: 315px;
+    padding: 292.55px 33.69px 33.69px;
+  }
+
+  .hero-home .hero-promo-badge {
+    font-size: 25px;
+    line-height: 1.2;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-home .hero-promo-years {
+    font-size: 90px;
+    line-height: 90px;
+  }
+
+  .hero-home .hero-copy {
+    min-height: 315px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: normal;
+  }
+
+  .hero-home .fda-text {
+    bottom: 11%;
+    left: 50%;
+    margin-left: 35%;
+    font-size: 14px;
+  }
+
+  .hero-home .approval-date {
+    bottom: 13px;
+    left: 50%;
+    margin-left: 27%;
+    font-size: 10px;
+  }
+}
+
+@media (width >= 1505px) {
+  .hero-home .hero-grid {
+    grid-template-columns: 0.7fr 1.8fr;
+  }
+
+  .hero-home .fda-text {
+    bottom: 80px;
+    margin-left: 527px;
+  }
+
+  .hero-home .approval-date {
+    margin-left: 427px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-home .hero-box .video-link-container:hover .video-btn {
+    transition: none;
+  }
+}

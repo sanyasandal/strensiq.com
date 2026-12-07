@@ -1,0 +1,225 @@
+/* how-doctor-diagnose — live .hpp-dtc-how-doctor-diagnose .content-holder, values from the gated
+   prototype (what-is-hpp.css § how a doctor may diagnose). Live → block: .row.px-5.content-holder
+   → .diagnose-holder, .container.main-content-holder → .main-content-holder, .images-holder >
+   .row → .images-row, .col-5 → .figure-item-<n>, .patient_history-image / .enzyme_level-image →
+   .figure-inner, .col-2 > .plus-image → .figure-plus > .plus-image, p.patient_desc →
+   .figure-caption (wrapper), .warning > p.warning_msg → .warning p. The live page ships a
+   second, mobile-only copy of the figures; here one DOM is restyled below 768 px. */
+.how-doctor-diagnose {
+  color: var(--text);
+  font-family: var(--font-body);
+  text-align: center;
+}
+
+.how-doctor-diagnose img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}
+
+.how-doctor-diagnose .diagnose-holder {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  padding: 0 3rem;
+}
+
+.how-doctor-diagnose .main-content-holder {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.how-doctor-diagnose .title-holder {
+  width: 100%;
+  margin-bottom: 5rem;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.how-doctor-diagnose .title-holder :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+/* live br.d-none.d-lg-block */
+.how-doctor-diagnose .title-holder br {
+  display: none;
+}
+
+.how-doctor-diagnose .figure-caption p {
+  margin: 0;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 0.1px;
+}
+
+.how-doctor-diagnose .plus-image {
+  width: 7.5rem;
+  height: 7.5rem;
+  background: url("plus.svg") center / contain no-repeat;
+}
+
+.how-doctor-diagnose .warning p {
+  margin: 9rem 0 0;
+  padding: 0 6rem;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  text-align: left;
+}
+
+.how-doctor-diagnose .warning p::before {
+  content: "*";
+  display: inline-block;
+  width: 20px;
+  margin: auto auto auto -20px;
+  padding: 0 10px;
+}
+
+@media (width >= 768px) {
+  .how-doctor-diagnose .images-holder {
+    width: 78%;
+    margin: auto auto 4.3rem;
+  }
+
+  .how-doctor-diagnose .images-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+  }
+
+  .how-doctor-diagnose .figure-item,
+  .how-doctor-diagnose .figure-plus {
+    position: relative;
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .how-doctor-diagnose .figure-item {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+  }
+
+  .how-doctor-diagnose .figure-plus {
+    flex: 0 0 16.6667%;
+    max-width: 16.6667%;
+  }
+
+  .how-doctor-diagnose .plus-image {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .how-doctor-diagnose .figure-item-1 .figure-inner {
+    padding-top: 5rem;
+  }
+
+  .how-doctor-diagnose .figure-item-1 img {
+    width: 24.8rem;
+  }
+
+  .how-doctor-diagnose .figure-item-2 .figure-inner {
+    margin-left: -5rem;
+  }
+
+  .how-doctor-diagnose .figure-item-2 img {
+    width: 19rem;
+  }
+
+  .how-doctor-diagnose .figure-caption {
+    margin-top: 5rem;
+  }
+
+  .how-doctor-diagnose .figure-item-1 .figure-caption {
+    width: 45rem;
+    margin-left: -6rem;
+  }
+}
+
+@media (width >= 992px) {
+  .how-doctor-diagnose .title-holder br {
+    display: inline;
+  }
+
+  .how-doctor-diagnose .figure-item-2 img {
+    transform: translateY(1rem);
+  }
+}
+
+@media (width >= 1366px) {
+  .how-doctor-diagnose .main-content-holder {
+    padding-right: 0;
+  }
+}
+
+@media (width <= 767px) {
+  .how-doctor-diagnose .main-content-holder {
+    padding: 0;
+  }
+
+  .how-doctor-diagnose .figure-inner,
+  .how-doctor-diagnose .figure-plus {
+    display: flex;
+    justify-content: center;
+  }
+
+  .how-doctor-diagnose .figure-item-2 .figure-inner {
+    flex-direction: row-reverse;
+  }
+
+  .how-doctor-diagnose .figure-img {
+    line-height: 0;
+  }
+
+  .how-doctor-diagnose .figure-item-1 img {
+    width: 12.8rem;
+  }
+
+  .how-doctor-diagnose .figure-item-2 img {
+    width: 9.2rem;
+  }
+
+  .how-doctor-diagnose .figure-caption {
+    margin: auto auto auto 2rem;
+    text-align: left;
+  }
+
+  .how-doctor-diagnose .figure-caption p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .how-doctor-diagnose .plus-image {
+    width: 4.5rem;
+    height: 4.5rem;
+    margin: 3rem 0;
+  }
+
+  .how-doctor-diagnose .warning {
+    padding: 0 12px;
+  }
+
+  .how-doctor-diagnose .warning p {
+    margin-top: 4.2rem;
+    padding: 0;
+  }
+}

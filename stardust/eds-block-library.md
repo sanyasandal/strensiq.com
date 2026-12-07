@@ -74,3 +74,9 @@ how-strensiq-works `twoup` / `grey` / `how-sq-works` sections unless their clust
 block named after the live class, recorded here by the owning cluster).
 
 **Count:** 4 chrome blocks/runtimes (header, footer, isi, exit-link + cookie runtime) + 22 content blocks.
+
+## Added by the article cluster (C-archetype, 2026-12-07)
+| block | covers | variants | decode tier | owner | pages |
+|---|---|---|---|---|---|
+| how-doctor-diagnose | what-is-hpp "How a doctor may diagnose HPP" figure band | — | template-slotted | article | what-is-hpp |
+| specialist-help | what-is-hpp "Specialists who can help" grid | — | reconstructive | article | what-is-hpp |

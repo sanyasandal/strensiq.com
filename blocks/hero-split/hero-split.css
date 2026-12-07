@@ -1,0 +1,426 @@
+/* hero-split — the live interior HeroModule (`hpp-dtc-m-hero internal-hero`), values from the
+   gated prototype (stardust/prototypes/what-is-hpp.css § hero, cascade resolved per width).
+   Live classes → block classes: .HeroCalloutCntr.hero-bg → .hero-bg.hero-callout-cntr,
+   .row.mx-0 → .hero-row, .container.col-12.content → .content, p.pre-title → .pre-title,
+   h3.header → .header (wrapper; the authored h1 inherits), hero-box p → .hero-text p. */
+
+/* ---------- generic internal hero ---------- */
+.hero-split {
+  position: relative;
+  margin: 0 auto;
+  font-family: var(--font-body);
+}
+
+.hero-split img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+}
+
+.hero-split .hero-bg {
+  position: absolute;
+  width: 100%;
+  min-height: 28.4rem;
+}
+
+.hero-split .hero-bg::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 7.8rem;
+  opacity: 0.6;
+  background: linear-gradient(0deg, rgb(0 0 0 / 0%) 0, #000 100%);
+}
+
+.hero-split .hero-bg-item {
+  height: 100%;
+}
+
+/* art direction: the variant shows one item per width; without a variant only the first */
+.hero-split .hero-bg-item + .hero-bg-item {
+  display: none;
+}
+
+.hero-split .hero-bg img {
+  width: 100%;
+  height: 28.4rem;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-split .hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.hero-split .content {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 1190px;
+  margin: 16.2rem auto 2rem;
+  padding: 0 3rem;
+}
+
+.hero-split .pre-title {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.8rem;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.hero-split .pre-title p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.hero-split .hero-box {
+  position: relative;
+  z-index: 2;
+  margin-top: 1.6rem;
+  padding: 4.5rem 3rem 3rem;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-family: var(--font-body);
+}
+
+.hero-split .hero-box .header {
+  position: relative;
+  right: 0;
+  left: 0;
+  z-index: 9;
+  margin-bottom: 2rem;
+  color: var(--custom-yellow);
+  font-family: var(--font-display);
+  font-size: 3.9rem;
+  font-weight: 400;
+  line-height: 4.4rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+
+.hero-split .hero-box .header::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  left: -11.4rem;
+  width: 9.6rem;
+  height: 0.2rem;
+  background: var(--cyan-dark);
+}
+
+.hero-split .hero-box .header :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+.hero-split .hero-text p {
+  width: 100%;
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.6rem;
+  text-align: left;
+}
+
+@media (width >= 768px) {
+  .hero-split .hero-bg {
+    min-height: 37.1rem;
+  }
+
+  .hero-split .hero-bg img {
+    height: 100%;
+    max-height: 37.1rem;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .hero-split .content {
+    margin-top: 23.6rem;
+    padding: 0 6rem;
+  }
+
+  .hero-split .pre-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-split .hero-box {
+    min-height: 37.3rem;
+    margin-top: 2rem;
+    padding: 4.5rem 3rem 3rem;
+  }
+
+  .hero-split .hero-box .header {
+    font-size: 5.6rem;
+    line-height: 5.6rem;
+  }
+
+  .hero-split .hero-box .header::before {
+    left: -12.5rem;
+  }
+
+  .hero-split .hero-text p {
+    margin-bottom: 2.5rem;
+    font-size: 1.8rem;
+    line-height: 3rem;
+  }
+}
+
+@media (width <= 1023px) {
+  .hero-split .hero-bg img {
+    position: relative;
+    top: 20px;
+  }
+}
+
+@media (width >= 992px) {
+  .hero-split {
+    display: flex;
+    align-items: stretch;
+    min-height: 71.7rem;
+  }
+
+  .hero-split .hero-bg {
+    height: 100%;
+  }
+
+  .hero-split .hero-bg img {
+    height: 100%;
+    max-height: fit-content;
+  }
+
+  .hero-split .hero-row {
+    z-index: 2;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero-split .content {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    margin-top: 14.1rem;
+    margin-bottom: 13.3rem;
+    padding: 0 1.5rem 0 11rem;
+  }
+
+  .hero-split .pre-title {
+    position: relative;
+    left: 0;
+    align-self: flex-start;
+    margin-top: 30px;
+    font-size: 2.8rem;
+  }
+
+  .hero-split .hero-box {
+    align-self: flex-end;
+    min-height: 36.6rem;
+    max-width: 60%;
+    margin-top: 0;
+    padding: 5.7rem 5rem 5rem;
+  }
+
+  .hero-split .hero-box .header {
+    margin-bottom: 0.9rem;
+    font-size: 6.5rem;
+    line-height: 6.2rem;
+  }
+
+  .hero-split .hero-box .header::before {
+    top: 2.7rem;
+  }
+
+  .hero-split .hero-text p {
+    margin-bottom: 2.3rem;
+    letter-spacing: 0.02rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-split .pre-title {
+    margin-left: 6%;
+  }
+}
+
+@media (width >= 1189px) {
+  .hero-split .pre-title {
+    margin-left: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-split .content {
+    z-index: auto;
+  }
+}
+
+/* ---------- variant what-is-hpp (live .what-is-hpp-hero[data-module=HeroModule] +
+   what-is-hpp.css .wishpp-hero-box__container offsets, all !important on the source) ---------- */
+.hero-split.what-is-hpp {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+}
+
+.hero-split.what-is-hpp .hero-bg {
+  z-index: 1;
+}
+
+.hero-split.what-is-hpp .hero-bg img {
+  object-position: center 30%;
+}
+
+/* the white curve under the photo (HeroCalloutCntr::after) and its mobile twin on the row */
+.hero-split.what-is-hpp .hero-bg::after {
+  content: "";
+  position: relative;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100px;
+  border-top-left-radius: 100px;
+  background: var(--white);
+}
+
+.hero-split.what-is-hpp .hero-row::after {
+  content: "";
+  position: relative;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 110px;
+  border-top-left-radius: 100px;
+  background: #fff;
+  box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+}
+
+/* image set: 1 = desktop (≥ 993 and the < 375 fallback), 2 = tablet (414–992), 3 = 375–413 */
+@media (width >= 375px) and (width <= 413px) {
+  .hero-split.what-is-hpp .hero-bg-count-3 .hero-bg-item-1 {
+    display: none;
+  }
+
+  .hero-split.what-is-hpp .hero-bg-count-3 .hero-bg-item-3 {
+    display: block;
+  }
+}
+
+@media (width >= 414px) and (width <= 992px) {
+  .hero-split.what-is-hpp :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-1 {
+    display: none;
+  }
+
+  .hero-split.what-is-hpp :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+/* the headline's line break shows from 768 only (live br.d-none.d-md-block) */
+.hero-split.what-is-hpp .header br {
+  display: none;
+}
+
+.hero-split.what-is-hpp .content {
+  margin-top: 19.5rem;
+}
+
+@media (width <= 375px) {
+  .hero-split.what-is-hpp .content {
+    margin-top: 20rem;
+  }
+}
+
+@media (width >= 653px) {
+  .hero-split.what-is-hpp .content {
+    margin-top: 22.5rem;
+  }
+}
+
+@media (width >= 700px) {
+  .hero-split.what-is-hpp .content {
+    margin-top: 23.5rem;
+  }
+}
+
+@media (width >= 746px) {
+  .hero-split.what-is-hpp .content {
+    margin-top: 24.5rem;
+  }
+}
+
+@media (width >= 768px) {
+  .hero-split.what-is-hpp .header br {
+    display: inline;
+  }
+
+  .hero-split.what-is-hpp .hero-box {
+    padding-top: 3.9rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .hero-split.what-is-hpp .hero-text p {
+    margin: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .hero-split.what-is-hpp .hero-bg::after {
+    bottom: 60px;
+    z-index: 1;
+    box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+  }
+
+  .hero-split.what-is-hpp {
+    align-items: flex-start;
+  }
+
+  .hero-split.what-is-hpp .hero-row::after {
+    display: none;
+  }
+
+  .hero-split.what-is-hpp .content {
+    margin-top: 18rem;
+    margin-bottom: 30px;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .hero-split.what-is-hpp .hero-box {
+    max-width: 65.9rem;
+    padding-top: 5.7rem;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-split.what-is-hpp {
+    background: linear-gradient(#f4f4f4, #f4f0f0);
+  }
+
+  .hero-split.what-is-hpp .hero-bg::after {
+    bottom: 120px;
+  }
+
+  .hero-split.what-is-hpp .content {
+    margin-top: 13rem;
+  }
+}
