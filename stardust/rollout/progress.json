@@ -1,17 +1,20 @@
 {
   "units": {
     "foundation": {
-      "status": "running",
+      "status": "done",
       "kind": "foundation",
       "templates": [
         "*"
       ],
       "pages": 0,
-      "blocks": 0,
-      "gates": {},
+      "blocks": 3,
+      "gates": {
+        "local": "qa probe 46/46",
+        "published": "pending token"
+      },
       "startedAt": "2026-12-07T14:45:38.057Z",
-      "endedAt": null,
-      "verdict": null
+      "endedAt": "2026-12-07T15:21:57.632Z",
+      "verdict": "C0: foundation code live on branch (lint clean, local chrome probe 46/46, block library 26 units); chrome docs authored, DA PUT + published shell gate pending DA token"
     }
   }
 }
