@@ -9,8 +9,9 @@
     "sourceUrl": "https://strensiq.com/",
     "da": {
       "org": "sanyasandal",
-      "site": "strensiq.com",
-      "ref": "replica-migration"
+      "site": "strensiq-com",
+      "ref": "replica-migration",
+      "note": "DA repo + AEM site are strensiq-com (the GitHub repo strensiq.com); content.da.live/sanyasandal/strensiq-com"
     },
     "liveHost": "replica-migration--strensiq-com--sanyasandal.aem.live",
     "previewHost": "replica-migration--strensiq-com--sanyasandal.aem.page"

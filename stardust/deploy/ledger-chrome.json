@@ -1,0 +1,42 @@
+{
+  "/footer": {
+    "status": "preview-fail",
+    "attempts": 1,
+    "ts": "2026-12-07T17:49:52.894Z",
+    "put": 200,
+    "preview": 404,
+    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+  },
+  "/fragments/exit-modal": {
+    "status": "preview-fail",
+    "attempts": 1,
+    "ts": "2026-12-07T17:49:52.895Z",
+    "put": 200,
+    "preview": 404,
+    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+  },
+  "/fragments/isi": {
+    "status": "preview-fail",
+    "attempts": 1,
+    "ts": "2026-12-07T17:49:57.284Z",
+    "put": 201,
+    "preview": 404,
+    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+  },
+  "/nav-isi": {
+    "status": "preview-fail",
+    "attempts": 1,
+    "ts": "2026-12-07T17:49:58.358Z",
+    "put": 201,
+    "preview": 404,
+    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+  },
+  "/nav": {
+    "status": "preview-fail",
+    "attempts": 1,
+    "ts": "2026-12-07T17:50:01.285Z",
+    "put": 201,
+    "preview": 404,
+    "lastError": "preview 404  [x-error: [admin] wrong path format.]"
+  }
+}
