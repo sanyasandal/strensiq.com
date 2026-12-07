@@ -374,3 +374,11 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
   cover / 1440 stretched thumbnails. Box parity Δ0 vs the prototype at 8 widths; roundtrip --ew 0 🔴 (EW 47/62, 15
   exempt); qa-gate only the known header h=0 + DESIGN cap; lint clean; freeze unchanged. 1 foundation request (the
   source-defect text after the footer). Stopped before PUT.
+
+## C-deliver — 7 archetypes converted, delivery blocked on DA_TOKEN (2026-12-07)
+- Units converted (code pushed on `replica-migration`, Code Sync serving): foundation (C0, frozen 36 files), home,
+  article, static-404, program, listing, form — 25 content blocks + header/footer/isi chrome; lint clean; freeze check 0.
+- Waiting on DA: media uploads (home 13, article 24, program 15, listing 28, form 9 — manifests in stardust/deploy/),
+  chrome docs (nav, nav-isi, footer, fragments/isi, fragments/exit-modal), 6 archetype documents, then the
+  published-origin gates (gate-all --only + crop-compare + chrome parity), siblings (13), redirects sheet.
+- Hard blocker: no DA token (stardust/.work/da-token absent; no DA_TOKEN in env).
