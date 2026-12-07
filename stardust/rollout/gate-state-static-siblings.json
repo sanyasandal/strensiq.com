@@ -1,0 +1,11 @@
+{
+  "flow": "replica",
+  "pages": [
+    {
+      "slug": "site-map",
+      "url": "https://strensiq.com/site-map",
+      "status": "deployed",
+      "liveUrl": "https://main--strensiq-com--sanyasandal.aem.live/site-map"
+    }
+  ]
+}

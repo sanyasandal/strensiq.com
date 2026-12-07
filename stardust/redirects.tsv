@@ -1,1 +1,26 @@
+# Source	Destination — redirects sheet (published at C-final, once every destination is live)
 /Strensiq-Home	/
+/sign-up.html	/sign-up
+# empty / broken source stubs (dynamics #20) → first child in the nav
+/what-is-strensiq	/what-is-strensiq/how-strensiq-works
+/getting-started-on-strensiq	/getting-started-on-strensiq/request-a-starter-kit
+/life-with-strensiq	/life-with-strensiq/how-to-use-strensiq
+# sitemap trailing-slash URLs (live serves them; EDS serves the slashless path)
+/site-map/	/site-map
+/getting-started-on-strensiq/	/getting-started-on-strensiq/request-a-starter-kit
+/life-with-strensiq/	/life-with-strensiq/how-to-use-strensiq
+/sign-up/	/sign-up
+/events/	/events
+/important-safety-information/	/important-safety-information
+/what-is-hpp/	/what-is-hpp
+/what-is-strensiq/	/what-is-strensiq/how-strensiq-works
+/getting-started-on-strensiq/peer-connects/	/getting-started-on-strensiq/peer-connects
+/getting-started-on-strensiq/request-a-starter-kit/	/getting-started-on-strensiq/request-a-starter-kit
+/getting-started-on-strensiq/resources/	/getting-started-on-strensiq/resources
+/getting-started-on-strensiq/strensiq-videos/	/getting-started-on-strensiq/strensiq-videos
+/life-with-strensiq/faqs/	/life-with-strensiq/faqs
+/life-with-strensiq/how-to-use-strensiq/	/life-with-strensiq/how-to-use-strensiq
+/life-with-strensiq/hpp-star/	/life-with-strensiq/hpp-star
+/life-with-strensiq/tips-for-using-strensiq/	/life-with-strensiq/tips-for-using-strensiq
+/what-is-strensiq/how-strensiq-helps/	/what-is-strensiq/how-strensiq-helps
+/what-is-strensiq/how-strensiq-works/	/what-is-strensiq/how-strensiq-works

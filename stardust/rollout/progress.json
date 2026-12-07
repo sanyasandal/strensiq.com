@@ -39,7 +39,7 @@
       "verdict": "home: blocks 4 (hero-home, lets-connect, icon-columns, quote-band), content 1 (content/index.html → /), roundtrip ✓ (117/143 editable, 26 row-key exempt), qa-gate ✓ (C0-expected header h=0), lint ✓, media 13, requests 1 — PUT pending DA token"
     },
     "article": {
-      "status": "fixing",
+      "status": "done",
       "kind": "archetype",
       "templates": [
         "what-is-hpp"
@@ -48,18 +48,18 @@
       "blocks": 11,
       "gates": {
         "360": {
-          "pixel": 12.27,
-          "dh": 87,
-          "note": "specialist-help width + diagnose −43 (EDS regression) on top of the accepted font residual"
+          "pixel": 9.03,
+          "dh": 40,
+          "note": "font residual"
         },
         "1440": {
-          "pixel": 6.18,
+          "pixel": 6.15,
           "dh": 0
         }
       },
       "startedAt": "2026-12-07T15:22:58.342Z",
-      "endedAt": null,
-      "verdict": "article: blocks 11 (hero-split, page-subnav, skeleton-hotspots, video-promo-band, patient-support-promo, cta-band, pill-callout, faq, do-dont, how-doctor-diagnose, specialist-help) + templates/article, content 1, roundtrip ✓ (EW 78/78), qa-gate ✓, lint ✓, media 24, requests 0 — PUT pending DA token"
+      "endedAt": "2026-12-07T20:12:06.589Z",
+      "verdict": "article: what-is-hpp live, gate 1440 6.15% / 360 9.03% after fix round 1 (pill-callout padding, diagnose figure shrink, specialists gutter)"
     },
     "static-404": {
       "status": "done",
@@ -88,7 +88,7 @@
       "verdict": "static-404: blocks 1 (page-not-found), content 1 + 404.html (code), roundtrip ✓, qa-gate ✓ (C0-expected fails only), lint ✓, media 0, requests 1 — PUT pending DA token"
     },
     "program": {
-      "status": "fixing",
+      "status": "done",
       "kind": "archetype",
       "templates": [],
       "pages": 1,
@@ -97,8 +97,7 @@
         "360": {
           "pixel": 11.3,
           "dh": -29,
-          "clip": 1,
-          "note": "font residual (accepted) + 1 new clip"
+          "override": "font residual"
         },
         "1440": {
           "pixel": 2.62,
@@ -106,8 +105,8 @@
         }
       },
       "startedAt": "2026-12-07T16:04:16.891Z",
-      "endedAt": null,
-      "verdict": "program: blocks 3 (iq-callout, data-table, how-sq-steps) + templates/program, content 1, roundtrip ✓ (EW 23/24, 1 exempt), qa-gate ✓, lint ✓, media 15, requests 0 — PUT pending DA token"
+      "endedAt": "2026-12-07T20:12:06.589Z",
+      "verdict": "program: how-strensiq-works live, gate 1440 2.62% / 360 11.3% (accepted font residual, override), clip fixed"
     },
     "listing": {
       "status": "done",

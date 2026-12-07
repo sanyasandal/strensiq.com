@@ -1,0 +1,790 @@
+{
+ "archetype": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+ "width": 1440,
+ "tolerance": 2,
+ "probes": {
+  "hero": ".hpp-dtc-m-hero",
+  "subnav": ".pagesubnav",
+  "form": "form",
+  "title": "form h2",
+  "field": ".form-control",
+  "submit": "input[type=submit]"
+ },
+ "archetypeRaw": {
+  "sections": [],
+  "probes": {
+   "hero": {
+    "sel": ".hpp-dtc-m-hero",
+    "count": 2,
+    "first": {
+     "rect": {
+      "w": 1440,
+      "h": 732
+     },
+     "backgroundLayers": [
+      "linear-gradient(rgb(244, 244, 244)",
+      "rgb(244, 240, 240))"
+     ],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(52, 52, 52)",
+     "padding": "0px 0px 0px 0px",
+     "font": "azo sans 14px/22px 400",
+     "borderRadius": "0px",
+     "heading": "h3 druk-bold 65px/62px 400 rgb(223, 223, 0)",
+     "image": {
+      "w": 1440,
+      "h": 732
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 2,
+    "text": "Becky, caregiver hpp star and Juliana, who lives with HPP St"
+   },
+   "subnav": {
+    "sel": ".pagesubnav",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1440,
+      "h": 137
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(52, 52, 52)",
+     "padding": "0px 0px 0px 0px",
+     "font": "azo sans 14px/22px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": {
+      "w": 62,
+      "h": 62
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "REQUEST A STARTER Kit WHAT’S INSIDE HOW TO REQUEST"
+   },
+   "form": {
+    "sel": "form",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 603,
+      "h": 981
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(52, 52, 52)",
+     "padding": "0px 85px 0px 25px",
+     "font": "azo sans 14px/22px 400",
+     "borderRadius": "0px",
+     "heading": "h2 druk-bold 42px/42px 500 rgb(0, 93, 85)",
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Take the next step with strensiqOnce a doctor prescribes STR"
+   },
+   "title": {
+    "sel": "form h2",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 493,
+      "h": 42
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 93, 85)",
+     "padding": "0px 0px 0px 0px",
+     "font": "druk-bold 42px/42px 500",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Take the next step with strensiq"
+   },
+   "field": {
+    "sel": ".form-control",
+    "count": 4,
+    "first": {
+     "rect": {
+      "w": 241,
+      "h": 48
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(248, 248, 248)",
+     "color": "rgb(70, 70, 70)",
+     "padding": "12px 12px 12px 12px",
+     "font": "azo sans 16px/24px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": ""
+   },
+   "submit": {
+    "sel": "input[type=submit]",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 452,
+      "h": 42
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(239, 239, 239)",
+     "color": "rgb(0, 93, 85)",
+     "padding": "8px 20px 8px 20px",
+     "font": "azo-sans-web 16px/24px 700",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": ""
+   }
+  }
+ },
+ "siblings": [
+  {
+   "url": "https://strensiq.com/sign-up",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "0 vs 2 top-level sections (archetype: -; sibling: sign-up-section.pagesubnav > isi) — a different template family or an extra/missing section"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "hero",
+     "msg": "2 → 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "hero",
+     "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "hero",
+     "msg": "rect{h 732 → 717}; image{h 732 → 717}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "subnav",
+     "msg": "rect{h 137 → 112}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); borderRadius 0px → 40px 0px 0px"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 603 → 1440, h 981 → 1010}; padding 0px 85px 0px 25px → 0px 0px 0px 0px; heading h2 druk-bold 42px/42px 500 rgb(0, 93, 85) → h2 druk-bold 45px/42px 400 rgb(0, 93, 85)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "title",
+     "msg": "rect{w 493 → 816}; font druk-bold 42px/42px 500 → druk-bold 45px/42px 400"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "field",
+     "msg": "4 → 6 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "field",
+     "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "field",
+     "msg": "rect{w 241 → 352}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "submit",
+     "msg": "rect{w 452 → 744, h 42 → 46}; backgroundColor rgb(239, 239, 239) → rgba(0, 0, 0, 0); font azo-sans-web 16px/24px 700 → azo-sans-web 14px/24px 700"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "sign-up-section.pagesubnav",
+      "h": 112
+     },
+     {
+      "label": "isi",
+      "h": 1510
+     }
+    ],
+    "probes": {
+     "hero": {
+      "sel": ".hpp-dtc-m-hero",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 717
+       },
+       "backgroundLayers": [
+        "linear-gradient(rgb(244, 244, 244)",
+        "rgb(244, 240, 240))"
+       ],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h3 druk-bold 65px/62px 400 rgb(223, 223, 0)",
+       "image": {
+        "w": 1440,
+        "h": 717
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "SHEILA, HPP STAR FEEL PREPARED WITH HPP When you’re educated"
+     },
+     "subnav": {
+      "sel": ".pagesubnav",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 112
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "40px 0px 0px",
+       "heading": null,
+       "image": {
+        "w": 62,
+        "h": 62
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     },
+     "form": {
+      "sel": "form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 1010
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h2 druk-bold 45px/42px 400 rgb(0, 93, 85)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "SIGN UP FOR STRENSIQ UPDATES Enter your information below to"
+     },
+     "title": {
+      "sel": "form h2",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 816,
+        "h": 42
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "0px 0px 0px 0px",
+       "font": "druk-bold 45px/42px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "SIGN UP FOR STRENSIQ UPDATES"
+     },
+     "field": {
+      "sel": ".form-control",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 352,
+        "h": 48
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(248, 248, 248)",
+       "color": "rgb(70, 70, 70)",
+       "padding": "12px 12px 12px 12px",
+       "font": "azo sans 16px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": ""
+     },
+     "submit": {
+      "sel": "input[type=submit]",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 744,
+        "h": 46
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "10px 20px 10px 20px",
+       "font": "azo-sans-web 14px/24px 700",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     }
+    }
+   }
+  },
+  {
+   "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+   "findings": [
+    {
+     "kind": "COUNT",
+     "probe": "hero",
+     "msg": "2 → 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "hero",
+     "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "hero",
+     "msg": "rect{h 732 → 717}; image{h 732 → 717}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "subnav",
+     "msg": "rect{h 137 → 112}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); borderRadius 0px → 50px 0px 0px"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 603 → 1080, h 981 → 1087}; padding 0px 85px 0px 25px → 0px 10px 0px 10px; heading h2 druk-bold 42px/42px 500 rgb(0, 93, 85) → h2 druk-bold 45px/45px 400 rgb(0, 93, 85)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "title",
+     "msg": "rect{w 493 → 1060, h 42 → 45}; font druk-bold 42px/42px 500 → druk-bold 45px/45px 400"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "field",
+     "msg": "4 → 6 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "field",
+     "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "field",
+     "msg": "rect{w 241 → 469}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "submit",
+     "msg": "rect{w 452 → 122, h 42 → 46}; backgroundColor rgb(239, 239, 239) → rgba(0, 0, 0, 0); font azo-sans-web 16px/24px 700 → azo-sans-web 14px/24px 700"
+    }
+   ],
+   "raw": {
+    "sections": [],
+    "probes": {
+     "hero": {
+      "sel": ".hpp-dtc-m-hero",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 717
+       },
+       "backgroundLayers": [
+        "linear-gradient(rgb(244, 244, 244)",
+        "rgb(244, 240, 240))"
+       ],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h3 druk-bold 65px/62px 400 rgb(223, 223, 0)",
+       "image": {
+        "w": 1440,
+        "h": 717
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Becky, caregiver hpp star and Juliana, who lives with HPP He"
+     },
+     "subnav": {
+      "sel": ".pagesubnav",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 112
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "50px 0px 0px",
+       "heading": null,
+       "image": {
+        "w": 62,
+        "h": 62
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     },
+     "form": {
+      "sel": "form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1080,
+        "h": 1087
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 10px 0px 10px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h2 druk-bold 45px/45px 400 rgb(0, 93, 85)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Speak to someone impacted by HPP Peer Connects is a phone-ba"
+     },
+     "title": {
+      "sel": "form h2",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1060,
+        "h": 45
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "0px 0px 0px 0px",
+       "font": "druk-bold 45px/45px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Speak to someone impacted by HPP"
+     },
+     "field": {
+      "sel": ".form-control",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 469,
+        "h": 48
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(248, 248, 248)",
+       "color": "rgb(70, 70, 70)",
+       "padding": "12px 12px 12px 12px",
+       "font": "azo sans 16px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": ""
+     },
+     "submit": {
+      "sel": "input[type=submit]",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 122,
+        "h": 46
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "10px 20px 10px 20px",
+       "font": "azo-sans-web 14px/24px 700",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     }
+    }
+   }
+  },
+  {
+   "url": "https://strensiq.com/life-with-strensiq/hpp-star",
+   "findings": [
+    {
+     "kind": "COUNT",
+     "probe": "hero",
+     "msg": "2 → 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "hero",
+     "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "hero",
+     "msg": "rect{h 732 → 717}; image{h 732 → 717}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "subnav",
+     "msg": "rect{h 137 → 112}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 603 → 1440, h 981 → 1105}; padding 0px 85px 0px 25px → 0px 0px 0px 0px; heading h2 druk-bold 42px/42px 500 rgb(0, 93, 85) → h2 druk-bold 45px/42px 400 rgb(0, 93, 85)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "title",
+     "msg": "rect{w 493 → 884}; font druk-bold 42px/42px 500 → druk-bold 45px/42px 400"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "field",
+     "msg": "4 → 6 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "field",
+     "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "field",
+     "msg": "rect{w 241 → 384}"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "submit",
+     "msg": "rect{w 452 → 108, h 42 → 46}; backgroundColor rgb(239, 239, 239) → rgba(0, 0, 0, 0); font azo-sans-web 16px/24px 700 → azo-sans-web 14px/24px 700"
+    }
+   ],
+   "raw": {
+    "sections": [],
+    "probes": {
+     "hero": {
+      "sel": ".hpp-dtc-m-hero",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 717
+       },
+       "backgroundLayers": [
+        "linear-gradient(rgb(244, 244, 244)",
+        "rgb(244, 240, 240))"
+       ],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h3 druk-bold 65px/62px 400 rgb(223, 223, 0)",
+       "image": {
+        "w": 1440,
+        "h": 717
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "BECKY, CAREGIVER HPP STAR PAYING IT FORWARD We wanted to be "
+     },
+     "subnav": {
+      "sel": ".pagesubnav",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 112
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 62,
+        "h": 62
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     },
+     "form": {
+      "sel": "form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1440,
+        "h": 1105
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(52, 52, 52)",
+       "padding": "0px 0px 0px 0px",
+       "font": "azo sans 14px/22px 400",
+       "borderRadius": "0px",
+       "heading": "h2 druk-bold 45px/42px 400 rgb(0, 93, 85)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "SHARE YOUR HPP JOURNEY TO SUPPORT OTHERS Are you or a loved "
+     },
+     "title": {
+      "sel": "form h2",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 884,
+        "h": 42
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "0px 0px 0px 0px",
+       "font": "druk-bold 45px/42px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "SHARE YOUR HPP JOURNEY TO SUPPORT OTHERS"
+     },
+     "field": {
+      "sel": ".form-control",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 384,
+        "h": 48
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(248, 248, 248)",
+       "color": "rgb(70, 70, 70)",
+       "padding": "12px 12px 12px 12px",
+       "font": "azo sans 16px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": ""
+     },
+     "submit": {
+      "sel": "input[type=submit]",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 108,
+        "h": 46
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(0, 93, 85)",
+       "padding": "10px 20px 10px 20px",
+       "font": "azo-sans-web 14px/24px 700",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": ""
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "siblings": 3,
+  "varying": 3,
+  "probesVarying": [
+   "SECTIONS",
+   "hero",
+   "subnav",
+   "form",
+   "title",
+   "field",
+   "submit"
+  ]
+ }
+}
