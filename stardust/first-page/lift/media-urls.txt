@@ -1,0 +1,28 @@
+/-/media/strensiq_com_redesign/components/internal-nav/jump-btn-white.svg
+/-/media/strensiq_com_redesign/global/alexion-logo.svg
+/-/media/strensiq_com_redesign/global/arrow-left.svg
+/-/media/strensiq_com_redesign/global/arrow-right.svg
+/-/media/strensiq_com_redesign/global/becky.png
+/-/media/strensiq_com_redesign/global/dave-sharon.png
+/-/media/strensiq_com_redesign/global/facebook-icon.svg
+/-/media/strensiq_com_redesign/global/icon-magnifying.svg
+/-/media/strensiq_com_redesign/global/icon-medical.svg
+/-/media/strensiq_com_redesign/global/icon-question.svg
+/-/media/strensiq_com_redesign/global/instagram-icon.svg
+/-/media/strensiq_com_redesign/global/life-with.png
+/-/media/strensiq_com_redesign/global/sharon.png
+/-/media/strensiq_com_redesign/global/sidebar/sidebar-calendar-icon.svg
+/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg
+/-/media/strensiq_com_redesign/global/sidebar/sidebar-hands-icon.svg
+/-/media/strensiq_com_redesign/global/sidebar/sidebar-location-icon.svg
+/-/media/strensiq_com_redesign/global/sidebar/sidebar-share-icon.svg
+/-/media/strensiq_com_redesign/global/youtube-icon.svg
+/-/media/strensiq_com_redesign/homepage/11th Anniversary Hero graphics-mobile.png
+/-/media/strensiq_com_redesign/homepage/11th Anniversary Hero graphics.png
+/-/media/strensiq_com_redesign/homepage/getting-started.svg
+/-/media/strensiq_com_redesign/homepage/life-with-strensiq.svg
+/-/media/strensiq_com_redesign/homepage/square-item.png
+/-/media/strensiq_com_redesign/images/icons/arrowdown-icon.svg
+/-/media/strensiq_com_redesign/images/STRENSIQ_logo--green.svg
+/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg
+/-/media/strensiq_com_redesign/pages/resources/resource.png

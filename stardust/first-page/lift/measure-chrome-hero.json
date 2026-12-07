@@ -1,0 +1,3304 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-07T10:04:10.593Z",
+    "urls": [
+      "https://strensiq.com/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".site-header",
+      ".site-header .container",
+      ".site-header .logo",
+      ".site-header .logo img",
+      ".topmenu",
+      ".topmenu li a",
+      ".topmenu .hcp-site a",
+      ".nav",
+      ".nav > li > a",
+      ".get-cta a",
+      ".get-cta a.events-button",
+      ".subnav",
+      ".subnav a",
+      ".mobile-header",
+      ".top-header-mobile",
+      ".top-nav-mobile a",
+      ".mobile-header__container",
+      ".mobile-header__logo.white",
+      ".mobile-header__toggle",
+      ".mobile-header__signup",
+      ".mobile-header__signup.events-button",
+      ".hpp-dtc-m-sidebar",
+      ".hpp-dtc-m-sidebar li",
+      ".hpp-dtc-m-sidebar img",
+      "#anniversary",
+      ".new-hero-grid",
+      ".new-hero__promo",
+      ".new-hero__promo-badge",
+      ".new-hero__promo-years",
+      ".new-hero__copy",
+      ".new-hero__copy h2",
+      ".new-hero__copy p",
+      ".video-link-container",
+      ".video-btn",
+      ".video-desc",
+      ".hero-mobile-content",
+      ".hero-mobile-content p",
+      ".fda-text",
+      ".approval-date"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".site-header",
+    ".site-header .container",
+    ".site-header .logo",
+    ".site-header .logo img",
+    ".topmenu",
+    ".topmenu li a",
+    ".topmenu .hcp-site a",
+    ".nav",
+    ".nav > li > a",
+    ".get-cta a",
+    ".get-cta a.events-button",
+    ".subnav",
+    ".subnav a",
+    ".mobile-header",
+    ".top-header-mobile",
+    ".top-nav-mobile a",
+    ".mobile-header__container",
+    ".mobile-header__logo.white",
+    ".mobile-header__toggle",
+    ".mobile-header__signup",
+    ".mobile-header__signup.events-button",
+    ".hpp-dtc-m-sidebar",
+    ".hpp-dtc-m-sidebar li",
+    ".hpp-dtc-m-sidebar img",
+    "#anniversary",
+    ".new-hero-grid",
+    ".new-hero__promo",
+    ".new-hero__promo-badge",
+    ".new-hero__promo-years",
+    ".new-hero__copy",
+    ".new-hero__copy h2",
+    ".new-hero__copy p",
+    ".video-link-container",
+    ".video-btn",
+    ".video-desc",
+    ".hero-mobile-content",
+    ".hero-mobile-content p",
+    ".fda-text",
+    ".approval-date"
+  ],
+  "root": {
+    "https://strensiq.com/": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 8233,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 4570,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://strensiq.com/": {
+      "360": {
+        ".site-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "none",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "1190px",
+              "margin": "0px auto",
+              "padding": "0px 15px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 50px 0px 0px",
+              "padding": "10px 0px 0px 25px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .logo img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "167px",
+              "height": "auto",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 255,
+              "naturalHeight": 150,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg"
+            }
+          }
+        ],
+        ".topmenu": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "13px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".topmenu li a": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".topmenu .hcp-site a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Visit HCP Site",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".nav": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "HOME WHAT IS HPP? WHAT IS STRENSIQ? How…",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "100px 30px 30px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".nav > li > a": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "HOME",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "25px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "normal",
+              "letterSpacing": "0.2px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".get-cta a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Sign Up",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "30px -15px 0px 0px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "10px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".get-cta a.events-button": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Events",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "30px -15px 0px 12px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(223, 223, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "10px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".subnav": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "How STRENSIQ works How STRENSIQ helps",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "30px 0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "rgba(52, 52, 52, 0.05) 0px 0px 2px 2px",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".subnav a": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "How STRENSIQ works",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "10px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 133
+            },
+            "visible": true,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "flex",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "133px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(rgb(0, 43, 39) 0%, rgb(0, 90, 82) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".top-header-mobile": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 62
+            },
+            "visible": true,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "62px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".top-nav-mobile a": [
+          {
+            "index": 0,
+            "of": 9,
+            "rect": {
+              "x": 0,
+              "y": 17,
+              "w": 90,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Important Safety Info",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "90px",
+              "height": "28px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 5px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 150, 200)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "11px",
+              "fontWeight": "400",
+              "lineHeight": "14px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 62,
+              "w": 360,
+              "h": 70
+            },
+            "visible": true,
+            "text": "SIGN UP EVENTS HOME WHAT IS HPP? WHAT I…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "70px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 0px 30px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__logo.white": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 55,
+              "y": 67,
+              "w": 102,
+              "h": 60
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "102px",
+              "height": "60.0781px",
+              "maxWidth": "102px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 255,
+              "naturalHeight": 150,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg"
+            }
+          }
+        ],
+        ".mobile-header__toggle": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 30,
+              "y": 84,
+              "w": 25,
+              "h": 26
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "25px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__signup": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 178,
+              "y": 77,
+              "w": 82,
+              "h": 40
+            },
+            "visible": true,
+            "text": "SIGN UP",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "82px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1.12px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "1px solid rgb(0, 168, 225)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__signup.events-button": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 268,
+              "y": 77,
+              "w": 82,
+              "h": 40
+            },
+            "visible": true,
+            "text": "EVENTS",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "82px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 8px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(223, 223, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1.12px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "1px solid rgb(223, 223, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "48px",
+              "height": "106px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "6px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar li": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "49px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar img": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "26px",
+              "height": "26px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 168, 225)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 168, 225)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 27,
+              "naturalHeight": 27,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg"
+            }
+          }
+        ],
+        "#anniversary": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 30,
+              "w": 360,
+              "h": 492
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS* 11 YEARS OF S…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "492px",
+              "maxWidth": "none",
+              "margin": "30px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero-grid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 30,
+              "w": 360,
+              "h": 302
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS* 11 YEARS OF S…",
+            "props": {
+              "display": "grid",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "302px",
+              "maxWidth": "1190px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "20px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics-mobile.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 28,
+              "y": 119,
+              "w": 81,
+              "h": 106
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS*",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "80.7969px",
+              "height": "106px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "33px 9.62px 9.62px",
+              "gap": "2.63px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo-badge": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 38,
+              "y": 150,
+              "w": 62,
+              "h": 7
+            },
+            "visible": true,
+            "text": "CELEBRATING",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "61.5781px",
+              "height": "7.20312px",
+              "maxWidth": "none",
+              "margin": "0px 0px 7px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "7.2px",
+              "fontWeight": "700",
+              "lineHeight": "7.2px",
+              "letterSpacing": "9%",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo-years": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 38,
+              "y": 164,
+              "w": 62,
+              "h": 51
+            },
+            "visible": true,
+            "text": "ELEVEN YEARS*",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "61.5781px",
+              "height": "51.4688px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+              "fontSize": "25.73px",
+              "fontWeight": "700",
+              "lineHeight": "25.73px",
+              "letterSpacing": "0.75px",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 120,
+              "y": -99,
+              "w": 200,
+              "h": 302
+            },
+            "visible": true,
+            "text": "11 YEARS OF SUPPORTING PATIENTS WITH HPP",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "199.984px",
+              "height": "302px",
+              "maxWidth": "none",
+              "margin": "0px 40px 0px 0px",
+              "padding": "236px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "0.5px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 120,
+              "y": 137,
+              "w": 200,
+              "h": 48
+            },
+            "visible": true,
+            "text": "11 YEARS OF SUPPORTING PATIENTS WITH HPP",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "199.984px",
+              "height": "48px",
+              "maxWidth": "680px",
+              "margin": "0px 0px 18px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+              "fontSize": "24px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "1.47px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "550px",
+              "margin": "0px 0px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.95)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "30px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.95)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-link-container": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Hear about the journey forward from peo…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "0.5px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-btn": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "47px",
+              "height": "47px",
+              "maxWidth": "none",
+              "margin": "0px 16px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "0.5px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "50%",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-desc": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Hear about the journey forward from peo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "550px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hero-mobile-content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 332,
+              "w": 360,
+              "h": 190
+            },
+            "visible": true,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "190px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "20px 30px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(360deg, rgb(0, 79, 72) 2.6%, rgb(0, 93, 85) 31.26%, rgb(105, 190, 40) 108.12%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hero-mobile-content p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 30,
+              "y": 352,
+              "w": 300,
+              "h": 72
+            },
+            "visible": true,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "300px",
+              "height": "72px",
+              "maxWidth": "550px",
+              "margin": "0px 0px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.95)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "18px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.95)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".fda-text": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 302,
+              "y": 269,
+              "w": 58,
+              "h": 22
+            },
+            "visible": true,
+            "text": "*Since FDA approval",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "57.6094px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 302.391px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "9px",
+              "fontWeight": "400",
+              "lineHeight": "11px",
+              "letterSpacing": "0.79px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".approval-date": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 234,
+              "y": 317,
+              "w": 111,
+              "h": 8
+            },
+            "visible": true,
+            "text": "US/STQ-H/0855 V1 07/2026",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "110.953px",
+              "height": "7.84375px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.75)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "7px",
+              "fontWeight": "400",
+              "lineHeight": "7.84px",
+              "letterSpacing": "0.79px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.75)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".site-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 132
+            },
+            "visible": true,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "132.375px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 125,
+              "y": 0,
+              "w": 1190,
+              "h": 132
+            },
+            "visible": true,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1190px",
+              "height": "132.375px",
+              "maxWidth": "1190px",
+              "margin": "0px 125px",
+              "padding": "0px 0px 0px 15px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 128,
+              "y": 0,
+              "w": 167,
+              "h": 132
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "167px",
+              "height": "132.375px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px -12px",
+              "padding": "17px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".site-header .logo img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 128,
+              "y": 17,
+              "w": 167,
+              "h": 98
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "167px",
+              "height": "98.375px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 255,
+              "naturalHeight": 150,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg"
+            }
+          }
+        ],
+        ".topmenu": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 295,
+              "y": 0,
+              "w": 1020,
+              "h": 39
+            },
+            "visible": true,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1020px",
+              "height": "39px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "13px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".topmenu li a": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 565,
+              "y": 17,
+              "w": 138,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Important Safety Info",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".topmenu .hcp-site a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1207,
+              "y": 17,
+              "w": 108,
+              "h": 18
+            },
+            "visible": true,
+            "text": "Visit HCP Site",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".nav": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 297,
+              "y": 39,
+              "w": 842,
+              "h": 67
+            },
+            "visible": true,
+            "text": "WHAT IS HPP? WHAT IS STRENSIQ? How STRE…",
+            "props": {
+              "display": "inline-flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "841.672px",
+              "height": "67px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".nav > li > a": [
+          {
+            "index": 0,
+            "of": 6,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "HOME",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "65px",
+              "letterSpacing": "1px",
+              "textTransform": "uppercase",
+              "textAlign": "right",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".get-cta a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1139,
+              "y": 54,
+              "w": 78,
+              "h": 37
+            },
+            "visible": true,
+            "text": "SIGN UP",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "78px",
+              "height": "37px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".get-cta a.events-button": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1237,
+              "y": 54,
+              "w": 78,
+              "h": 37
+            },
+            "visible": true,
+            "text": "EVENTS",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "78px",
+              "height": "37px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 20px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(223, 223, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".subnav": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 290,
+              "y": 106,
+              "w": 315,
+              "h": 20
+            },
+            "visible": true,
+            "text": "How STRENSIQ works How STRENSIQ helps",
+            "props": {
+              "display": "flex",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "315px",
+              "height": "20px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "10px 30px",
+              "gap": "normal",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "65px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "right",
+              "borderRadius": "30px 0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "rgba(52, 52, 52, 0.05) 0px 0px 2px 2px",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".subnav a": [
+          {
+            "index": 0,
+            "of": 10,
+            "rect": {
+              "x": 310,
+              "y": 116,
+              "w": 255,
+              "h": 50
+            },
+            "visible": true,
+            "text": "How STRENSIQ works",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "255px",
+              "height": "50px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "15px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "none",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".top-header-mobile": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info Prescribing Info …",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".top-nav-mobile a": [
+          {
+            "index": 0,
+            "of": 9,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Important Safety Info",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 5px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 150, 200)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "lineHeight": "14px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Sign Up Events HOME WHAT IS HPP? WHAT I…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "70px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 0px 30px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__logo.white": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "167px",
+              "height": "auto",
+              "maxWidth": "102px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 255,
+              "naturalHeight": 150,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg"
+            }
+          }
+        ],
+        ".mobile-header__toggle": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__signup": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Sign Up",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "82px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1.12px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "1px solid rgb(0, 168, 225)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".mobile-header__signup.events-button": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Events",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "82px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 16px",
+              "padding": "9px 8px 6px",
+              "gap": "normal",
+              "backgroundColor": "rgb(223, 223, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "lineHeight": "22px",
+              "letterSpacing": "1.12px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "1px solid rgb(223, 223, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1392,
+              "y": 194,
+              "w": 48,
+              "h": 548
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "48px",
+              "height": "548px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "38px 0px 42px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar li": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 1392,
+              "y": 232,
+              "w": 48,
+              "h": 49
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "48px",
+              "height": "49px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hpp-dtc-m-sidebar img": [
+          {
+            "index": 0,
+            "of": 5,
+            "rect": {
+              "x": 1403,
+              "y": 243,
+              "w": 26,
+              "h": 26
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "26px",
+              "height": "26px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 168, 225)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 168, 225)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 27,
+              "naturalHeight": 27,
+              "currentSrc": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg"
+            }
+          }
+        ],
+        "#anniversary": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 676
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS* 11 YEARS OF S…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "676px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(13, 125, 137)",
+              "backgroundImage": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 100%)",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero-grid": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 125,
+              "y": 0,
+              "w": 1190,
+              "h": 676
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS* 11 YEARS OF S…",
+            "props": {
+              "display": "grid",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1190px",
+              "height": "676px",
+              "maxWidth": "1190px",
+              "margin": "0px 125px",
+              "padding": "0px",
+              "gap": "20px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 135,
+              "y": -129,
+              "w": 283,
+              "h": 548
+            },
+            "visible": true,
+            "text": "CELEBRATING ELEVEN YEARS*",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "283px",
+              "height": "548px",
+              "maxWidth": "660px",
+              "margin": "0px",
+              "padding": "292.55px 33.69px 33.69px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo-badge": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 169,
+              "y": 166,
+              "w": 216,
+              "h": 30
+            },
+            "visible": true,
+            "text": "CELEBRATING",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "215.625px",
+              "height": "30px",
+              "maxWidth": "none",
+              "margin": "0px 0px 7px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "25px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "3px",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__promo-years": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 169,
+              "y": 203,
+              "w": 216,
+              "h": 180
+            },
+            "visible": true,
+            "text": "ELEVEN YEARS*",
+            "props": {
+              "display": "inline-block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "215.625px",
+              "height": "180px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 93, 85)",
+              "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+              "fontSize": "90px",
+              "fontWeight": "400",
+              "lineHeight": "90px",
+              "letterSpacing": "3.6px",
+              "textTransform": "uppercase",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 505,
+              "y": -129,
+              "w": 810,
+              "h": 538
+            },
+            "visible": true,
+            "text": "11 YEARS OF SUPPORTING PATIENTS WITH HP…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "810px",
+              "height": "538px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "280px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy h2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 505,
+              "y": 151,
+              "w": 680,
+              "h": 50
+            },
+            "visible": true,
+            "text": "11 YEARS OF SUPPORTING PATIENTS WITH HPP",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "680px",
+              "height": "50px",
+              "maxWidth": "680px",
+              "margin": "0px 0px 18px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+              "fontSize": "50px",
+              "fontWeight": "400",
+              "lineHeight": "50px",
+              "letterSpacing": "1.47px",
+              "textTransform": "uppercase",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".new-hero__copy p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 505,
+              "y": 219,
+              "w": 550,
+              "h": 90
+            },
+            "visible": true,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "550px",
+              "height": "90px",
+              "maxWidth": "550px",
+              "margin": "0px 0px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.95)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "600",
+              "lineHeight": "30px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.95)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-link-container": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 505,
+              "y": 329,
+              "w": 420,
+              "h": 80
+            },
+            "visible": true,
+            "text": "Hear about the journey forward from peo…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "420px",
+              "height": "80px",
+              "maxWidth": "420px",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-btn": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 505,
+              "y": 329,
+              "w": 47,
+              "h": 47
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "47px",
+              "height": "47px",
+              "maxWidth": "none",
+              "margin": "0px 16px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 168, 225)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "50%",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".video-desc": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 568,
+              "y": 329,
+              "w": 357,
+              "h": 60
+            },
+            "visible": true,
+            "text": "Hear about the journey forward from peo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "357px",
+              "height": "60px",
+              "maxWidth": "550px",
+              "margin": "0px 0px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "700",
+              "lineHeight": "30px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hero-mobile-content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(52, 52, 52)",
+              "fontFamily": "\"Azo Sans\"",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "22px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(52, 52, 52)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".hero-mobile-content p": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "550px",
+              "margin": "0px 0px 20px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.95)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "600",
+              "lineHeight": "30px",
+              "letterSpacing": "0.1px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.95)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".fda-text": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1224,
+              "y": 591,
+              "w": 146,
+              "h": 11
+            },
+            "visible": true,
+            "text": "*Since FDA approval",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "146.359px",
+              "height": "11px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 504px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "11px",
+              "letterSpacing": "0.79px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".approval-date": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1109,
+              "y": 655,
+              "w": 150,
+              "h": 8
+            },
+            "visible": true,
+            "text": "US/STQ-H/0855 V1 07/2026",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "150.375px",
+              "height": "7.84375px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 388.797px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgba(255, 255, 255, 0.75)",
+              "fontFamily": "azo-sans-web, Arial, sans-serif",
+              "fontSize": "10px",
+              "fontWeight": "400",
+              "lineHeight": "7.84px",
+              "letterSpacing": "0.79px",
+              "textTransform": "none",
+              "textAlign": "left",
+              "borderRadius": "0px",
+              "border": "0px none rgba(255, 255, 255, 0.75)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

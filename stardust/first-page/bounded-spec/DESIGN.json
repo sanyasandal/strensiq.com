@@ -1,0 +1,453 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "mode": "bounded-single",
+    "synthesizedFrom": [
+      "stardust/first-page/current/pages/index.json",
+      "stardust/first-page/lift/tokens.json"
+    ],
+    "writtenAt": "2026-12-07T10:07:54.050Z"
+  },
+  "tokens": {
+    "color": {
+      "green-900": "#004a43",
+      "green-800": "#004f48",
+      "green-700": "#005d55",
+      "green-deep": "#002b27",
+      "green-header-mobile-end": "#005a52",
+      "lime": "#69be28",
+      "teal": "#0d7d89",
+      "yellow": "#dfdf00",
+      "yellow-bright": "#ffff00",
+      "promo-1": "#ffffce",
+      "promo-2": "#f9f9a4",
+      "promo-3": "#e0e008",
+      "cyan": "#00a8e1",
+      "cyan-dark": "#0096c8",
+      "link-blue": "#113dcb",
+      "navy": "#1b274d",
+      "text": "#343434",
+      "gray": "#707070",
+      "gray-light": "#eaeaea",
+      "white": "#ffffff"
+    },
+    "gradients": {
+      "hero": "linear-gradient(180deg, #004f48 0%, #005d55 27.17%, #69be28 100%)",
+      "hero-mobile-content": "linear-gradient(360deg, #004f48 2.6%, #005d55 31.26%, #69be28 108.12%)",
+      "promo": "linear-gradient(52deg, #ffffce -0.04%, #f9f9a4 36.88%, #e0e008 111.26%)",
+      "header-desktop": "linear-gradient(180deg, #000 0%, rgba(0,0,0,0) 100%)",
+      "header-mobile": "linear-gradient(180deg, #002b27 0%, #005a52 100%)"
+    },
+    "font": {
+      "body": {
+        "brand": [
+          "azo-sans-web",
+          "Azo Sans"
+        ],
+        "substitute": "Mulish",
+        "license": "Adobe Fonts kit zfd3sco + self-hosted Azo Sans (commercial) — never rehosted",
+        "metrics": "width ratio 1.004 @400 / 1.010 @700 vs azo-sans-web; azo asc 1.03 desc 0.27"
+      },
+      "display": {
+        "brand": [
+          "druk-bold",
+          "Druk-bold",
+          "Druk Web"
+        ],
+        "substitute": "League Gothic",
+        "license": "Commercial Type Druk, self-hosted by source (commercial) — never rehosted",
+        "metrics": "width ratio 0.973, cap 0.735 vs 0.744; druk asc 0.92 desc 0.21"
+      }
+    },
+    "type": {
+      "hero-promo-years": {
+        "family": "display",
+        "size": "90px",
+        "lh": "90px",
+        "ls": "0.04em",
+        "case": "upper",
+        "m360": "25.73px/25.73px ls .75px w700"
+      },
+      "hero-promo-badge": {
+        "family": "body",
+        "size": "25px",
+        "lh": "30px",
+        "ls": "0.12em",
+        "weight": 700,
+        "case": "upper",
+        "m360": "7.2px"
+      },
+      "hero-h2": {
+        "family": "display",
+        "size": "50px",
+        "lh": "50px",
+        "ls": "1.47px",
+        "case": "upper",
+        "m360": "24px/24px"
+      },
+      "hero-p": {
+        "family": "body",
+        "size": "18px",
+        "lh": "30px",
+        "ls": "0.1px",
+        "weight": 600,
+        "m360": "12px/18px w400"
+      },
+      "quiz-h1": {
+        "family": "display",
+        "size": "45px",
+        "lh": "65px",
+        "ls": "3px",
+        "case": "upper",
+        "color": "yellow"
+      },
+      "eyebrow": {
+        "family": "body",
+        "size": "18px",
+        "lh": "27px",
+        "ls": "0.1px"
+      },
+      "section-h2": {
+        "family": "display",
+        "size": "45px",
+        "lh": "45px",
+        "ls": "2px",
+        "case": "upper",
+        "color": "yellow"
+      },
+      "card-h3": {
+        "family": "display",
+        "size": "28px",
+        "lh": "28px",
+        "ls": "0.56px",
+        "case": "upper",
+        "color": "green-700"
+      },
+      "body-lg": {
+        "family": "body",
+        "size": "18px",
+        "lh": "30px",
+        "ls": "0.1px",
+        "weight": 500
+      },
+      "isi-p": {
+        "family": "body",
+        "size": "18px",
+        "lh": "26px",
+        "ls": "0.18px"
+      },
+      "nav": {
+        "family": "body",
+        "size": "14px",
+        "lh": "65px",
+        "ls": "1px",
+        "weight": 700,
+        "case": "upper"
+      },
+      "util": {
+        "family": "body",
+        "size": "14px",
+        "lh": "24px"
+      },
+      "footer-title": {
+        "family": "body",
+        "size": "20px",
+        "lh": "30px",
+        "ls": "1px",
+        "weight": 700,
+        "color": "yellow"
+      },
+      "footer-link": {
+        "family": "body",
+        "size": "16px",
+        "lh": "20px",
+        "ls": "1px",
+        "weight": 600
+      },
+      "legal": {
+        "family": "body",
+        "size": "12px",
+        "lh": "20px"
+      }
+    },
+    "buttons": {
+      "header-signup": {
+        "bg": "cyan",
+        "color": "white",
+        "padding": "9px 8px 6px",
+        "size": "14px",
+        "weight": 700,
+        "ls": "1px",
+        "case": "upper",
+        "h": "37px",
+        "w": "78px"
+      },
+      "header-events": {
+        "bg": "yellow",
+        "color": "green-700",
+        "same": "header-signup",
+        "gap": "20px"
+      },
+      "outline-cta": {
+        "border": "1px solid #005d55",
+        "color": "green-700",
+        "padding": "5px 23px",
+        "size": "16px",
+        "lh": "24px",
+        "weight": 700,
+        "ls": "1.6px",
+        "case": "upper",
+        "h": "42px"
+      }
+    },
+    "radius": {
+      "quiz-card": "40px",
+      "subnav": "30px 0",
+      "pill": "50%"
+    },
+    "shadow": {
+      "quiz-card": "7px 7px 0 0 rgba(52,52,52,.44)"
+    },
+    "container": {
+      "header": "1190px (margin auto, padding-left 15px)",
+      "hero-grid": "1190px, grid .7fr 1.8fr gap 20px",
+      "quiz": "1050px",
+      "getting-started": "980px",
+      "life-with": "1190px",
+      "isi": "1160px (padding 20px 25.6px)",
+      "footer": "1190px (padding-left 35px)"
+    }
+  },
+  "extensions": {
+    "breakpoints": {
+      "containerMaxWidth": "1316px",
+      "probeWidth": 2560,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 1316,
+          "via": "other",
+          "selector": "#wistia-nbtg3apoiz-1_popover",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1190,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1160,
+          "via": "max-width",
+          "selector": "#ISI > div.isi-sticky.isi-fullHome > div.isi-stickyHeader.isi-header > div.l-grid",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1089,
+          "via": "fixed",
+          "selector": "div.l-col.l-col-12 > div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1050,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-lets-connect.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 980,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-getting-started.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 826,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 768,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 680,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__copy > h2.font-druk",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 595,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-life-with.container-fluid > div.hpp-dtc-life-with__content.container > div.row.content-holder > div.container.col-12",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 550,
+          "via": "max-width",
+          "selector": "div.new-hero-grid > div.hero-box.new-hero__copy > div.desktop-only > p",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 524,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded > li",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 498,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-getting-started.container-fluid > div.container > div.row.content-holder > div.col-xs-12.col-sm-6",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 472,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 420,
+          "via": "max-width",
+          "selector": "#wistia-nbtg3apoiz-1",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 357,
+          "via": "fixed",
+          "selector": "#wistia-nbtg3apoiz-1 > div.wistia_click_to_play > p.video-desc",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 283,
+          "via": "fixed",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__promo",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 246,
+          "via": "fixed",
+          "selector": "div.container > div.row > div.col-12.hpp-dtc-lets-connect_title > h1.h1.main-title",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://strensiq.com/",
+          "section": 0,
+          "selector": "body.anniversary > header.site-header.header",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 1,
+          "selector": "body.anniversary > div.hpp-dtc-m-sidebar.d-none",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 2,
+          "selector": "body.anniversary > div",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 3,
+          "selector": "body.anniversary > footer.hpp-dtc-footer.container-fluid",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 4,
+          "selector": "#CookieReportsPanel",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 5,
+          "selector": "#wistia-nbtg3apoiz-1_popover_container",
+          "px": 1316
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-12-07T09:57:16.782Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://strensiq.com/"
+        ]
+      }
+    },
+    "sourceBreakpoints": [
+      386,
+      460,
+      576,
+      660,
+      768,
+      900,
+      992,
+      1024,
+      1200,
+      1366,
+      1504
+    ],
+    "boxSizing": "border-box on every measured container (source applies * { box-sizing: border-box } via Bootstrap 4 reboot)"
+  }
+}

@@ -1,0 +1,1470 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T10:15:54.557Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "stardust/current/pages/404.json",
+      "stardust/current/pages/events.json",
+      "stardust/current/pages/getting-started-on-strensiq-peer-connects.json",
+      "stardust/current/pages/getting-started-on-strensiq-request-a-starter-kit.json",
+      "stardust/current/pages/getting-started-on-strensiq-resources.json",
+      "stardust/current/pages/getting-started-on-strensiq-strensiq-videos.json",
+      "stardust/current/pages/getting-started-on-strensiq.json",
+      "stardust/current/pages/important-safety-information.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/life-with-strensiq-faqs.json",
+      "stardust/current/pages/life-with-strensiq-how-to-use-strensiq.json",
+      "stardust/current/pages/life-with-strensiq-hpp-star.json",
+      "stardust/current/pages/life-with-strensiq-tips-for-using-strensiq.json",
+      "stardust/current/pages/life-with-strensiq.json",
+      "stardust/current/pages/sign-up.json",
+      "stardust/current/pages/site-map.json",
+      "stardust/current/pages/what-is-hpp.json",
+      "stardust/current/pages/what-is-strensiq-how-strensiq-helps.json",
+      "stardust/current/pages/what-is-strensiq-how-strensiq-works.json",
+      "stardust/current/pages/what-is-strensiq.json",
+      "https://strensiq.com/Content/Alexion_strensiq_com_redesign/{styles,css}/*.css (@font-face, @media)",
+      "https://use.typekit.net/{mdi5chr,ajt4hdv,zfd3sco}.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.10.0",
+    "notes": [
+      "Captured at slashless URLs; sitemap trailing-slash form renders unstyled on source.",
+      "Vision palette read (subagent) agrees: deep teal panels, lime display type, blue buttons, navy ISI bar."
+    ]
+  },
+  "site": {
+    "name": "STRENSIQ® (asfotase alfa)",
+    "tagline": "Official Patient Website",
+    "originUrl": "https://strensiq.com/",
+    "owner": "Alexion Pharmaceuticals (AstraZeneca Rare Disease)",
+    "platform": "Sitecore XP on IIS/.NET (Sitecore Experience Forms, /-/media/ paths, ASP.NET session cookies) + Bootstrap 4.5 + jQuery"
+  },
+  "origins": [
+    {
+      "origin": "https://strensiq.com",
+      "role": "primary",
+      "pages": 20
+    }
+  ],
+  "logo": {
+    "file": "stardust/current/assets/logo.svg",
+    "variant": "white (desktop header over hero)",
+    "alt": "STRENSIQ",
+    "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+    "alternates": [
+      {
+        "file": "stardust/current/assets/logo-green.svg",
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--green.svg",
+        "use": "mobile header scrolled state"
+      }
+    ],
+    "renderedPx": {
+      "w": 167,
+      "h": 98
+    },
+    "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(1) > a > img",
+    "favicon": "stardust/current/assets/favicon.ico",
+    "footerLogo": "alexion-logo (assets/media/alexion-logo-4e313a77.svg)"
+  },
+  "palette": [
+    {
+      "role": "text",
+      "hex": "#343434",
+      "weight": 3196,
+      "use": "body copy",
+      "sources": [
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+          "selector": "#accordionz4o46vmmug7_tab1",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+          "selector": "#studiedinallages > div > div:nth-of-type(1) > div > p:nth-of-type(1) > strong",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "background",
+      "hex": "#ffffff",
+      "weight": 2084,
+      "use": "page, text on teal",
+      "sources": [
+        {
+          "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+          "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+          "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "primary-surface",
+      "hex": "#005d55",
+      "weight": 1028,
+      "use": "deep teal: hero panels, bands, footer, h2 on white",
+      "sources": [
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/resources",
+          "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "accent-display",
+      "hex": "#dfdf00",
+      "weight": 404,
+      "use": "lime: display headlines on teal, Events button, charts; hover #bdbd00",
+      "sources": [
+        {
+          "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+          "selector": "nav > ul > li:nth-of-type(5) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+          "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(2) > div > div > h3",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "action",
+      "hex": "#00a8e1",
+      "weight": 449,
+      "use": "blue: Sign Up button, play buttons, social rail; hover #0084b1",
+      "sources": [
+        {
+          "url": "https://strensiq.com/life-with-strensiq/faqs",
+          "selector": "#idQuestions > div > div > div:nth-of-type(1) > p > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq/faqs",
+          "selector": "#idQuestions > div > div > div:nth-of-type(1) > p > a",
+          "prop": "link"
+        }
+      ]
+    },
+    {
+      "role": "isi-bar",
+      "hex": "#1b274d",
+      "weight": 64,
+      "use": "navy: ISI tray/bar background",
+      "sources": [
+        {
+          "url": "https://strensiq.com/",
+          "selector": "#ISI > div:nth-of-type(1) > div:nth-of-type(1) > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://strensiq.com/404",
+          "selector": "#ISI > div:nth-of-type(1) > div:nth-of-type(1) > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "role": "success",
+      "hex": "#69be28",
+      "weight": 46,
+      "use": "green: DO labels, --green token",
+      "sources": [
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div > div > h3 > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+          "selector": "section:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "role": "link-blue",
+      "hex": "#113dcb",
+      "weight": 294,
+      "use": "in-copy links",
+      "sources": [
+        {
+          "url": "https://strensiq.com/",
+          "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/404",
+          "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "bootstrap-link",
+      "hex": "#007bff",
+      "weight": 404,
+      "use": "unstyled bootstrap links (utility bar)",
+      "sources": [
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq",
+          "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq",
+          "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "hairline",
+      "hex": "#eaeaea",
+      "weight": 140,
+      "use": "borders, light surfaces",
+      "sources": [
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/resources",
+          "selector": "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/resources",
+          "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div > div > div > div",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "role": "tint",
+      "hex": "#ecf8fe",
+      "weight": 10,
+      "use": "light blue section tint",
+      "sources": [
+        {
+          "url": "https://strensiq.com/life-with-strensiq/faqs",
+          "selector": "body > div:nth-of-type(2) > section:nth-of-type(4)",
+          "prop": "background"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+          "selector": "body > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "role": "ink-dark",
+      "hex": "#212529",
+      "weight": 360,
+      "use": "bootstrap default text (nav)",
+      "sources": [
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq",
+          "selector": "nav > ul > li:nth-of-type(3) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://strensiq.com/life-with-strensiq",
+          "selector": "nav > ul > li:nth-of-type(3) > a",
+          "prop": "text"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": "Druk-bold",
+    "bodyFamily": "azo-sans-web",
+    "families": [
+      {
+        "family": "azo-sans-web",
+        "count": 547,
+        "headings": 153,
+        "text": 358,
+        "buttons": 36
+      },
+      {
+        "family": "Druk-bold",
+        "count": 162,
+        "headings": 160,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "family": "Azo Sans",
+        "count": 99,
+        "headings": 0,
+        "text": 8,
+        "buttons": 91
+      },
+      {
+        "family": "druk-bold",
+        "count": 64,
+        "headings": 52,
+        "text": 12,
+        "buttons": 0
+      },
+      {
+        "family": "-apple-system",
+        "count": 60,
+        "headings": 12,
+        "text": 48,
+        "buttons": 0
+      },
+      {
+        "family": "Druk Web",
+        "count": 29,
+        "headings": 29,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "family": "A750-Sans",
+        "count": 6,
+        "headings": 6,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "family": "cubano",
+        "count": 4,
+        "headings": 0,
+        "text": 4,
+        "buttons": 0
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 72,
+        "fontWeight": "700",
+        "count": 1,
+        "score": 126
+      },
+      "h2": {
+        "fontSize": 45,
+        "fontWeight": "400",
+        "count": 66,
+        "score": 365.58
+      },
+      "h3": {
+        "fontSize": 20,
+        "fontWeight": "700",
+        "count": 70,
+        "score": 292.83
+      },
+      "h4": {
+        "fontSize": 16,
+        "fontWeight": "900",
+        "count": 30,
+        "score": 197.18
+      },
+      "h5": {
+        "fontSize": 20,
+        "fontWeight": "600",
+        "count": 4,
+        "score": 60
+      }
+    },
+    "sizes": [
+      {
+        "px": 72,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 70,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 65,
+        "count": 12,
+        "headings": 12,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 50,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 45,
+        "count": 86,
+        "headings": 86,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 42,
+        "count": 54,
+        "headings": 54,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 41.18,
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 41,
+        "count": 11,
+        "headings": 11,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 39,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 38.6,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 38,
+        "count": 7,
+        "headings": 7,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 33.76,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 32,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 30,
+        "count": 36,
+        "headings": 36,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 28,
+        "count": 25,
+        "headings": 18,
+        "text": 7,
+        "buttons": 0
+      },
+      {
+        "px": 24,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 22,
+        "count": 13,
+        "headings": 13,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 90,
+        "headings": 88,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 18.09,
+        "count": 2,
+        "headings": 2,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 18,
+        "count": 236,
+        "headings": 13,
+        "text": 223,
+        "buttons": 0
+      },
+      {
+        "px": 17,
+        "count": 1,
+        "headings": 0,
+        "text": 1,
+        "buttons": 0
+      },
+      {
+        "px": 16.5,
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 16.09,
+        "count": 23,
+        "headings": 0,
+        "text": 23,
+        "buttons": 0
+      },
+      {
+        "px": 16,
+        "count": 242,
+        "headings": 57,
+        "text": 160,
+        "buttons": 25
+      }
+    ],
+    "weights": [
+      {
+        "weight": "400",
+        "count": 521,
+        "headings": 190,
+        "text": 331,
+        "buttons": 0
+      },
+      {
+        "weight": "700",
+        "count": 294,
+        "headings": 154,
+        "text": 21,
+        "buttons": 119
+      },
+      {
+        "weight": "500",
+        "count": 93,
+        "headings": 22,
+        "text": 65,
+        "buttons": 6
+      },
+      {
+        "weight": "900",
+        "count": 30,
+        "headings": 30,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "weight": "600",
+        "count": 21,
+        "headings": 16,
+        "text": 3,
+        "buttons": 2
+      },
+      {
+        "weight": "800",
+        "count": 12,
+        "headings": 0,
+        "text": 12,
+        "buttons": 0
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "matchedScale": null,
+      "scaleRatio": null,
+      "ratios": [
+        1.6,
+        2.25,
+        0.8
+      ],
+      "basis": "levels h1 72 / h2 45 / h3 20 / h4 16 / h5 20 (aggregate.type.levels)"
+    },
+    "files": [
+      {
+        "family": "Druk-bold",
+        "role": "display headings (hero h3 65px, h2 42-45px, uppercase)",
+        "source": "self-hosted /Content/Alexion_strensiq_com_redesign/fonts/Druk-Bold.woff2 (styles/global.css @font-face)",
+        "file": "stardust/current/assets/fonts/Druk-Bold.woff2",
+        "licensed": true,
+        "license": "Commercial Type (Druk) — commercial webfont license; owner must confirm EDS-host rights"
+      },
+      {
+        "family": "Druk Web",
+        "role": "display headings (some templates)",
+        "source": "self-hosted fonts/DrukWeb-Bold.woff2 (styles/core.css, css/main.css)",
+        "file": "stardust/current/assets/fonts/DrukWeb-Bold.woff2",
+        "licensed": true,
+        "license": "Commercial Type"
+      },
+      {
+        "family": "azo-sans-web",
+        "role": "body copy 400/700 + italics, many headings",
+        "source": "Adobe Fonts kit zfd3sco (use.typekit.net/zfd3sco.css)",
+        "file": null,
+        "licensed": true,
+        "license": "Adobe Fonts — domain-allowlisted kit; add EDS hosts to kit or use a new kit"
+      },
+      {
+        "family": "Azo Sans",
+        "role": "buttons, header/nav (14px 700 uppercase)",
+        "source": "self-hosted fonts/AzoSans-Regular.woff2 (css/main.css)",
+        "file": "stardust/current/assets/fonts/AzoSans-Regular.woff2",
+        "licensed": true,
+        "license": "Rui Abreu / R-Typography commercial"
+      },
+      {
+        "family": "A750-Sans",
+        "role": "6 headings (anniversary/badge)",
+        "source": "self-hosted fonts/A750SansBold.woff2 (css/main.css)",
+        "file": "stardust/current/assets/fonts/A750SansBold.woff2",
+        "licensed": true,
+        "license": "commercial"
+      },
+      {
+        "family": "cubano",
+        "role": "4 text nodes (anniversary badge)",
+        "source": "Adobe Fonts kit zfd3sco",
+        "file": null,
+        "licensed": true,
+        "license": "Adobe Fonts"
+      },
+      {
+        "family": "FontAwesome 4.7",
+        "role": "icon font (fa-angle-right chevrons)",
+        "source": "cdnjs font-awesome 4.7.0",
+        "file": null,
+        "licensed": false,
+        "license": "OFL 1.1 / MIT (open)"
+      },
+      {
+        "family": "Inter",
+        "role": "declared in styles/main.css, not observed rendered",
+        "source": "self-hosted fonts/Inter.ttf",
+        "file": "stardust/current/assets/fonts/Inter.ttf",
+        "licensed": false,
+        "license": "OFL (open)"
+      }
+    ],
+    "loadedUnused": [
+      "sweet-sans-pro (kit mdi5chr)",
+      "interstate (kit ajt4hdv)",
+      "new-spirit",
+      "cubano-sharp",
+      "azo-sans-uber (kit zfd3sco)",
+      "Work Sans (Google Fonts, OFL)"
+    ]
+  },
+  "spacing": {
+    "note": "Bootstrap 4.5 grid; container 1140 at >=1200 (see cap-probe extensions.breakpoints); body 18px/30px; section padding observed ~60-100px",
+    "body": {
+      "fontSize": "18px",
+      "lineHeight": "30px",
+      "letterSpacing": "0.1-0.2px"
+    }
+  },
+  "motifs": {
+    "radius": {
+      "mode": "15px",
+      "areaMode": "15px",
+      "pill": "50%",
+      "values": [
+        {
+          "value": "50%",
+          "count": 70,
+          "area": 1181695,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#wistia-nbtg3apoiz-2 > div > span"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#wistia-nbtg3apoiz-1 > div > span"
+            },
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#overlay"
+            },
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#upcoming-events"
+            },
+            {
+              "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+              "selector": "#wistia-nbtg3apoiz-1 > div > span"
+            }
+          ]
+        },
+        {
+          "value": "15px",
+          "count": 20,
+          "area": 2116405,
+          "sources": [
+            {
+              "url": "https://strensiq.com/life-with-strensiq/faqs",
+              "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/faqs",
+              "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+              "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+              "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/what-is-hpp",
+              "selector": "div:nth-of-type(2) > div:nth-of-type(8) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "36px",
+          "count": 11,
+          "area": 1191871,
+          "sources": [
+            {
+              "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+              "selector": "#whatsinside > div > section > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(7) > div > div > div > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "div:nth-of-type(2) > div:nth-of-type(5) > div > section > div > div > div > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+              "selector": "#howtostorestrensiq > div:nth-of-type(3) > section > div"
+            },
+            {
+              "url": "https://strensiq.com/what-is-hpp",
+              "selector": "#hppandalp > div > div > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "30px",
+          "count": 9,
+          "area": 1058856,
+          "sources": [
+            {
+              "url": "https://strensiq.com/what-is-hpp",
+              "selector": "#hppandalp > div > div > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+              "selector": "#iq-sq-callout > div > div"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+              "selector": "body > div:nth-of-type(2) > div > div > div"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div > div"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+              "selector": "#iq2 > div > div > div > div"
+            }
+          ]
+        },
+        {
+          "value": "100%",
+          "count": 6,
+          "area": 6024,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(2) > div"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+            }
+          ]
+        },
+        {
+          "value": "40px",
+          "count": 6,
+          "area": 509070,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "50px",
+          "count": 6,
+          "area": 13333,
+          "sources": [
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#events > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+            },
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#events > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#events > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "90px",
+          "count": 6,
+          "area": 51000,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(1) > div:nth-of-type(1) > div"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(2) > div:nth-of-type(1) > div"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(3) > div:nth-of-type(1) > div"
+            }
+          ]
+        },
+        {
+          "value": "0px 30px",
+          "count": 3,
+          "area": 518511,
+          "sources": [
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "#selfinjection > div > div:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "#selfinjection > div > div:nth-of-type(2) > div > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "#selfinjection > div > div:nth-of-type(3) > div > div"
+            }
+          ]
+        },
+        {
+          "value": "70px 0px 0px",
+          "count": 3,
+          "area": 600480,
+          "sources": [
+            {
+              "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "15px 0px 0px",
+          "count": 2,
+          "area": 191160,
+          "sources": [
+            {
+              "url": "https://strensiq.com/getting-started-on-strensiq/resources",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div"
+            }
+          ]
+        },
+        {
+          "value": "35px",
+          "count": 2,
+          "area": 547001,
+          "sources": [
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "#resources > div > div:nth-of-type(5) > div:nth-of-type(1) > div"
+            },
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "#resources > div > div:nth-of-type(5) > div:nth-of-type(2) > div"
+            }
+          ]
+        },
+        {
+          "value": "100px 0px 0px",
+          "count": 1,
+          "area": 109440,
+          "sources": [
+            {
+              "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "120px 0px 0px",
+          "count": 1,
+          "area": 378135,
+          "sources": [
+            {
+              "url": "https://strensiq.com/events",
+              "selector": "#events"
+            }
+          ]
+        },
+        {
+          "value": "40px 0px 0px",
+          "count": 1,
+          "area": 161280,
+          "sources": [
+            {
+              "url": "https://strensiq.com/sign-up",
+              "selector": "body > section:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "50px 0px 0px",
+          "count": 1,
+          "area": 161280,
+          "sources": [
+            {
+              "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "60px 0px 0px",
+          "count": 1,
+          "area": 197280,
+          "sources": [
+            {
+              "url": "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+              "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)"
+            }
+          ]
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(52, 52, 52, 0.05) 0px 0px 2px 2px",
+        "count": 51,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(3) > ul"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(4) > ul"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(5) > ul"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "nav > ul > li:nth-of-type(3) > ul"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "nav > ul > li:nth-of-type(4) > ul"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.25) 0px 2px 24px 0px",
+        "count": 30,
+        "sources": [
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "selector": "#patient-stories > div > div > div:nth-of-type(1) > div"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "selector": "#patient-stories > div > div > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "selector": "#patient-stories > div > div > div:nth-of-type(3) > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(52, 52, 52, 0.15) 0px 0px 5px 5px",
+        "count": 17,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > section"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "body > section"
+          },
+          {
+            "url": "https://strensiq.com/events",
+            "selector": "body > section"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "body > section"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "body > section"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+        "count": 31,
+        "area": 3756780,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "#mobile-header"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "header"
+          },
+          {
+            "url": "https://strensiq.com/events",
+            "selector": "#mobile-header"
+          },
+          {
+            "url": "https://strensiq.com/events",
+            "selector": "header"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgb(244, 244, 244), rgb(244, 240, 240))",
+        "count": 11,
+        "area": 11445120,
+        "sources": [
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/resources",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/life-with-strensiq/faqs",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+        "count": 2,
+        "area": 163648,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(360deg, rgb(0, 79, 72) 2.6%, rgb(0, 93, 85) 31.26%, rgb(105, 190, 40) 108.12%)",
+        "count": 1,
+        "area": 68400,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgb(0, 43, 39) 0%, rgb(0, 90, 82) 100%)",
+        "count": 1,
+        "area": 47880,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header"
+          }
+        ]
+      },
+      {
+        "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics-mobile.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 10…",
+        "count": 1,
+        "area": 108720,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 100%)",
+        "count": 1,
+        "area": 973440,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary"
+          }
+        ]
+      }
+    ],
+    "signature": [
+      "lime condensed all-caps display on deep teal",
+      "split hero: photo left ~55% + teal panel right with lime headline",
+      "circle portraits/icons (50% radius, 70 instances)",
+      "15px/30px/36px rounded callout boxes (pill callout, IQ callout)",
+      "fixed bottom ISI tray (navy bar + preview text, +/- expand toggle)",
+      "fixed blue social/share rail on right edge"
+    ]
+  },
+  "componentStyle": {
+    "buttons": [
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(0, 168, 225)"
+        },
+        "to": {
+          "backgroundColor": "rgb(0, 132, 177)"
+        },
+        "count": 17,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/events",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(223, 223, 0)"
+        },
+        "to": {
+          "backgroundColor": "rgb(189, 189, 0)"
+        },
+        "count": 17,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://strensiq.com/events",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(0, 93, 85)"
+        },
+        "count": 11,
+        "sources": [
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "body > div:nth-of-type(2) > div > div > div > div > div > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "body > div:nth-of-type(2) > div > div > div > div > div > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "body > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > div > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "selector": "body > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > div > a"
+          },
+          {
+            "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+            "selector": "body > div:nth-of-type(2) > div:nth-of-type(6) > div > div > div > div > a"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 93, 85)"
+        },
+        "to": {
+          "backgroundColor": "rgb(0, 93, 85)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "count": 10,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+            "selector": "body > div:nth-of-type(2) > form > div > input:nth-of-type(1)"
+          },
+          {
+            "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+            "selector": "#resources > div > div:nth-of-type(4) > a"
+          },
+          {
+            "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+            "selector": "#resources > div > div:nth-of-type(4) > a"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(0, 123, 255)"
+        },
+        "to": {
+          "color": "rgb(0, 86, 179)"
+        },
+        "count": 8,
+        "sources": [
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq",
+            "selector": "div > div > div > div > div > p:nth-of-type(10) > strong > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
+          },
+          {
+            "url": "https://strensiq.com/getting-started-on-strensiq",
+            "selector": "div > div > div > div > div > p:nth-of-type(10) > strong > a"
+          },
+          {
+            "url": "https://strensiq.com/life-with-strensiq",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 168, 225)"
+        },
+        "to": {
+          "backgroundColor": "rgb(0, 93, 85)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div > div > a"
+          },
+          {
+            "url": "https://strensiq.com/404",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div > div > a"
+          }
+        ]
+      }
+    ],
+    "notes": "Primary pill-less square buttons (radius 0): blue #00a8e1 (Sign Up), lime #dfdf00 (Events); outline buttons white-on-teal invert to white bg/teal text on hover; teal outline invert to teal bg/white text"
+  },
+  "systemComponents": [
+    {
+      "id": "site-header",
+      "pages": 19,
+      "evidence": "header.site-header + #mobile-header on every chrome page; utility row (ISI, PI, PPI, IFU, Visit HCP Site) + logo + mega-nav 4 items + Sign Up / Events buttons; position absolute over hero with black→transparent gradient"
+    },
+    {
+      "id": "isi-tray",
+      "pages": 19,
+      "evidence": ".isi-sticky / .isi-banner / .isi-expand-toggle (+/-) fixed bottom tray; full ISI (#ISI) in-flow before footer"
+    },
+    {
+      "id": "site-footer",
+      "pages": 19,
+      "evidence": "footer.hpp-dtc-footer teal; Alexion logo, legal copy, Legal/Terms/Contact/Cookie Policy/Your Privacy Choices, Quick links (3 CTAs), Connect on social"
+    },
+    {
+      "id": "social-rail",
+      "pages": 19,
+      "evidence": "hpp-dtc-m-sidebar fixed right rail"
+    },
+    {
+      "id": "exit-interstitial",
+      "pages": 19,
+      "evidence": "#cookieModal Bootstrap modal in raw HTML: \"You are leaving Strensiq.com\" (internal = HCP site, external = third party); main.js binds every a[href*=\"https://\"]:not(.pdf) without .ignore-popup"
+    },
+    {
+      "id": "hpp-patient-support-promo",
+      "pages": 5,
+      "evidence": "hpp-dtc-m-hpp-patient-support (OneSource promo, h2 HPP PATIENT SUPPORT, CTA LEARN MORE ABOUT ONESOURCE™)"
+    },
+    {
+      "id": "looking-for-cta-band",
+      "pages": 5,
+      "evidence": "hpp-dtc-looking-for-resources teal CTA band"
+    }
+  ],
+  "iconFont": {
+    "family": "FontAwesome",
+    "version": "4.7.0",
+    "file": null,
+    "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+    "glyphs": [
+      {
+        "class": "fa fa-angle-right",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "FontAwesome",
+        "count": 38,
+        "sources": [
+          "https://strensiq.com/",
+          "https://strensiq.com/",
+          "https://strensiq.com/404"
+        ]
+      }
+    ]
+  },
+  "voice": {
+    "heroHeadline": "11 Years of supporting patients with HPP",
+    "heroLede": "STRENSIQ® (asfotase alfa) is the first and only prescription medicine used to treat people with perinatal/infantile- and juvenile-onset hypophosphatasia (HPP).",
+    "firstParagraph": "Hear about the journey forward from people being treated with STRENSIQ.",
+    "ctas": [
+      "SIGN UP",
+      "REQUEST A STRENSIQ PATIENT STARTER KIT",
+      "LEARN MORE ABOUT ONESOURCE™"
+    ],
+    "links": [
+      "What is HPP?",
+      "How STRENSIQ works",
+      "Request a starter kit",
+      "How to use STRENSIQ"
+    ],
+    "quote": "When I think about the journey that Quinn has been on and continues on, I see him finding his sense of independence—every day, every week, every year. — Kara, Caregiver HPP STAR",
+    "heroImage": {
+      "page": "index",
+      "kind": "illustration (yellow car on road, CELEBRATING ELEVEN YEARS badge)",
+      "note": "home hero is the anniversary variant (styles/anniversary.css)"
+    },
+    "heroMedium": null
+  },
+  "crossPromo": {
+    "onesource": "Alexion OneSource™ patient support (alexiononesource.com) promoted on 5+ pages",
+    "hcp": "Visit HCP Site (strensiq-hcp.com) in utility bar"
+  },
+  "register": "brand"
+}

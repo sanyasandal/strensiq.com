@@ -1,0 +1,667 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T10:05:30.821Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "events",
+  "url": "https://strensiq.com/events",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T10:05:30.821Z",
+  "finalUrl": "https://strensiq.com/events",
+  "title": "STRENSIQ® (asfotase alfa) | Events on HPP and STRENSIQ",
+  "description": "Educational events for those living with hypophosphatasia (HPP) and their loved ones. Please see Important Safety Information and full Prescribing Information, including Boxed WARNING.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Juliana, Living with HPP"
+    },
+    {
+      "tag": "h1",
+      "text": "Join us for thenext strensiqperspectives event"
+    },
+    {
+      "tag": "h1",
+      "text": "Upcoming Events"
+    },
+    {
+      "tag": "h3",
+      "text": "Quick links"
+    },
+    {
+      "tag": "h3",
+      "text": "Connect on social"
+    }
+  ],
+  "body": [
+    "Attend a free webinar or in-person event to learn more about hypophosphatasia (HPP) and STRENSIQ® (asfotase alfa) from healthcare professionals experienced in HPP, hear from people living with or caring for someone with HPP, and connect with others impacted by HPP.",
+    "STRENSIQ is a prescription medicine used to treat people with perinatal/infantile- and juvenile-onset hypophosphatasia (HPP). Please note that these programs are intended for US patients and caregivers only. For information on Alexion programs for healthcare professionals, please visit https://strensiq-hcp.com."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Important Safety Info",
+      "href": "/important-safety-information"
+    },
+    {
+      "label": "Prescribing Info",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Prescribing Info",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Instructions for Use",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf"
+    },
+    {
+      "label": "Visit HCP Site",
+      "href": "https://strensiq-hcp.com/"
+    },
+    {
+      "label": "WHAT IS HPP?",
+      "href": "/what-is-hpp"
+    },
+    {
+      "label": "WHAT IS STRENSIQ?",
+      "href": "/what-is-strensiq"
+    },
+    {
+      "label": "GETTING STARTED ON STRENSIQ",
+      "href": "/getting-started-on-strensiq"
+    },
+    {
+      "label": "LIFE WITH STRENSIQ",
+      "href": "#"
+    },
+    {
+      "label": "Sign Up",
+      "href": "/sign-up.html"
+    },
+    {
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "label": "https://strensiq-hcp.com",
+      "href": "https://strensiq-hcp.com/"
+    },
+    {
+      "label": "All",
+      "href": null
+    },
+    {
+      "label": "In-Person",
+      "href": null
+    },
+    {
+      "label": "Virtual",
+      "href": null
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information and Patient Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Information",
+      "href": "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Request a STRENSIQ Patient Starter Kit",
+      "href": "/getting-started-on-strensiq/request-a-starter-kit"
+    },
+    {
+      "label": "How to use STRENSIQ",
+      "href": "/life-with-strensiq/how-to-use-strensiq"
+    },
+    {
+      "label": "Register for an HPP event",
+      "href": "/events"
+    },
+    {
+      "label": "Additional support through OneSource™",
+      "href": "https://alexiononesource.com/"
+    },
+    {
+      "label": "Legal",
+      "href": "https://alexion.com/Legal#legalstatement"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "https://alexion.com/Legal#termsofuse"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://alexion.com/contact-alexion"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+    },
+    {
+      "label": "Your Privacy Choices",
+      "href": "https://do-not-sell-my-personal-information.astrazeneca.com/"
+    }
+  ],
+  "links": [
+    "https://strensiq.com/important-safety-information",
+    "https://alexion.com/documents/strensiq_uspi.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+    "https://strensiq-hcp.com/",
+    "https://strensiq.com/",
+    "https://strensiq.com/sign-up",
+    "https://strensiq.com/events",
+    "https://strensiq.com/what-is-hpp",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+    "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+    "https://strensiq.com/getting-started-on-strensiq/resources",
+    "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+    "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+    "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+    "https://strensiq.com/life-with-strensiq/faqs",
+    "https://strensiq.com/life-with-strensiq/hpp-star",
+    "https://strensiq.com/what-is-strensiq",
+    "https://strensiq.com/getting-started-on-strensiq",
+    "https://strensiq.com/events#",
+    "https://strensiq.com/sign-up.html",
+    "https://strensiq.com/events#hppandalp",
+    "https://strensiq.com/events#signsandsymptoms",
+    "https://strensiq.com/events#howitsdiagnosed",
+    "https://strensiq.com/events#specialistswhocanhelp",
+    "https://facebook.com/Strensiq",
+    "https://alexiononesource.com/strensiq",
+    "https://hppregistry.com/",
+    "https://alexiononesource.com/",
+    "https://instagram.com/strensiq_asfotase_alfa",
+    "https://youtube.com/channel/UClrGbdno8N6kKW6va-0_hhQ",
+    "https://alexion.com/",
+    "https://alexion.com/Legal#legalstatement",
+    "https://alexion.com/Legal#privacynotice",
+    "https://alexion.com/Legal#termsofuse",
+    "https://alexion.com/contact-alexion",
+    "https://policy.cookiereports.com/42ea041a-en-gb.html",
+    "https://do-not-sell-my-personal-information.astrazeneca.com/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--green.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/icons/arrowdown-icon.svg",
+        "alt": "Dropdown icon",
+        "w": 240,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 27
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-hands-icon.svg",
+        "alt": "",
+        "w": 26,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-location-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-calendar-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 22
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-share-icon.svg",
+        "alt": "",
+        "w": 29,
+        "h": 29
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/events/STRQ_Name_8879-desktop.png",
+        "alt": "",
+        "w": 1600,
+        "h": 1138
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/events/unmask-logo2.png",
+        "alt": "",
+        "w": 1044,
+        "h": 411
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/events/arrow-right-rounded-blue.svg",
+        "alt": "",
+        "w": 26,
+        "h": 25
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/events/expand-event-arrow-down.svg",
+        "alt": "",
+        "w": 17,
+        "h": 12
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/events/arrow-right-rounded-blue.svg",
+        "alt": "",
+        "w": 26,
+        "h": 25
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/facebook-icon.svg",
+        "alt": "Facebook",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/instagram-icon.svg",
+        "alt": "Instagram",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/youtube-icon.svg",
+        "alt": "Youtube",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/alexion-logo.svg",
+        "alt": "Alexion",
+        "w": 176,
+        "h": 48
+      }
+    ],
+    "allImgCount": 18,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--blue": "#00A8E1",
+    "--indigo": "#6610f2",
+    "--purple": "#6f42c1",
+    "--pink": "#e83e8c",
+    "--red": "#dc3545",
+    "--orange": "#fd7e14",
+    "--yellow": "#ffc107",
+    "--green": "#69BE28",
+    "--teal": "#20c997",
+    "--cyan": "#17a2b8",
+    "--white": "#FFFFFF",
+    "--gray": "#6c757d",
+    "--gray-dark": "#343a40",
+    "--primary": "#00A8E1",
+    "--secondary": "#6c757d",
+    "--success": "#28a745",
+    "--info": "#17a2b8",
+    "--warning": "#ffc107",
+    "--danger": "#dc3545",
+    "--light": "#f8f9fa",
+    "--dark": "#343a40",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-sans-serif": "\"Helvetica Neue\", helvetica, arial, sans-serif",
+    "--font-family-monospace": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+    "--dark-green": "#005D55",
+    "--custom-yellow": "#dfdf00",
+    "--isi-padding": "30px",
+    "--isi-max-width": "1200px",
+    "--swiper-navigation-top-offset": "30%",
+    "--swiper-theme-color": "#5C5C5C",
+    "--vh": "9px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 5,
+    "mainTextLen": 1386,
+    "realImageCount": 18,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 3,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=12394708503732214968;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmACYpKVMbdkBg0Z_bPr2UvjymvKBHtPqRNUiQ;_dc_time=1796637925;cid=CAQS4gEAogo4dRWpjNDaNyHify8BLmJQYY9yS48dsbMUSmXPCy0FS4nLTbNWaf7iXr-0iFL6QQvemqG7OorzGV7iYDoVa4BCgNqRvUM73IqSPAo8rQa5UXMRkRjMvP6SaW38zG5wDQ1vNgFbPWvuF6vR5mtSwVxLHSZuI5TCYEK6ILZ0gcgrLVjMU1XR4zKCRfoKvz50SB_H6kNPUBsDEA4cyU_EeNoWbr58aGYLQz9uvW1nLlk3079vmNoHosyBMH1uJ4nR-Yxc4VEip2KVoqgu_I_TF1Uh35nC4vzqvBJTYfr1fZOe;eps=AHas8cCo7t1X2i5ferWZeh0llKyIHHqAyYgR--hseLF9tY4_DMynM8cZUnCPB9xBdkbU1dosWX7XipquJSHWhh3j6u6MtbZeTA9gxmIjz-sg5GEmrg;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 42,
+        "hits": 1,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=12394708503732214968;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmACYpKVMbdkBg0Z_bPr2UvjymvKBHtPqRNUiQ;_dc_time=1796637925;cid=CAQS4gEAogo4dRWpjNDaNyHify8BLmJQYY9yS48dsbMUSmXPCy0FS4nLTbNWaf7iXr-0iFL6QQvemqG7OorzGV7iYDoVa4BCgNqRvUM73IqSPAo8rQa5UXMRkRjMvP6SaW38zG5wDQ1vNgFbPWvuF6vR5mtSwVxLHSZuI5TCYEK6ILZ0gcgrLVjMU1XR4zKCRfoKvz50SB_H6kNPUBsDEA4cyU_EeNoWbr58aGYLQz9uvW1nLlk3079vmNoHosyBMH1uJ4nR-Yxc4VEip2KVoqgu_I_TF1Uh35nC4vzqvBJTYfr1fZOe;eps=AHas8cCo7t1X2i5ferWZeh0llKyIHHqAyYgR--hseLF9tY4_DMynM8cZUnCPB9xBdkbU1dosWX7XipquJSHWhh3j6u6MtbZeTA9gxmIjz-sg5GEmrg;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "snowcompan400821.jitterbit.net",
+        "path": "/apis/1.0.0/events",
+        "query": [
+          "apikey"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://snowcompan400821.jitterbit.net/apis/1.0.0/events",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gtm",
+          "ibt",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "connect.facebook.net",
+        "count": 4
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 3
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 3
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "count": 1
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 1
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq"
+      },
+      {
+        "marker": "data-jd-modal-trigger",
+        "href": null
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#legalstatement"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#privacynotice"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#termsofuse"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/contact-alexion"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 6,
+      "thirdPartyScriptHosts": 7,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/events.png",
+  "renderedHtml": "pages/events.html",
+  "slots": {
+    "type": "listing",
+    "archetype": false,
+    "headline": {
+      "text": "Join us for thenext strensiqperspective…",
+      "source": "_computed-styles.json lime heading",
+      "selector": "main > section:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > h1"
+    },
+    "sections": [
+      {
+        "tag": "h2",
+        "text": "Juliana, Living with HPP"
+      },
+      {
+        "tag": "h1",
+        "text": "Join us for thenext strensiqperspectives event"
+      },
+      {
+        "tag": "h1",
+        "text": "Upcoming Events"
+      }
+    ],
+    "subheads": 0,
+    "modules": [
+      "site-header",
+      "isi-tray",
+      "site-footer",
+      "social-rail",
+      "hero-split",
+      "exit-interstitial"
+    ],
+    "forms": 0,
+    "media": {
+      "imgs": 18,
+      "wistia": 0
+    },
+    "note": "events list client-rendered from jitterbit API (empty at capture)"
+  }
+}

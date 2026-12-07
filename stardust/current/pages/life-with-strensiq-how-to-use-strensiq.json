@@ -1,0 +1,1092 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T10:05:18.579Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "life-with-strensiq-how-to-use-strensiq",
+  "url": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T10:05:18.579Z",
+  "finalUrl": "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+  "title": "STRENSIQ® (asfotase alfa) | How to Use STRENSIQ",
+  "description": "STRENSIQ is an injection that can be taken at home or on the go. Please see Important Safety Information and full Prescribing Information, including Boxed WARNING.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "live with confidence"
+    },
+    {
+      "tag": "h2",
+      "text": "HOW STRENSIQ IS DOSED"
+    },
+    {
+      "tag": "h3",
+      "text": "Strensiq Injection How-To"
+    },
+    {
+      "tag": "h2",
+      "text": "PREPARING FOR SELF-INJECTION"
+    },
+    {
+      "tag": "h5",
+      "text": "Ask questions"
+    },
+    {
+      "tag": "h5",
+      "text": "Set a routine"
+    },
+    {
+      "tag": "h5",
+      "text": "Monitor at first"
+    },
+    {
+      "tag": "h3",
+      "text": "Record important HPP information on a medical alert card. In the event of an emergency, this card can quickly communicate your condition and specific needs to medical personnel."
+    },
+    {
+      "tag": "h2",
+      "text": "OUR STRENSIQ ROUTINE"
+    },
+    {
+      "tag": "h2",
+      "text": "TIPS FOR SMOOTH INJECTION"
+    },
+    {
+      "tag": "h5",
+      "text": "Recommended injection sites"
+    },
+    {
+      "tag": "h2",
+      "text": "RESOURCES FOR INJECTION-SITE REACTIONS (ISRs)"
+    },
+    {
+      "tag": "h5",
+      "text": "ISRs may appear as:"
+    },
+    {
+      "tag": "h3",
+      "text": "WHAT TO DO IF YOU EXPERIENCE AN ISR"
+    },
+    {
+      "tag": "h3",
+      "text": "MANAGING ISRs"
+    },
+    {
+      "tag": "h2",
+      "text": "STRENSIQ INJECTION RESOURCES"
+    },
+    {
+      "tag": "h5",
+      "text": "Injection starter kit"
+    },
+    {
+      "tag": "h5",
+      "text": "Injection IQ"
+    },
+    {
+      "tag": "h3",
+      "text": "OneSource™ Case Managers are always available to talk through questions or concerns about injections. Reach out at 1.888.765.4747, OneSource@alexion.com, or AlexionOneSource.com."
+    },
+    {
+      "tag": "h3",
+      "text": "FINDING INJECTION COURAGE"
+    },
+    {
+      "tag": "h2",
+      "text": "LOOKING FOR MORE STRENSIQ TIPS?"
+    },
+    {
+      "tag": "h3",
+      "text": "Quick links"
+    },
+    {
+      "tag": "h3",
+      "text": "Connect on social"
+    }
+  ],
+  "body": [
+    "Important Safety Info",
+    "Prescribing Info",
+    "Patient Prescribing Info",
+    "Instructions for Use",
+    "Visit HCP Site",
+    "WHAT IS HPP?",
+    "WHAT IS STRENSIQ? How STRENSIQ works How STRENSIQ helps",
+    "How STRENSIQ works",
+    "How STRENSIQ helps",
+    "GETTING STARTED ON STRENSIQ Request a starter kit Resources STRENSIQ Videos Connect with an HPP STAR",
+    "Request a starter kit",
+    "Resources",
+    "STRENSIQ Videos",
+    "Connect with an HPP STAR",
+    "LIFE WITH STRENSIQ How to use STRENSIQ Tips for using STRENSIQ Frequently Asked Questions Share your HPP journey",
+    "How to use STRENSIQ",
+    "Tips for using STRENSIQ",
+    "Frequently Asked Questions",
+    "Share your HPP journey",
+    "KARA, CAREGIVER HPP STAR AND QUINN, WHO LIVES WITH HPP",
+    "STRENSIQ® (asfotase alfa) is an injection given under the skin (called a subcutaneous injection) and can be conveniently taken at home or wherever you go.",
+    "Hear how people learned to inject STRENSIQ with confidence.",
+    "STRENSIQ is dosed in milligrams based on weight. You and your doctor will decide which dosage and treatment schedule are right for you. As your weight changes, your dosage may also change depending on your doctor’s recommendations.",
+    "It is important to use STRENSIQ as described in the Patient Prescribing Information and Instructions for Use, or as instructed by your doctor, nurse, and/or pharmacist.",
+    "HPP STARs share how to properly inject STRENSIQ.",
+    "Some people with hypophosphatasia (HPP) may feel like the condition takes away their independence.",
+    "Self-injecting STRENSIQ can take back some of this lost independence. Controlling injections can be empowering for some people, but it can also seem like a scary step to take. To prepare for self-injections, consider the following ideas:",
+    "If your doctor decides you or someone you care for is ready to self-inject STRENSIQ, do not hesitate to ask questions. It is important to ensure everyone involved is comfortable making this transition.",
+    "Establishing a routine can help someone adapt to remembering their injections. For example, some may prefer to inject in the morning before eating breakfast, while others may wish to inject at night before going to bed.",
+    "It may also be beneficial for a caregiver to monitor the first few self-injections. Having someone who is familiar with the injection process may relieve some anxiety about self-injecting.",
+    "Quinn and I have our STRENSIQ routine. He retrieves the vials while I prepare syringes and supplies. Depending upon the site, either he or I do the injection.”",
+    "Kara, Caregiver HPP STAR",
+    "Whether you are injecting STRENSIQ into yourself or someone you care for, it’s normal to feel anxious.",
+    "An important part of the process is for you to feel confident injecting STRENSIQ. If you need anything clarified about injection, don’t be afraid to ask questions or have your doctor review something more than once.",
+    "STRENSIQ can be injected under the skin of the stomach area, upper arms, upper legs, or buttocks.",
+    "STRENSIQ should not be injected into the buttocks for infants.",
+    "Choose a different area each time you inject to help avoid irritation at the injection site.",
+    "Do not inject STRENSIQ into skin that is red, hot, or swollen.",
+    "Speak with your nurse, doctor, and/or pharmacist for more information on where to inject STRENSIQ.",
+    "STRENSIQ may cause serious side effects, including serious allergic (hypersensitivity) reactions and skin thickening or pits at the injection site (lipodystrophy).",
+    "You may experience ISRs, which are painful, itchy, or swollen skin after injecting STRENSIQ® (asfotase alfa). A local skin injection-site reaction is one of the most common side effects of STRENSIQ.",
+    "Red skin patches",
+    "Bruising",
+    "Color change",
+    "Pain",
+    "Itching",
+    "Thinning",
+    "Swelling",
+    "Pits",
+    "Bumps",
+    "Hardening/thickening of the skin",
+    "DOWNLOAD ISR BROCHURE",
+    "It may help to take a photo of the injection-site reaction(s) to show your or your loved one’s doctor.",
+    "You can also describe it using these prompts:",
+    "Where is the reaction?",
+    "What does it feel like?",
+    "How soon after an injection do you notice it?",
+    "How large is it?",
+    "How long does it typically last before going away?",
+    "While these reactions may be temporarily unpleasant, in most cases, they can be manageable and may resolve within a week. If you experience an ISR, OneSource™ is here for you.",
+    "Visit OneSource™ or call 1.888.765.4747 for additional information and support.",
+    "If you experience an ISR, you should discuss it with your doctor. OneSource is not a substitute for medical advice.",
+    "In your first shipment of STRENSIQ, you will receive an injection starter kit. This kit provides an injection supply mat, injection site tracker and calendar, and other tools that will help establish a routine with STRENSIQ.",
+    "Read a complete guide on injecting STRENSIQ into yourself or someone you care for.",
+    "Caregiver HPP STAR Kara and her son Quinn learn to inject STRENSIQ with confidence.",
+    "It’s normal to feel uneasy about fitting STRENSIQ into your routine. Check out more tips to help you feel confident as you begin and continue treatment.",
+    "What is the most important information I should know about STRENSIQ® (asfotase alfa)? STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions. Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:",
+    "difficulty breathing",
+    "choking sensation",
+    "swelling of your eyes, lips, or tongue",
+    "dizziness",
+    "nausea or vomiting",
+    "fever",
+    "headache",
+    "sweating",
+    "feeling irritable",
+    "chills",
+    "skin redness",
+    "skin rash or hives",
+    "itching or numbness of the tongue, lips, cheeks, or gums",
+    "What are the other possible side effects of STRENSIQ? STRENSIQ may cause other serious side effects, including:",
+    "skin thickening or pits at the injection site (lipodystrophy). Lipodystrophy is common and has happened after several months in people treated with STRENSIQ.",
+    "calcium build-up in the eyes and kidneys. People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ.",
+    "immune-related effects. You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite.",
+    "The most common side effects of STRENSIQ include local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects.",
+    "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:",
+    "have had an allergic reaction to STRENSIQ.",
+    "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby.",
+    "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ.",
+    "Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.",
+    "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to www.hppregistry.com",
+    "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+    "INDICATION",
+    "What is STRENSIQ? STRENSIQ® (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP).",
+    "Please see the full Prescribing Information and Patient Information, including Boxed WARNING regarding severe allergic (hypersensitivity) reaction.",
+    "What is the most important information I should know about STRENSIQ® (asfotase alfa)? STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions. Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:",
+    "difficulty breathing",
+    "choking sensation",
+    "swelling of your eyes, lips, or tongue",
+    "dizziness",
+    "nausea or vomiting",
+    "fever",
+    "headache",
+    "sweating",
+    "feeling irritable",
+    "chills",
+    "skin redness",
+    "skin rash or hives",
+    "itching or numbness of the tongue, lips, cheeks, or gums",
+    "What are the other possible side effects of STRENSIQ? STRENSIQ may cause other serious side effects, including:",
+    "skin thickening or pits at the injection site (lipodystrophy). Lipodystrophy is common and has happened after several months in people treated with STRENSIQ.",
+    "calcium build-up in the eyes and kidneys. People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ.",
+    "immune-related effects. You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite.",
+    "The most common side effects of STRENSIQ include local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects.",
+    "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:",
+    "have had an allergic reaction to STRENSIQ.",
+    "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby.",
+    "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ.",
+    "Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.",
+    "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to www.hppregistry.com",
+    "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+    "INDICATION",
+    "What is STRENSIQ? STRENSIQ (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP).",
+    "Please see the full Prescribing Information and Patient Information, including Boxed WARNING regarding severe allergic (hypersensitivity) reaction.",
+    "Request a STRENSIQ Patient Starter Kit",
+    "How to use STRENSIQ",
+    "Register for an HPP event",
+    "Additional support through OneSource™",
+    "This website is intended for US audiences only. The views and experiences expressed on STRENSIQ.com are solely those of the patients or their caregivers. Individual results may vary. ALEXION, STRENSIQ, and the OneSource logo are registered trademarks and OneSource is a trademark of Alexion Pharmaceuticals, Inc. © 2026, Alexion Pharmaceuticals, Inc. All rights reserved. US/STQ-H/0104 03/26 V2",
+    "Legal",
+    "Terms of Use",
+    "Contact Us",
+    "Cookie Policy",
+    "Your Privacy Choices"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Important Safety Info",
+      "href": "/important-safety-information"
+    },
+    {
+      "label": "Prescribing Info",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Prescribing Info",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Instructions for Use",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf"
+    },
+    {
+      "label": "Visit HCP Site",
+      "href": "https://strensiq-hcp.com/"
+    },
+    {
+      "label": "WHAT IS HPP?",
+      "href": "/what-is-hpp"
+    },
+    {
+      "label": "WHAT IS STRENSIQ?",
+      "href": "/what-is-strensiq"
+    },
+    {
+      "label": "GETTING STARTED ON STRENSIQ",
+      "href": "/getting-started-on-strensiq"
+    },
+    {
+      "label": "LIFE WITH STRENSIQ",
+      "href": "#"
+    },
+    {
+      "label": "Sign Up",
+      "href": "/sign-up.html"
+    },
+    {
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "label": "HOW TO USE STRENSIQ",
+      "href": null
+    },
+    {
+      "label": "Patient Prescribing Information",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Instructions for Use",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf"
+    },
+    {
+      "label": "medical alert card",
+      "href": "/-/media/strensiq_com_redesign/pdfs/STRQ_MedicalCardDigital_LabelUpdate_FINAL_082624.pdf"
+    },
+    {
+      "label": "DOWNLOAD ISR BROCHURE",
+      "href": "/-/media/strensiq_com_redesign/pdfs/ALEX_STRQ_24_DIGITALSlimJim_FINAL_091224.pdf"
+    },
+    {
+      "label": "OneSource™",
+      "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=lifewithstrensiq_link"
+    },
+    {
+      "label": "1.888.765.4747",
+      "href": "tel:1.888.765.4747"
+    },
+    {
+      "label": "DOWNLOAD GUIDE",
+      "href": "/-/media/strensiq_com_redesign/pdfs/STRQ_InjectionIQ_Layout_Digital_FINAL_091224.pdf"
+    },
+    {
+      "label": "1.888.765.4747,",
+      "href": "tel:1.888.765.4747"
+    },
+    {
+      "label": "OneSource@alexion.com,",
+      "href": "mailto:OneSource@alexion.com"
+    },
+    {
+      "label": "AlexionOneSource.com",
+      "href": "https://alexiononesource.com/"
+    },
+    {
+      "label": "TIPS FOR USING STRENSIQ",
+      "href": "/life-with-strensiq/tips-for-using-strensiq.html"
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information and Patient Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Information",
+      "href": "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Request a STRENSIQ Patient Starter Kit",
+      "href": "/getting-started-on-strensiq/request-a-starter-kit"
+    },
+    {
+      "label": "How to use STRENSIQ",
+      "href": "/life-with-strensiq/how-to-use-strensiq"
+    },
+    {
+      "label": "Register for an HPP event",
+      "href": "/events"
+    },
+    {
+      "label": "Additional support through OneSource™",
+      "href": "https://alexiononesource.com/"
+    },
+    {
+      "label": "Legal",
+      "href": "https://alexion.com/Legal#legalstatement"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "https://alexion.com/Legal#termsofuse"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://alexion.com/contact-alexion"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+    },
+    {
+      "label": "Your Privacy Choices",
+      "href": "https://do-not-sell-my-personal-information.astrazeneca.com/"
+    }
+  ],
+  "links": [
+    "https://strensiq.com/important-safety-information",
+    "https://alexion.com/documents/strensiq_uspi.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+    "https://strensiq-hcp.com/",
+    "https://strensiq.com/",
+    "https://strensiq.com/sign-up",
+    "https://strensiq.com/events",
+    "https://strensiq.com/what-is-hpp",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+    "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+    "https://strensiq.com/getting-started-on-strensiq/resources",
+    "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+    "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+    "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+    "https://strensiq.com/life-with-strensiq/faqs",
+    "https://strensiq.com/life-with-strensiq/hpp-star",
+    "https://strensiq.com/what-is-strensiq",
+    "https://strensiq.com/getting-started-on-strensiq",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#",
+    "https://strensiq.com/sign-up.html",
+    "https://strensiq.com/life-with-strensiq/sign-up",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#hppandalp",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#signsandsymptoms",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#howitsdiagnosed",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#specialistswhocanhelp",
+    "https://facebook.com/Strensiq",
+    "https://alexiononesource.com/strensiq",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#howitsdosed",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#injectiontips",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#resources",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq#selfinjection",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/STRQ_MedicalCardDigital_LabelUpdate_FINAL_082624.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/ALEX_STRQ_24_DIGITALSlimJim_FINAL_091224.pdf",
+    "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=lifewithstrensiq_link",
+    "tel:1.888.765.4747",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/STRQ_InjectionIQ_Layout_Digital_FINAL_091224.pdf",
+    "mailto:OneSource@alexion.com",
+    "https://alexiononesource.com/",
+    "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq.html",
+    "https://hppregistry.com/",
+    "https://instagram.com/strensiq_asfotase_alfa",
+    "https://youtube.com/channel/UClrGbdno8N6kKW6va-0_hhQ",
+    "https://alexion.com/",
+    "https://alexion.com/Legal#legalstatement",
+    "https://alexion.com/Legal#privacynotice",
+    "https://alexion.com/Legal#termsofuse",
+    "https://alexion.com/contact-alexion",
+    "https://policy.cookiereports.com/42ea041a-en-gb.html",
+    "https://do-not-sell-my-personal-information.astrazeneca.com/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--green.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/icons/arrowdown-icon.svg",
+        "alt": "Dropdown icon",
+        "w": 240,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 27
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-hands-icon.svg",
+        "alt": "",
+        "w": 26,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-location-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-calendar-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 22
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-share-icon.svg",
+        "alt": "",
+        "w": 29,
+        "h": 29
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/hero-1920.png",
+        "alt": "",
+        "w": 1920,
+        "h": 1077
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/components/internal-nav/jump-btn.svg",
+        "alt": "Jump Btn",
+        "w": 62,
+        "h": 62
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/STRENSIQdosage.svg",
+        "alt": "",
+        "w": 628,
+        "h": 324
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/HowtoUseSGB.svg",
+        "alt": "",
+        "w": 461,
+        "h": 633
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/strensiq_injection_video_feature.jpg",
+        "alt": "",
+        "w": 2732,
+        "h": 1132
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/questions.svg",
+        "alt": "",
+        "w": 160,
+        "h": 160
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/clock.svg",
+        "alt": "",
+        "w": 160,
+        "h": 160
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/magnifier.svg",
+        "alt": "",
+        "w": 144,
+        "h": 144
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/record.svg",
+        "alt": "",
+        "w": 84,
+        "h": 84
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/life-with.png",
+        "alt": "life-with",
+        "w": 642,
+        "h": 642
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/tick.svg",
+        "alt": "",
+        "w": 57,
+        "h": 57
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/circles.svg",
+        "alt": "",
+        "w": 48,
+        "h": 48
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/no.svg",
+        "alt": "",
+        "w": 54,
+        "h": 54
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/injection-sites.svg",
+        "alt": "",
+        "w": 367,
+        "h": 499
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/isrs.svg",
+        "alt": "",
+        "w": 273,
+        "h": 299
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/isrs.svg",
+        "alt": "",
+        "w": 273,
+        "h": 299
+      },
+      {
+        "src": "https://strensiq.com/Content/Alexion_strensiq_com_redesign/images/how-to-use-strensiq/injection.svg",
+        "alt": "",
+        "w": 708,
+        "h": 548
+      },
+      {
+        "src": "https://strensiq.com/Content/Alexion_strensiq_com_redesign/images/how-to-use-strensiq/injection.svg",
+        "alt": "",
+        "w": 708,
+        "h": 548
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/OS_talk_icon.svg",
+        "alt": "",
+        "w": 85,
+        "h": 85
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/how-to-use-strensiq/asset-10.png",
+        "alt": "",
+        "w": 1366,
+        "h": 566
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/facebook-icon.svg",
+        "alt": "Facebook",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/instagram-icon.svg",
+        "alt": "Instagram",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/youtube-icon.svg",
+        "alt": "Youtube",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/alexion-logo.svg",
+        "alt": "Alexion",
+        "w": 176,
+        "h": 48
+      },
+      {
+        "src": "https://embed-ssl.wistia.com/deliveries/56a8f80516becfb48779769bdb32918d.webp?image_crop_resized=946x528",
+        "alt": "Video Thumbnail",
+        "w": 709,
+        "h": 396
+      },
+      {
+        "src": "https://embed-ssl.wistia.com/deliveries/5a1aa52f051b02d4a9cd5a287a50b59a.webp?image_crop_resized=945x528",
+        "alt": "Video Thumbnail",
+        "w": 708,
+        "h": 396
+      },
+      {
+        "src": "https://embed-ssl.wistia.com/deliveries/56a8f80516becfb48779769bdb32918d.webp?image_crop_resized=946x528",
+        "alt": "Video Thumbnail",
+        "w": 709,
+        "h": 396
+      }
+    ],
+    "allImgCount": 39,
+    "cssBackgrounds": [],
+    "modals": [
+      "Press O for more optionsClick for sound @keyframes VOLUME_SMALL_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } @keyframes VOLUME_LARGE_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } .volume__small-wave { animation: VOLUME_SMALL_WAVE_FLASH 2s infinite; opacity: 0; } .volume__large-wave { animation: VOLUME_LARGE_WAVE_FLASH 2s infinite .3s; opacity: 0; } 7:16 @media (prefers-reduced-motion: no-preference) { @keyframes w-control-bar-fade-in { 0% { opacity: 0; transform: translateX(50%) translateY(10px); } 100% { opacity: 1; transform: translateX(50%) translateY(0px); } } } #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset{font-size:14px;} #wistia_chrome_23 #wistia_grid_85_wrapper div.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper span.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper label.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper fieldset.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper button.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper img.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper a.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper svg.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper p.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper a.w-css-reset{border:0;} #wistia_chrome_23 #wistia_grid_85_wrapper h1.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper h2.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper h3.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper p.w-css-reset{margin:1.4em 0;} #wistia_chrome_23 #wistia_grid_85_wrapper a.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper span.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper svg.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper ol.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper ul:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper ol:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper li:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper ul:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper ol:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper li:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper label.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_23 #wistia_grid_85_wrapper button.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_85_wrapper img.w-css-reset{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset button::-moz-focus-inner{border: 0;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree {font-size:14px;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree div{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree span{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree label{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree fieldset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree button{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree img{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree a{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree svg{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree p{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree a{border:0;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree h1{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree h2{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree h3{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree p{margin:1.4em 0;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree a{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree span{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree svg{display:inline;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ol{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ul:before{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ol:before{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree li:before{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ul:after{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree ol:after{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree li:after{display:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree label{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree button{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree img{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-tree button::-moz-focus-inner{border: 0;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-max-width-none-important{max-width:none!important} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-button-important{border-radius:0!important;color:var(--wistia-player-icon-color)!important;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-css-reset-dialog-button-important{border-radius:0!important;color:#fff!important;} #wistia_chrome_23 #wistia_grid_85_wrapper .w-big-play-button:focus-visible{box-shadow:inset 0 0 0 2px #ffffff, inset 0 0 0 4px #101014!important;} #wistia_grid_85_wrapper{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;font-family:Arial,sans-serif;font-size:14px;height:100%;position:relative;text-align:left;width:100%;} #wistia_grid_85_wrapper *{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;} #wistia_grid_85_above{position:relative;} #wistia_grid_85_main{display:block;height:100%;position:relative;} #wistia_grid_85_behind{height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_85_center{height:100%;overflow:hidden;position:relative;width:100%;} #wistia_grid_85_front{display:none;height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_85_top_inside{position:absolute;left:0;top:0;width:100%;} #wistia_grid_85_top{width:100%;position:absolute;bottom:0;left:0;} #wistia_grid_85_bottom_inside{position:absolute;left:0;bottom:0;width:100%;} #wistia_grid_85_bottom{width:100%;position:absolute;top:0;left:0;} #wistia_grid_85_left_inside{height:100%;position:absolute;left:0;top:0;} #wistia_grid_85_left{height:100%;position:absolute;right:0;top:0;} #wistia_grid_85_right_inside{height:100%;right:0;position:absolute;top:0;} #wistia_grid_85_right{height:100%;left:0;position:absolute;top:0;} #wistia_grid_85_below{position:relative;}",
+      "Press O for more optionsClick for sound @keyframes VOLUME_SMALL_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } @keyframes VOLUME_LARGE_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } .volume__small-wave { animation: VOLUME_SMALL_WAVE_FLASH 2s infinite; opacity: 0; } .volume__large-wave { animation: VOLUME_LARGE_WAVE_FLASH 2s infinite .3s; opacity: 0; } 17:15 @media (prefers-reduced-motion: no-preference) { @keyframes w-control-bar-fade-in { 0% { opacity: 0; transform: translateX(50%) translateY(10px); } 100% { opacity: 1; transform: translateX(50%) translateY(0px); } } } #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset{font-size:14px;} #wistia_chrome_26 #wistia_grid_142_wrapper div.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper span.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper label.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper fieldset.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper button.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper img.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper a.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper svg.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper p.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper a.w-css-reset{border:0;} #wistia_chrome_26 #wistia_grid_142_wrapper h1.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper h2.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper h3.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper p.w-css-reset{margin:1.4em 0;} #wistia_chrome_26 #wistia_grid_142_wrapper a.w-css-reset{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper span.w-css-reset{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper svg.w-css-reset{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper ol.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper ul:before.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper ol:before.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper li:before.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper ul:after.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper ol:after.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper li:after.w-css-reset{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper label.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_26 #wistia_grid_142_wrapper button.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_26 #wistia_grid_142_wrapper img.w-css-reset{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset button::-moz-focus-inner{border: 0;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree {font-size:14px;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree div{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree span{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree label{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree fieldset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree button{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree img{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree a{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree svg{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree p{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree a{border:0;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree h1{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree h2{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree h3{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree p{margin:1.4em 0;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree a{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree span{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree svg{display:inline;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ol{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ul:before{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ol:before{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree li:before{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ul:after{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree ol:after{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree li:after{display:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree label{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree button{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree img{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-tree button::-moz-focus-inner{border: 0;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-max-width-none-important{max-width:none!important} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-button-important{border-radius:0!important;color:var(--wistia-player-icon-color)!important;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-css-reset-dialog-button-important{border-radius:0!important;color:#fff!important;} #wistia_chrome_26 #wistia_grid_142_wrapper .w-big-play-button:focus-visible{box-shadow:inset 0 0 0 2px #ffffff, inset 0 0 0 4px #101014!important;} #wistia_grid_142_wrapper{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;font-family:Arial,sans-serif;font-size:14px;height:100%;position:relative;text-align:left;width:100%;} #wistia_grid_142_wrapper *{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;} #wistia_grid_142_above{position:relative;} #wistia_grid_142_main{display:block;height:100%;position:relative;} #wistia_grid_142_behind{height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_142_center{height:100%;overflow:hidden;position:relative;width:100%;} #wistia_grid_142_front{display:none;height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_142_top_inside{position:absolute;left:0;top:0;width:100%;} #wistia_grid_142_top{width:100%;position:absolute;bottom:0;left:0;} #wistia_grid_142_bottom_inside{position:absolute;left:0;bottom:0;width:100%;} #wistia_grid_142_bottom{width:100%;position:absolute;top:0;left:0;} #wistia_grid_142_left_inside{height:100%;position:absolute;left:0;top:0;} #wistia_grid_142_left{height:100%;position:absolute;right:0;top:0;} #wistia_grid_142_right_inside{height:100%;right:0;position:absolute;top:0;} #wistia_grid_142_right{height:100%;left:0;position:absolute;top:0;} #wistia_grid_142_below{position:relative;}",
+      "Press O for more optionsClick for sound @keyframes VOLUME_SMALL_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } @keyframes VOLUME_LARGE_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } .volume__small-wave { animation: VOLUME_SMALL_WAVE_FLASH 2s infinite; opacity: 0; } .volume__large-wave { animation: VOLUME_LARGE_WAVE_FLASH 2s infinite .3s; opacity: 0; } 7:16 @media (prefers-reduced-motion: no-preference) { @keyframes w-control-bar-fade-in { 0% { opacity: 0; transform: translateX(50%) translateY(10px); } 100% { opacity: 1; transform: translateX(50%) translateY(0px); } } } #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset{font-size:14px;} #wistia_chrome_29 #wistia_grid_78_wrapper div.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper span.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper label.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper fieldset.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper button.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper img.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper a.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper svg.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper p.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper a.w-css-reset{border:0;} #wistia_chrome_29 #wistia_grid_78_wrapper h1.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper h2.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper h3.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper p.w-css-reset{margin:1.4em 0;} #wistia_chrome_29 #wistia_grid_78_wrapper a.w-css-reset{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper span.w-css-reset{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper svg.w-css-reset{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper ol.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper ul:before.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper ol:before.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper li:before.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper ul:after.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper ol:after.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper li:after.w-css-reset{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper label.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_29 #wistia_grid_78_wrapper button.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_29 #wistia_grid_78_wrapper img.w-css-reset{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset button::-moz-focus-inner{border: 0;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree {font-size:14px;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree div{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree span{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree label{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree fieldset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree button{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree img{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree a{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree svg{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree p{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree a{border:0;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree h1{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree h2{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree h3{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree p{margin:1.4em 0;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree a{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree span{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree svg{display:inline;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ol{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ul:before{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ol:before{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree li:before{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ul:after{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree ol:after{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree li:after{display:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree label{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree button{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree img{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-tree button::-moz-focus-inner{border: 0;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-max-width-none-important{max-width:none!important} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-button-important{border-radius:0!important;color:var(--wistia-player-icon-color)!important;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-css-reset-dialog-button-important{border-radius:0!important;color:#fff!important;} #wistia_chrome_29 #wistia_grid_78_wrapper .w-big-play-button:focus-visible{box-shadow:inset 0 0 0 2px #ffffff, inset 0 0 0 4px #101014!important;} #wistia_grid_78_wrapper{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;font-family:Arial,sans-serif;font-size:14px;height:100%;position:relative;text-align:left;width:100%;} #wistia_grid_78_wrapper *{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;} #wistia_grid_78_above{position:relative;} #wistia_grid_78_main{display:block;height:100%;position:relative;} #wistia_grid_78_behind{height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_78_center{height:100%;overflow:hidden;position:relative;width:100%;} #wistia_grid_78_front{display:none;height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_78_top_inside{position:absolute;left:0;top:0;width:100%;} #wistia_grid_78_top{width:100%;position:absolute;bottom:0;left:0;} #wistia_grid_78_bottom_inside{position:absolute;left:0;bottom:0;width:100%;} #wistia_grid_78_bottom{width:100%;position:absolute;top:0;left:0;} #wistia_grid_78_left_inside{height:100%;position:absolute;left:0;top:0;} #wistia_grid_78_left{height:100%;position:absolute;right:0;top:0;} #wistia_grid_78_right_inside{height:100%;right:0;position:absolute;top:0;} #wistia_grid_78_right{height:100%;left:0;position:absolute;top:0;} #wistia_grid_78_below{position:relative;}"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--blue": "#00A8E1",
+    "--indigo": "#6610f2",
+    "--purple": "#6f42c1",
+    "--pink": "#e83e8c",
+    "--red": "#dc3545",
+    "--orange": "#fd7e14",
+    "--yellow": "#ffc107",
+    "--green": "#69BE28",
+    "--teal": "#20c997",
+    "--cyan": "#17a2b8",
+    "--white": "#FFFFFF",
+    "--gray": "#6c757d",
+    "--gray-dark": "#343a40",
+    "--primary": "#00A8E1",
+    "--secondary": "#6c757d",
+    "--success": "#28a745",
+    "--info": "#17a2b8",
+    "--warning": "#ffc107",
+    "--danger": "#dc3545",
+    "--light": "#f8f9fa",
+    "--dark": "#343a40",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-sans-serif": "\"Helvetica Neue\", helvetica, arial, sans-serif",
+    "--font-family-monospace": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+    "--dark-green": "#005D55",
+    "--custom-yellow": "#dfdf00",
+    "--isi-padding": "30px",
+    "--isi-max-width": "1200px",
+    "--vh": "9px"
+  },
+  "_signals": {
+    "filteredInterstitials": 1,
+    "distinctHeadings": 23,
+    "mainTextLen": 111404,
+    "realImageCount": 36,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3c5joowduw.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 4629,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/medias/3c5joowduw.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/38x4ro5yp3.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 6216,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/medias/38x4ro5yp3.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/38x4ro5yp3.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 7608,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/captions/38x4ro5yp3.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_gsid",
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 3,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=12092824719115894528;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBj_P-KqvJil_yS78JY3U91z-A7cQeBDug22Q;_dc_time=1796637913;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 42,
+        "hits": 1,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=12092824719115894528;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBj_P-KqvJil_yS78JY3U91z-A7cQeBDug22Q;_dc_time=1796637913;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3c5joowduw.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "status": 200,
+        "bytes": 1366,
+        "hits": 2,
+        "example": "https://fast.wistia.com/embed/medias/3c5joowduw.m3u8",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/38x4ro5yp3.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "status": 200,
+        "bytes": 1364,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/medias/38x4ro5yp3.m3u8",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "distillery.wistia.com",
+        "path": "/x",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 3,
+        "example": "https://distillery.wistia.com/x",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "pipedream.wistia.com",
+        "path": "/mput",
+        "query": [
+          "topic"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 2,
+        "hits": 2,
+        "example": "https://pipedream.wistia.com/mput",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "fast.wistia.com",
+        "count": 8
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 4
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 1
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "count": 1
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 1
+      },
+      {
+        "host": "browser.sentry-cdn.com",
+        "count": 1
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 3,
+    "triggers": [
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=lifewithstrensiq_link"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=lifewithstrensiq_link"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#legalstatement"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#privacynotice"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#termsofuse"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/contact-alexion"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 11,
+      "thirdPartyScriptHosts": 9,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/life-with-strensiq-how-to-use-strensiq.png",
+  "renderedHtml": "pages/life-with-strensiq-how-to-use-strensiq.html",
+  "slots": {
+    "type": "article",
+    "archetype": false,
+    "headline": {
+      "text": "live with confidence",
+      "source": "_computed-styles.json lime heading",
+      "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(2) > div > div > h3"
+    },
+    "sections": [
+      {
+        "tag": "h2",
+        "text": "HOW STRENSIQ IS DOSED"
+      },
+      {
+        "tag": "h2",
+        "text": "PREPARING FOR SELF-INJECTION"
+      },
+      {
+        "tag": "h2",
+        "text": "OUR STRENSIQ ROUTINE"
+      },
+      {
+        "tag": "h2",
+        "text": "TIPS FOR SMOOTH INJECTION"
+      },
+      {
+        "tag": "h2",
+        "text": "RESOURCES FOR INJECTION-SITE REACTIONS (ISRs)"
+      },
+      {
+        "tag": "h2",
+        "text": "STRENSIQ INJECTION RESOURCES"
+      },
+      {
+        "tag": "h2",
+        "text": "LOOKING FOR MORE STRENSIQ TIPS?"
+      }
+    ],
+    "subheads": 7,
+    "modules": [
+      "site-header",
+      "isi-tray",
+      "site-footer",
+      "social-rail",
+      "hero-split",
+      "page-subnav",
+      "icon-columns",
+      "quote-band",
+      "video-promo-band",
+      "exit-interstitial"
+    ],
+    "forms": 0,
+    "media": {
+      "imgs": 36,
+      "wistia": 2
+    }
+  }
+}

@@ -1,0 +1,3478 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T09:59:48.788Z",
+    "script": "style-census.mjs",
+    "readArtifacts": [
+      "https://strensiq.com/"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "synthesizedInputs": [],
+    "failed": []
+  },
+  "pages": {
+    "https://strensiq.com/": {
+      "360": {
+        "title": "STRENSIQ® (asfotase alfa) | Official Patient Website",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 1123,
+          "visible": 318
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "What is HPP?",
+            "selector": "body > section > div:nth-of-type(1) > h3",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "20.8px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 51)"
+          },
+          {
+            "tag": "h2",
+            "text": "11 Years of supporting patients with HPP",
+            "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > h2",
+            "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "24px",
+            "letterSpacing": "1.47px",
+            "textTransform": "uppercase",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h4",
+            "text": "LET’S CONNECT",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h4",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "27px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "WHICH BEST DESCRIBES YOU?",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+            "fontFamily": "druk-bold, sans-serif",
+            "fontSize": "70px",
+            "fontWeight": "400",
+            "lineHeight": "56px",
+            "letterSpacing": "3px",
+            "textTransform": "uppercase",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "HPP Support",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "30px",
+            "fontWeight": "400",
+            "lineHeight": "30px",
+            "letterSpacing": "0.6px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 93, 85)"
+          },
+          {
+            "tag": "h3",
+            "text": "courage TO USE Strensiq",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > h3",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "30px",
+            "fontWeight": "400",
+            "lineHeight": "30px",
+            "letterSpacing": "0.6px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 93, 85)"
+          },
+          {
+            "tag": "h2",
+            "text": "Life with strensiq",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > h2",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "38px",
+            "fontWeight": "400",
+            "lineHeight": "38px",
+            "letterSpacing": "2px",
+            "textTransform": "uppercase",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Quick links",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h3",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "26px",
+            "letterSpacing": "1px",
+            "textTransform": "none",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Connect on social",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "26px",
+            "letterSpacing": "1px",
+            "textTransform": "none",
+            "color": "rgb(223, 223, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "selector": "#anniversary > div:nth-of-type(2) > p",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "18px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgba(255, 255, 255, 0.95)"
+          },
+          {
+            "tag": "p",
+            "text": "Hear about the journey forward from peo…",
+            "selector": "#wistia-nbtg3apoiz-2 > div > p",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "700",
+            "lineHeight": "18px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Explore support options, find helpful d…",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > p",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "500",
+            "lineHeight": "26px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "STRENSIQ is an injectable prescription …",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > p",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "500",
+            "lineHeight": "26px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "When I think about the journey that Qui…",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > p:nth-of-type(1)",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "500",
+            "lineHeight": "26px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Kara, Caregiver HPP STAR",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > p:nth-of-type(2)",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "26px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "What is the most important information …",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(1)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "What are the other possible side effect…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(2)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "22px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "The most common side effects of STRENSI…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(3)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "You will begin receiving STRENSIQ under…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(4)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "Tell your healthcare provider about all…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(5)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "There is a registry for people who use …",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.16px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Sign Up",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 2,
+            "backgroundColor": "rgb(0, 168, 225)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "0px",
+            "padding": "9px 8px 6px",
+            "border": "1px solid rgb(0, 168, 225)",
+            "borderColor": "rgb(0, 168, 225)",
+            "boxShadow": "none",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.12px",
+            "hover": {
+              "backgroundColor": "rgb(0, 168, 225)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(0, 168, 225)",
+              "boxShadow": "none",
+              "changed": false
+            }
+          },
+          {
+            "text": "Events",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "count": 1,
+            "backgroundColor": "rgb(223, 223, 0)",
+            "color": "rgb(0, 93, 85)",
+            "borderRadius": "0px",
+            "padding": "9px 8px 6px",
+            "border": "1px solid rgb(223, 223, 0)",
+            "borderColor": "rgb(223, 223, 0)",
+            "boxShadow": "none",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.12px",
+            "hover": {
+              "backgroundColor": "rgb(223, 223, 0)",
+              "color": "rgb(0, 93, 85)",
+              "borderColor": "rgb(223, 223, 0)",
+              "boxShadow": "none",
+              "changed": false
+            }
+          },
+          {
+            "text": "HPP Resources",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+            "count": 2,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 93, 85)",
+            "borderRadius": "0px",
+            "padding": "5px 10px",
+            "border": "1px solid rgb(0, 93, 85)",
+            "borderColor": "rgb(0, 93, 85)",
+            "boxShadow": "none",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.6px",
+            "hover": {
+              "backgroundColor": "rgb(0, 93, 85)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Important Safety Info",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(0, 150, 200)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": null
+          },
+          {
+            "text": "HOME",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "count": 1,
+            "color": "rgb(223, 223, 0)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": null
+          },
+          {
+            "text": "WHAT IS HPP?",
+            "selector": "nav > ul > li:nth-of-type(2) > a",
+            "count": 11,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "500",
+            "hover": null
+          },
+          {
+            "text": "Visit HCP Site",
+            "selector": "nav > ul > li:nth-of-type(6) > a",
+            "count": 1,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": null
+          },
+          {
+            "text": "HPP AND ALP",
+            "selector": "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+            "count": 4,
+            "color": "rgb(0, 93, 85)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": null
+          },
+          {
+            "text": "www.hppregistry.com",
+            "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+            "count": 2,
+            "color": "rgb(17, 61, 203)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": null
+          },
+          {
+            "text": "Prescribing Information and Patient Inf…",
+            "selector": "div > div > div > div > div > p:nth-of-type(10) > strong > a",
+            "count": 3,
+            "color": "rgb(17, 61, 203)",
+            "textDecoration": "underline",
+            "fontWeight": "700",
+            "hover": null
+          },
+          {
+            "text": "Request a STRENSIQ Patient Starter Kit",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": null
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "#mobile-header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 133
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(52, 52, 52)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "fixed",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": -360,
+              "y": 132,
+              "w": 360,
+              "h": 830
+            },
+            "backgroundColor": "rgb(0, 93, 85)",
+            "color": "rgb(52, 52, 52)",
+            "padding": "30px 30px 150px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "absolute",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 7097,
+              "w": 360,
+              "h": 1136
+            },
+            "backgroundColor": "rgb(0, 93, 85)",
+            "color": "rgb(52, 52, 52)",
+            "padding": "50px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "40px",
+            "count": 3,
+            "area": 170400,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "90px",
+            "count": 3,
+            "area": 14700,
+            "sources": [
+              "#quiz > div:nth-of-type(1) > div:nth-of-type(1) > div",
+              "#quiz > div:nth-of-type(2) > div:nth-of-type(1) > div",
+              "#quiz > div:nth-of-type(3) > div:nth-of-type(1) > div"
+            ]
+          },
+          {
+            "value": "100%",
+            "count": 3,
+            "area": 3012,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(2) > div",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 1,
+            "area": 2209,
+            "sources": [
+              "#wistia-nbtg3apoiz-2 > div > span"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(52, 52, 52, 0.05) 0px 0px 2px 2px",
+            "count": 3,
+            "sources": [
+              "nav > ul > li:nth-of-type(3) > ul",
+              "nav > ul > li:nth-of-type(4) > ul",
+              "nav > ul > li:nth-of-type(5) > ul"
+            ]
+          },
+          {
+            "value": "rgba(52, 52, 52, 0.44) 7px 7px 0px 0px",
+            "count": 3,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+            "count": 1,
+            "sources": [
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgba(52, 52, 52, 0.15) 0px 0px 5px 5px",
+            "count": 1,
+            "sources": [
+              "body > section"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics-mobile.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 10…",
+            "count": 1,
+            "area": 108720,
+            "sources": [
+              "#anniversary > div:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "linear-gradient(360deg, rgb(0, 79, 72) 2.6%, rgb(0, 93, 85) 31.26%, rgb(105, 190, 40) 108.12%)",
+            "count": 1,
+            "area": 68400,
+            "sources": [
+              "#anniversary > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "linear-gradient(rgb(0, 43, 39) 0%, rgb(0, 90, 82) 100%)",
+            "count": 1,
+            "area": 47880,
+            "sources": [
+              "#mobile-header"
+            ]
+          },
+          {
+            "value": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+            "count": 1,
+            "area": 8564,
+            "sources": [
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 10,
+            "area": 3196476,
+            "sources": [
+              "body",
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(1) > button > span:nth-of-type(1)",
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(1) > button > span:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(0, 168, 225)",
+            "count": 8,
+            "area": 29929,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+              "body > section > div:nth-of-type(2) > a",
+              "#wistia-nbtg3apoiz-2 > div > span"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 4,
+            "area": 1442790,
+            "sources": [
+              "nav",
+              "body > div:nth-of-type(2) > section:nth-of-type(2)",
+              "body > div:nth-of-type(2) > section:nth-of-type(5)"
+            ]
+          },
+          {
+            "value": "rgb(27, 39, 77)",
+            "count": 2,
+            "area": 51840,
+            "sources": [
+              "#ISI > div:nth-of-type(1) > div:nth-of-type(1) > div",
+              "#ISI > div:nth-of-type(2) > div"
+            ]
+          },
+          {
+            "value": "rgb(0, 74, 67)",
+            "count": 2,
+            "area": 512,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+            ]
+          },
+          {
+            "value": "rgb(227, 227, 227)",
+            "count": 1,
+            "area": 22320,
+            "sources": [
+              "#mobile-header > div:nth-of-type(1) > ul"
+            ]
+          },
+          {
+            "value": "rgb(223, 223, 0)",
+            "count": 1,
+            "area": 3280,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(52, 52, 52)",
+            "count": 81,
+            "sources": [
+              "#quiz > div:nth-of-type(1) > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3) > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 35,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > ul > li:nth-of-type(2) > a",
+              "nav > ul > li:nth-of-type(3) > ul > li:nth-of-type(1) > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 11,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+              "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+              "body > section > div:nth-of-type(3) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(17, 61, 203)",
+            "count": 5,
+            "sources": [
+              "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+              "div > div > div > div > div > p:nth-of-type(10) > strong > a",
+              "div > div > div > div > div > div > p:nth-of-type(6) > a"
+            ]
+          },
+          {
+            "value": "rgb(223, 223, 0)",
+            "count": 5,
+            "sources": [
+              "nav > ul > li:nth-of-type(1) > a",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+              "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > h2"
+            ]
+          },
+          {
+            "value": "rgb(0, 150, 200)",
+            "count": 4,
+            "sources": [
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.55)",
+            "count": 3,
+            "sources": [
+              "nav > ul > li:nth-of-type(3) > a",
+              "nav > ul > li:nth-of-type(4) > a",
+              "nav > ul > li:nth-of-type(5) > a"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.95)",
+            "count": 2,
+            "sources": [
+              "#anniversary > div:nth-of-type(2) > p",
+              "#anniversary > div:nth-of-type(2) > p > sup"
+            ]
+          },
+          {
+            "value": "rgb(52, 52, 51)",
+            "count": 1,
+            "sources": [
+              "body > section > div:nth-of-type(1) > h3"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.75)",
+            "count": 1,
+            "sources": [
+              "#anniversary > span:nth-of-type(2)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgba(150, 150, 150, 0.3)",
+            "count": 5,
+            "sources": [
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(1)",
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(2)",
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgba(232, 232, 232, 0.5)",
+            "count": 5,
+            "sources": [
+              "nav > ul > li:nth-of-type(1)",
+              "nav > ul > li:nth-of-type(2)",
+              "nav > ul > li:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(112, 112, 112)",
+            "count": 4,
+            "sources": [
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+              "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "rgb(234, 234, 234)",
+            "count": 3,
+            "sources": [
+              "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+              "body > section > div:nth-of-type(3) > a:nth-of-type(2)",
+              "body > section > div:nth-of-type(3) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.125)",
+            "count": 3,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 168, 225)",
+            "count": 2,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+              "body > section > div:nth-of-type(2) > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 2,
+            "sources": [
+              "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+              "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+            ]
+          },
+          {
+            "value": "rgb(223, 223, 0)",
+            "count": 1,
+            "sources": [
+              "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 0)",
+            "count": 1,
+            "sources": [
+              "#anniversary > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "sources": [
+              "#mobile-header"
+            ]
+          }
+        ],
+        "customProps": {
+          "--blue": {
+            "declared": "#00A8E1",
+            "computed": "#00A8E1"
+          },
+          "--indigo": {
+            "declared": "#6610f2",
+            "computed": "#6610f2"
+          },
+          "--purple": {
+            "declared": "#6f42c1",
+            "computed": "#6f42c1"
+          },
+          "--pink": {
+            "declared": "#e83e8c",
+            "computed": "#e83e8c"
+          },
+          "--red": {
+            "declared": "#dc3545",
+            "computed": "#dc3545"
+          },
+          "--orange": {
+            "declared": "#fd7e14",
+            "computed": "#fd7e14"
+          },
+          "--yellow": {
+            "declared": "#ffc107",
+            "computed": "#ffc107"
+          },
+          "--green": {
+            "declared": "#69BE28",
+            "computed": "#69BE28"
+          },
+          "--teal": {
+            "declared": "#20c997",
+            "computed": "#20c997"
+          },
+          "--cyan": {
+            "declared": "#17a2b8",
+            "computed": "#17a2b8"
+          },
+          "--white": {
+            "declared": "#FFFFFF",
+            "computed": "#FFFFFF"
+          },
+          "--gray": {
+            "declared": "#6c757d",
+            "computed": "#6c757d"
+          },
+          "--gray-dark": {
+            "declared": "#343a40",
+            "computed": "#343a40"
+          },
+          "--primary": {
+            "declared": "#00A8E1",
+            "computed": "#00A8E1"
+          },
+          "--secondary": {
+            "declared": "#6c757d",
+            "computed": "#6c757d"
+          },
+          "--success": {
+            "declared": "#28a745",
+            "computed": "#28a745"
+          },
+          "--info": {
+            "declared": "#17a2b8",
+            "computed": "#17a2b8"
+          },
+          "--warning": {
+            "declared": "#ffc107",
+            "computed": "#ffc107"
+          },
+          "--danger": {
+            "declared": "#dc3545",
+            "computed": "#dc3545"
+          },
+          "--light": {
+            "declared": "#f8f9fa",
+            "computed": "#f8f9fa"
+          },
+          "--dark": {
+            "declared": "#343a40",
+            "computed": "#343a40"
+          },
+          "--breakpoint-xs": {
+            "declared": "0",
+            "computed": "0"
+          },
+          "--breakpoint-sm": {
+            "declared": "576px",
+            "computed": "576px"
+          },
+          "--breakpoint-md": {
+            "declared": "768px",
+            "computed": "768px"
+          },
+          "--breakpoint-lg": {
+            "declared": "992px",
+            "computed": "992px"
+          },
+          "--breakpoint-xl": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--font-family-sans-serif": {
+            "declared": "\"Helvetica Neue\", helvetica, arial, sans-serif",
+            "computed": "\"Helvetica Neue\", helvetica, arial, sans-serif"
+          },
+          "--font-family-monospace": {
+            "declared": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+            "computed": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+          },
+          "--dark-green": {
+            "declared": "#005D55",
+            "computed": "#005D55"
+          },
+          "--custom-yellow": {
+            "declared": "#dfdf00",
+            "computed": "#dfdf00"
+          },
+          "--isi-padding": {
+            "declared": "30px",
+            "computed": "30px"
+          },
+          "--isi-max-width": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--vh": {
+            "declared": "9px",
+            "computed": "9px"
+          }
+        },
+        "fonts": [
+          {
+            "family": "sweet-sans-pro",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "600",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "800",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "100",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "200",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "200",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "300",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "500",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "800",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "900",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano-sharp",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano-sharp",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "azo-sans-uber",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "FontAwesome",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Druk-bold",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Druk Web",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Inter",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Azo Sans",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "A750-Sans",
+            "weight": "bold",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Druk Web",
+            "weight": "bold",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInterNumbersSemiBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInter",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInter",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "img",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(1) > a > img:nth-of-type(1)",
+            "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+            "inlineSvg": false,
+            "alt": "STRENSIQ",
+            "ariaLabel": null,
+            "class": "mobile-header__logo white",
+            "id": null,
+            "href": "/",
+            "inHomeLink": true,
+            "rect": {
+              "x": 55,
+              "y": 67,
+              "w": 102,
+              "h": 60
+            }
+          }
+        ],
+        "iconFont": {
+          "families": [
+            "FontAwesome"
+          ],
+          "glyphs": [
+            {
+              "class": "fa fa-angle-right",
+              "pseudo": "::before",
+              "codepoint": "U+F105",
+              "fontFamily": "FontAwesome"
+            }
+          ]
+        },
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://strensiq.com/"
+      },
+      "1440": {
+        "title": "STRENSIQ® (asfotase alfa) | Official Patient Website",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 1646,
+          "visible": 309
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "11 Years of supporting patients with HPP",
+            "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > h2",
+            "fontFamily": "druk-bold, \"Arial Black\", sans-serif",
+            "fontSize": "50px",
+            "fontWeight": "400",
+            "lineHeight": "50px",
+            "letterSpacing": "1.47px",
+            "textTransform": "uppercase",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h4",
+            "text": "LET’S CONNECT",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h4",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "27px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "WHICH BEST DESCRIBES YOU?",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+            "fontFamily": "druk-bold, sans-serif",
+            "fontSize": "45px",
+            "fontWeight": "400",
+            "lineHeight": "65px",
+            "letterSpacing": "3px",
+            "textTransform": "uppercase",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "HPP Support",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "28px",
+            "fontWeight": "400",
+            "lineHeight": "28px",
+            "letterSpacing": "0.56px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 93, 85)"
+          },
+          {
+            "tag": "h3",
+            "text": "courage TO USE Strensiq",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > h3",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "28px",
+            "fontWeight": "400",
+            "lineHeight": "28px",
+            "letterSpacing": "0.56px",
+            "textTransform": "uppercase",
+            "color": "rgb(0, 93, 85)"
+          },
+          {
+            "tag": "h2",
+            "text": "Life with strensiq",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > h2",
+            "fontFamily": "Druk-bold, sans-serif",
+            "fontSize": "45px",
+            "fontWeight": "400",
+            "lineHeight": "45px",
+            "letterSpacing": "2px",
+            "textTransform": "uppercase",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Quick links",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h3",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "30px",
+            "letterSpacing": "1px",
+            "textTransform": "none",
+            "color": "rgb(223, 223, 0)"
+          },
+          {
+            "tag": "h3",
+            "text": "Connect on social",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "700",
+            "lineHeight": "30px",
+            "letterSpacing": "1px",
+            "textTransform": "none",
+            "color": "rgb(223, 223, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "STRENSIQ® (asfotase alfa) is the first …",
+            "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > div > p",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgba(255, 255, 255, 0.95)"
+          },
+          {
+            "tag": "p",
+            "text": "Hear about the journey forward from peo…",
+            "selector": "#wistia-nbtg3apoiz-1 > div > p",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Explore support options, find helpful d…",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > p",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "500",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "STRENSIQ is an injectable prescription …",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > p",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "500",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "When I think about the journey that Qui…",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > p:nth-of-type(1)",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "500",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "Kara, Caregiver HPP STAR",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > p:nth-of-type(2)",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "30px",
+            "letterSpacing": "0.1px",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "p",
+            "text": "What is the most important information …",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(1)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "What are the other possible side effect…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(2)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "The most common side effects of STRENSI…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(3)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "You will begin receiving STRENSIQ under…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(4)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "Tell your healthcare provider about all…",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(5)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          },
+          {
+            "tag": "p",
+            "text": "There is a registry for people who use …",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6)",
+            "fontFamily": "azo-sans-web, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "lineHeight": "26px",
+            "letterSpacing": "0.18px",
+            "textTransform": "none",
+            "color": "rgb(52, 52, 52)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Sign Up",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 1,
+            "backgroundColor": "rgb(0, 168, 225)",
+            "color": "rgb(255, 255, 255)",
+            "borderRadius": "0px",
+            "padding": "9px 8px 6px",
+            "border": "0px none rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "boxShadow": "none",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1px",
+            "hover": {
+              "backgroundColor": "rgb(0, 132, 177)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Events",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "count": 1,
+            "backgroundColor": "rgb(223, 223, 0)",
+            "color": "rgb(0, 93, 85)",
+            "borderRadius": "0px",
+            "padding": "9px 8px 6px",
+            "border": "0px none rgb(0, 93, 85)",
+            "borderColor": "rgb(0, 93, 85)",
+            "boxShadow": "none",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1px",
+            "hover": {
+              "backgroundColor": "rgb(189, 189, 0)",
+              "color": "rgb(0, 93, 85)",
+              "borderColor": "rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "HPP Resources",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+            "count": 2,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 93, 85)",
+            "borderRadius": "0px",
+            "padding": "5px 23px",
+            "border": "1px solid rgb(0, 93, 85)",
+            "borderColor": "rgb(0, 93, 85)",
+            "boxShadow": "none",
+            "fontFamily": "azo-sans-web, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "textTransform": "uppercase",
+            "letterSpacing": "1.6px",
+            "hover": {
+              "backgroundColor": "rgb(0, 93, 85)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(0, 93, 85)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Important Safety Info",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "count": 10,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Visit HCP Site",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+            "count": 5,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "700",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "www.hppregistry.com",
+            "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+            "count": 2,
+            "color": "rgb(17, 61, 203)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(17, 61, 203)",
+              "borderColor": "rgb(17, 61, 203)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Prescribing Information and Patient Inf…",
+            "selector": "div > div > div > div > div > p:nth-of-type(10) > strong > a",
+            "count": 3,
+            "color": "rgb(17, 61, 203)",
+            "textDecoration": "underline",
+            "fontWeight": "700",
+            "hover": null
+          },
+          {
+            "text": "Request a STRENSIQ Patient Starter Kit",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": null
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 132
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(52, 52, 52)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "absolute",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 4154,
+              "w": 1440,
+              "h": 416
+            },
+            "backgroundColor": "rgb(0, 93, 85)",
+            "color": "rgb(52, 52, 52)",
+            "padding": "46px 0px 63px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "\"Azo Sans\"",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "40px",
+            "count": 3,
+            "area": 338670,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "90px",
+            "count": 3,
+            "area": 36300,
+            "sources": [
+              "#quiz > div:nth-of-type(1) > div:nth-of-type(1) > div",
+              "#quiz > div:nth-of-type(2) > div:nth-of-type(1) > div",
+              "#quiz > div:nth-of-type(3) > div:nth-of-type(1) > div"
+            ]
+          },
+          {
+            "value": "100%",
+            "count": 3,
+            "area": 3012,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(2) > div",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 1,
+            "area": 2209,
+            "sources": [
+              "#wistia-nbtg3apoiz-1 > div > span"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(52, 52, 52, 0.44) 7px 7px 0px 0px",
+            "count": 3,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+            "count": 1,
+            "sources": [
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 100%)",
+            "count": 1,
+            "area": 973440,
+            "sources": [
+              "#anniversary"
+            ]
+          },
+          {
+            "value": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+            "count": 1,
+            "area": 190620,
+            "sources": [
+              "header"
+            ]
+          },
+          {
+            "value": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+            "count": 1,
+            "area": 155084,
+            "sources": [
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 168, 225)",
+            "count": 8,
+            "area": 72699,
+            "sources": [
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+              "body > div:nth-of-type(1)",
+              "#wistia-nbtg3apoiz-1 > div > span"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 5,
+            "area": 7152750,
+            "sources": [
+              "body",
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 3,
+            "area": 2557440,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2)",
+              "body > div:nth-of-type(2) > section:nth-of-type(5)",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(27, 39, 77)",
+            "count": 2,
+            "area": 116000,
+            "sources": [
+              "#ISI > div:nth-of-type(1) > div:nth-of-type(1) > div",
+              "#ISI > div:nth-of-type(2) > div"
+            ]
+          },
+          {
+            "value": "rgb(0, 74, 67)",
+            "count": 2,
+            "area": 512,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span",
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+            ]
+          },
+          {
+            "value": "rgb(13, 125, 137)",
+            "count": 1,
+            "area": 973440,
+            "sources": [
+              "#anniversary"
+            ]
+          },
+          {
+            "value": "rgb(223, 223, 0)",
+            "count": 1,
+            "area": 2886,
+            "sources": [
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(52, 52, 52)",
+            "count": 81,
+            "sources": [
+              "#quiz > div:nth-of-type(1) > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(2) > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3) > div:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 31,
+            "sources": [
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(3) > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 7,
+            "sources": [
+              "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1)",
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > span"
+            ]
+          },
+          {
+            "value": "rgb(17, 61, 203)",
+            "count": 5,
+            "sources": [
+              "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+              "div > div > div > div > div > p:nth-of-type(10) > strong > a",
+              "div > div > div > div > div > div > p:nth-of-type(6) > a"
+            ]
+          },
+          {
+            "value": "rgb(223, 223, 0)",
+            "count": 4,
+            "sources": [
+              "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+              "body > div:nth-of-type(2) > section:nth-of-type(5) > div > div > div:nth-of-type(2) > div > h2",
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h3"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.95)",
+            "count": 2,
+            "sources": [
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > div > p",
+              "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > div > p > sup"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.75)",
+            "count": 1,
+            "sources": [
+              "#anniversary > span:nth-of-type(2)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgba(150, 150, 150, 0.3)",
+            "count": 5,
+            "sources": [
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(1)",
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(2)",
+              "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.125)",
+            "count": 3,
+            "sources": [
+              "#quiz > div:nth-of-type(1)",
+              "#quiz > div:nth-of-type(2)",
+              "#quiz > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 93, 85)",
+            "count": 2,
+            "sources": [
+              "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+              "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+            ]
+          }
+        ],
+        "customProps": {
+          "--blue": {
+            "declared": "#00A8E1",
+            "computed": "#00A8E1"
+          },
+          "--indigo": {
+            "declared": "#6610f2",
+            "computed": "#6610f2"
+          },
+          "--purple": {
+            "declared": "#6f42c1",
+            "computed": "#6f42c1"
+          },
+          "--pink": {
+            "declared": "#e83e8c",
+            "computed": "#e83e8c"
+          },
+          "--red": {
+            "declared": "#dc3545",
+            "computed": "#dc3545"
+          },
+          "--orange": {
+            "declared": "#fd7e14",
+            "computed": "#fd7e14"
+          },
+          "--yellow": {
+            "declared": "#ffc107",
+            "computed": "#ffc107"
+          },
+          "--green": {
+            "declared": "#69BE28",
+            "computed": "#69BE28"
+          },
+          "--teal": {
+            "declared": "#20c997",
+            "computed": "#20c997"
+          },
+          "--cyan": {
+            "declared": "#17a2b8",
+            "computed": "#17a2b8"
+          },
+          "--white": {
+            "declared": "#FFFFFF",
+            "computed": "#FFFFFF"
+          },
+          "--gray": {
+            "declared": "#6c757d",
+            "computed": "#6c757d"
+          },
+          "--gray-dark": {
+            "declared": "#343a40",
+            "computed": "#343a40"
+          },
+          "--primary": {
+            "declared": "#00A8E1",
+            "computed": "#00A8E1"
+          },
+          "--secondary": {
+            "declared": "#6c757d",
+            "computed": "#6c757d"
+          },
+          "--success": {
+            "declared": "#28a745",
+            "computed": "#28a745"
+          },
+          "--info": {
+            "declared": "#17a2b8",
+            "computed": "#17a2b8"
+          },
+          "--warning": {
+            "declared": "#ffc107",
+            "computed": "#ffc107"
+          },
+          "--danger": {
+            "declared": "#dc3545",
+            "computed": "#dc3545"
+          },
+          "--light": {
+            "declared": "#f8f9fa",
+            "computed": "#f8f9fa"
+          },
+          "--dark": {
+            "declared": "#343a40",
+            "computed": "#343a40"
+          },
+          "--breakpoint-xs": {
+            "declared": "0",
+            "computed": "0"
+          },
+          "--breakpoint-sm": {
+            "declared": "576px",
+            "computed": "576px"
+          },
+          "--breakpoint-md": {
+            "declared": "768px",
+            "computed": "768px"
+          },
+          "--breakpoint-lg": {
+            "declared": "992px",
+            "computed": "992px"
+          },
+          "--breakpoint-xl": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--font-family-sans-serif": {
+            "declared": "\"Helvetica Neue\", helvetica, arial, sans-serif",
+            "computed": "\"Helvetica Neue\", helvetica, arial, sans-serif"
+          },
+          "--font-family-monospace": {
+            "declared": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+            "computed": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+          },
+          "--dark-green": {
+            "declared": "#005D55",
+            "computed": "#005D55"
+          },
+          "--custom-yellow": {
+            "declared": "#dfdf00",
+            "computed": "#dfdf00"
+          },
+          "--isi-padding": {
+            "declared": "30px",
+            "computed": "30px"
+          },
+          "--isi-max-width": {
+            "declared": "1200px",
+            "computed": "1200px"
+          },
+          "--vh": {
+            "declared": "9px",
+            "computed": "9px"
+          }
+        },
+        "fonts": [
+          {
+            "family": "sweet-sans-pro",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "600",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "800",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "sweet-sans-pro",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "100",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "100",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "200",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "200",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "300",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "500",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "800",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "900",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "interstate",
+            "weight": "900",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "300",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "new-spirit",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "500",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "600",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Work Sans",
+            "weight": "800",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano-sharp",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "cubano-sharp",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "700",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "700",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "400",
+            "style": "italic",
+            "status": "unloaded"
+          },
+          {
+            "family": "azo-sans-web",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "azo-sans-uber",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "FontAwesome",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Druk-bold",
+            "weight": "400",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "Druk Web",
+            "weight": "700",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Inter",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Azo Sans",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "A750-Sans",
+            "weight": "bold",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "Druk Web",
+            "weight": "bold",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInterNumbersSemiBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInter",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "WistiaPlayerInter",
+            "weight": "400",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [
+          {
+            "tag": "img",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(1) > a > img",
+            "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+            "inlineSvg": false,
+            "alt": "STRENSIQ",
+            "ariaLabel": null,
+            "class": "",
+            "id": null,
+            "href": "/",
+            "inHomeLink": true,
+            "rect": {
+              "x": 128,
+              "y": 17,
+              "w": 167,
+              "h": 98
+            }
+          }
+        ],
+        "iconFont": {
+          "families": [
+            "FontAwesome"
+          ],
+          "glyphs": [
+            {
+              "class": "fa fa-angle-right",
+              "pseudo": "::before",
+              "codepoint": "U+F105",
+              "fontFamily": "FontAwesome"
+            }
+          ]
+        },
+        "consent": {
+          "dismissed": "Accept All"
+        },
+        "finalUrl": "https://strensiq.com/"
+      }
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "pages": 1,
+      "widths": [
+        360,
+        1440
+      ],
+      "measurements": 2
+    },
+    "colors": [
+      {
+        "hex": "#343434",
+        "values": [
+          "rgb(52, 52, 52)",
+          "rgb(52, 52, 51)"
+        ],
+        "weight": 164,
+        "by": {
+          "text": 163,
+          "heading": 1
+        },
+        "roles": [
+          "text"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#quiz > div:nth-of-type(1) > div:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > section > div:nth-of-type(1) > h3",
+            "prop": "heading"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > section > div:nth-of-type(1) > h3",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "values": [
+          "rgb(255, 255, 255)"
+        ],
+        "weight": 124,
+        "bgArea": 10349226,
+        "by": {
+          "text": 66,
+          "link": 35,
+          "background": 15,
+          "button-text": 3,
+          "border": 1,
+          "heading": 4
+        },
+        "roles": [
+          "background"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(2) > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "prop": "link"
+          }
+        ]
+      },
+      {
+        "hex": "#005d55",
+        "values": [
+          "rgb(0, 93, 85)"
+        ],
+        "weight": 47,
+        "bgArea": 4000230,
+        "by": {
+          "text": 18,
+          "background": 7,
+          "link": 4,
+          "border": 4,
+          "button-border": 4,
+          "button-text": 6,
+          "heading": 4
+        },
+        "roles": [
+          "surface"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+            "prop": "link"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2)",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#dfdf00",
+        "values": [
+          "rgb(223, 223, 0)"
+        ],
+        "weight": 24,
+        "bgArea": 6166,
+        "by": {
+          "text": 9,
+          "background": 2,
+          "border": 1,
+          "button-background": 2,
+          "button-border": 1,
+          "heading": 8,
+          "link": 1
+        },
+        "roles": [
+          "secondary",
+          "heading"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > h1",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#00a8e1",
+        "values": [
+          "rgb(0, 168, 225)"
+        ],
+        "weight": 23,
+        "bgArea": 102628,
+        "by": {
+          "background": 16,
+          "border": 2,
+          "button-background": 3,
+          "button-border": 2
+        },
+        "roles": [
+          "primary"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "button-background"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "button-border"
+          }
+        ]
+      },
+      {
+        "hex": "#113dcb",
+        "values": [
+          "rgb(17, 61, 203)"
+        ],
+        "weight": 20,
+        "by": {
+          "text": 10,
+          "link": 10
+        },
+        "roles": [
+          "accent"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div > div > div > div > div > p:nth-of-type(10) > strong > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(6) > a",
+            "prop": "link"
+          }
+        ]
+      },
+      {
+        "hex": "#9696964d",
+        "values": [
+          "rgba(150, 150, 150, 0.3)"
+        ],
+        "weight": 10,
+        "by": {
+          "border": 10
+        },
+        "roles": [
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ul > li:nth-of-type(1)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#0096c8",
+        "values": [
+          "rgb(0, 150, 200)"
+        ],
+        "weight": 8,
+        "by": {
+          "link": 4,
+          "text": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "prop": "link"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#00000020",
+        "values": [
+          "rgba(0, 0, 0, 0.125)"
+        ],
+        "weight": 6,
+        "by": {
+          "border": 6
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#quiz > div:nth-of-type(1)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#e8e8e880",
+        "values": [
+          "rgba(232, 232, 232, 0.5)"
+        ],
+        "weight": 5,
+        "by": {
+          "border": 5
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(1)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#004a43",
+        "values": [
+          "rgb(0, 74, 67)"
+        ],
+        "weight": 4,
+        "bgArea": 1024,
+        "by": {
+          "background": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#1b274d",
+        "values": [
+          "rgb(27, 39, 77)"
+        ],
+        "weight": 4,
+        "bgArea": 167840,
+        "by": {
+          "background": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#ISI > div:nth-of-type(1) > div:nth-of-type(1) > div",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#707070",
+        "values": [
+          "rgb(112, 112, 112)"
+        ],
+        "weight": 4,
+        "by": {
+          "border": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#eaeaea",
+        "values": [
+          "rgb(234, 234, 234)",
+          "rgb(227, 227, 227)"
+        ],
+        "weight": 4,
+        "bgArea": 22320,
+        "by": {
+          "border": 3,
+          "background": 1
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "body > section > div:nth-of-type(3) > a:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#mobile-header > div:nth-of-type(1) > ul",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#fffffff2",
+        "values": [
+          "rgba(255, 255, 255, 0.95)"
+        ],
+        "weight": 4,
+        "by": {
+          "text": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(2) > div > p",
+            "prop": "text"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(2) > p",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffff8c",
+        "values": [
+          "rgba(255, 255, 255, 0.55)"
+        ],
+        "weight": 3,
+        "by": {
+          "text": 3
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "nav > ul > li:nth-of-type(3) > a",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#ffffffbf",
+        "values": [
+          "rgba(255, 255, 255, 0.75)"
+        ],
+        "weight": 2,
+        "by": {
+          "text": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > span:nth-of-type(2)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#0d7d89",
+        "values": [
+          "rgb(13, 125, 137)"
+        ],
+        "weight": 1,
+        "bgArea": 973440,
+        "by": {
+          "background": 1
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#ffff00",
+        "values": [
+          "rgb(255, 255, 0)"
+        ],
+        "weight": 1,
+        "by": {
+          "border": 1
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "#anniversary > div:nth-of-type(2)",
+            "prop": "border"
+          }
+        ]
+      }
+    ],
+    "type": {
+      "families": [
+        {
+          "family": "azo-sans-web",
+          "count": 35,
+          "headings": 7,
+          "text": 24,
+          "buttons": 4
+        },
+        {
+          "family": "Druk-bold",
+          "count": 6,
+          "headings": 6,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "family": "Azo Sans",
+          "count": 5,
+          "headings": 0,
+          "text": 0,
+          "buttons": 5
+        },
+        {
+          "family": "druk-bold",
+          "count": 4,
+          "headings": 4,
+          "text": 0,
+          "buttons": 0
+        }
+      ],
+      "headingFamily": "azo-sans-web",
+      "bodyFamily": "azo-sans-web",
+      "sizes": [
+        {
+          "px": 70,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 50,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 45,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 38,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 30,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 28,
+          "count": 2,
+          "headings": 2,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 24,
+          "count": 1,
+          "headings": 1,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 20,
+          "count": 4,
+          "headings": 4,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 18,
+          "count": 18,
+          "headings": 2,
+          "text": 16,
+          "buttons": 0
+        },
+        {
+          "px": 16,
+          "count": 11,
+          "headings": 1,
+          "text": 6,
+          "buttons": 4
+        },
+        {
+          "px": 14,
+          "count": 5,
+          "headings": 0,
+          "text": 0,
+          "buttons": 5
+        },
+        {
+          "px": 12,
+          "count": 2,
+          "headings": 0,
+          "text": 2,
+          "buttons": 0
+        }
+      ],
+      "weights": [
+        {
+          "weight": "400",
+          "count": 25,
+          "headings": 12,
+          "text": 13,
+          "buttons": 0
+        },
+        {
+          "weight": "700",
+          "count": 18,
+          "headings": 5,
+          "text": 4,
+          "buttons": 9
+        },
+        {
+          "weight": "500",
+          "count": 6,
+          "headings": 0,
+          "text": 6,
+          "buttons": 0
+        },
+        {
+          "weight": "600",
+          "count": 1,
+          "headings": 0,
+          "text": 1,
+          "buttons": 0
+        }
+      ],
+      "levels": {
+        "h1": {
+          "fontSize": 70,
+          "fontWeight": "400",
+          "count": 1,
+          "score": 70
+        },
+        "h2": {
+          "fontSize": 50,
+          "fontWeight": "400",
+          "count": 1,
+          "score": 50
+        },
+        "h3": {
+          "fontSize": 20,
+          "fontWeight": "700",
+          "count": 4,
+          "score": 70
+        },
+        "h4": {
+          "fontSize": 18,
+          "fontWeight": "400",
+          "count": 2,
+          "score": 25.46
+        }
+      }
+    },
+    "motifs": {
+      "radius": {
+        "mode": "100%",
+        "areaMode": "40px",
+        "pill": "50%",
+        "values": [
+          {
+            "value": "100%",
+            "count": 6,
+            "area": 6024,
+            "sources": [
+              {
+                "url": "https://strensiq.com/",
+                "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(1) > button:nth-of-type(2) > div"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(1) > span"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "body > div:nth-of-type(2) > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > a:nth-of-type(2) > span"
+              }
+            ]
+          },
+          {
+            "value": "40px",
+            "count": 6,
+            "area": 509070,
+            "sources": [
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(1)"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(2)"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(3)"
+              }
+            ]
+          },
+          {
+            "value": "90px",
+            "count": 6,
+            "area": 51000,
+            "sources": [
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(1) > div:nth-of-type(1) > div"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(2) > div:nth-of-type(1) > div"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#quiz > div:nth-of-type(3) > div:nth-of-type(1) > div"
+              }
+            ]
+          },
+          {
+            "value": "50%",
+            "count": 2,
+            "area": 4418,
+            "sources": [
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#wistia-nbtg3apoiz-2 > div > span"
+              },
+              {
+                "url": "https://strensiq.com/",
+                "selector": "#wistia-nbtg3apoiz-1 > div > span"
+              }
+            ]
+          }
+        ]
+      },
+      "shadows": [
+        {
+          "value": "rgba(52, 52, 52, 0.44) 7px 7px 0px 0px",
+          "count": 6,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(1)"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(2)"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#quiz > div:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "rgba(52, 52, 52, 0.05) 0px 0px 2px 2px",
+          "count": 3,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "nav > ul > li:nth-of-type(3) > ul"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "nav > ul > li:nth-of-type(4) > ul"
+            },
+            {
+              "url": "https://strensiq.com/",
+              "selector": "nav > ul > li:nth-of-type(5) > ul"
+            }
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset",
+          "count": 2,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            }
+          ]
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(52deg, rgb(255, 255, 206) -0.04%, rgb(249, 249, 164) 36.88%, rgb(224, 224, 8) 111.26%)",
+          "count": 2,
+          "area": 163648,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#anniversary > div:nth-of-type(1) > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "linear-gradient(360deg, rgb(0, 79, 72) 2.6%, rgb(0, 93, 85) 31.26%, rgb(105, 190, 40) 108.12%)",
+          "count": 1,
+          "area": 68400,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#anniversary > div:nth-of-type(2)"
+            }
+          ]
+        },
+        {
+          "value": "linear-gradient(rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+          "count": 1,
+          "area": 190620,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "header"
+            }
+          ]
+        },
+        {
+          "value": "linear-gradient(rgb(0, 43, 39) 0%, rgb(0, 90, 82) 100%)",
+          "count": 1,
+          "area": 47880,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#mobile-header"
+            }
+          ]
+        },
+        {
+          "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics-mobile.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 10…",
+          "count": 1,
+          "area": 108720,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#anniversary > div:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "url(\"https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/-/media/strensiq_com_redesign/homepage/11th%20Anniversary%20Hero%20graphics.png\"), linear-gradient(rgb(0, 79, 72) 0%, rgb(0, 93, 85) 27.17%, rgb(105, 190, 40) 100%)",
+          "count": 1,
+          "area": 973440,
+          "sources": [
+            {
+              "url": "https://strensiq.com/",
+              "selector": "#anniversary"
+            }
+          ]
+        }
+      ]
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 93, 85)"
+        },
+        "to": {
+          "backgroundColor": "rgb(0, 93, 85)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a"
+          },
+          {
+            "url": "https://strensiq.com/",
+            "selector": "div:nth-of-type(2) > section:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(0, 168, 225)"
+        },
+        "to": {
+          "backgroundColor": "rgb(0, 132, 177)"
+        },
+        "count": 1,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(223, 223, 0)"
+        },
+        "to": {
+          "backgroundColor": "rgb(189, 189, 0)"
+        },
+        "count": 1,
+        "sources": [
+          {
+            "url": "https://strensiq.com/",
+            "selector": "header > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+          }
+        ]
+      }
+    ],
+    "logo": {
+      "source": "img",
+      "url": "https://strensiq.com/",
+      "width": 360,
+      "selector": "#mobile-header > div:nth-of-type(2) > div:nth-of-type(1) > a > img:nth-of-type(1)",
+      "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+      "alt": "STRENSIQ",
+      "rect": {
+        "x": 55,
+        "y": 67,
+        "w": 102,
+        "h": 60
+      },
+      "inHomeLink": true
+    },
+    "iconFont": {
+      "families": [
+        "FontAwesome"
+      ],
+      "glyphs": [
+        {
+          "class": "fa fa-angle-right",
+          "pseudo": "::before",
+          "codepoint": "U+F105",
+          "fontFamily": "FontAwesome",
+          "count": 2,
+          "sources": [
+            "https://strensiq.com/",
+            "https://strensiq.com/"
+          ]
+        }
+      ]
+    }
+  }
+}

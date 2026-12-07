@@ -1,0 +1,1695 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T10:11:23.591Z",
+    "mode": "--prep --dynamics",
+    "runs": [
+      {
+        "at": "2026-12-07T09:57Z",
+        "urls": "sitemap form (trailing slash)",
+        "result": "superseded — 17/20 rendered unstyled"
+      },
+      {
+        "at": "2026-12-07T10:08Z",
+        "urls": "slashless nav form via --pages",
+        "result": "authoritative"
+      }
+    ]
+  },
+  "discovery": {
+    "fetchTechnique": "headless",
+    "count": 20,
+    "concurrency": 3,
+    "source": "https://strensiq.com/sitemap.xml",
+    "sitemapCount": 19,
+    "entryAdded": "/",
+    "total": 20,
+    "filteredAsJunk": [],
+    "userChoice": "--prep implies --all (no cap); replica Track B full inventory",
+    "urlForm": {
+      "finding": "Sitemap lists trailing-slash URLs (/what-is-hpp/) but the site links slashless (/what-is-hpp). Pages reference CSS/JS with document-relative paths (Content/... at depth 1, ../Content/... at depth 2), so at the sitemap form the site CSS and JS 404 (e.g. /what-is-hpp/Content/.../main.css = 404) and the page renders unstyled. The capture uses the slashless nav form, which is the form real users reach. Exception: /sign-up uses ../Content and renders at both.",
+      "evidence": [
+        "curl https://strensiq.com/what-is-hpp/Content/Alexion_strensiq_com_redesign/styles/main.css -> 404",
+        "curl https://strensiq.com/Content/Alexion_strensiq_com_redesign/styles/main.css -> 200"
+      ],
+      "canonical": "slashless"
+    },
+    "selected": [
+      "/",
+      "/what-is-hpp",
+      "/what-is-strensiq",
+      "/what-is-strensiq/how-strensiq-works",
+      "/what-is-strensiq/how-strensiq-helps",
+      "/getting-started-on-strensiq",
+      "/getting-started-on-strensiq/request-a-starter-kit",
+      "/getting-started-on-strensiq/resources",
+      "/getting-started-on-strensiq/strensiq-videos",
+      "/getting-started-on-strensiq/peer-connects",
+      "/life-with-strensiq",
+      "/life-with-strensiq/how-to-use-strensiq",
+      "/life-with-strensiq/tips-for-using-strensiq",
+      "/life-with-strensiq/faqs",
+      "/life-with-strensiq/hpp-star",
+      "/sign-up",
+      "/events",
+      "/important-safety-information",
+      "/site-map",
+      "/404"
+    ],
+    "cut": []
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://strensiq.com/favicon.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": []
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 20,
+    "pagesWithSameSiteData": 0,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_r",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/j/collect",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_gaz",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gtm",
+          "ibt",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 15,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "pipedream.wistia.com",
+        "path": "/mput",
+        "query": [
+          "topic"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://pipedream.wistia.com/mput",
+        "pages": 9,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "distillery.wistia.com",
+        "path": "/x",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://distillery.wistia.com/x",
+        "pages": 9,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 3,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "policy.cookiereports.com",
+        "path": "/consent/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://policy.cookiereports.com/consent/",
+        "pages": 3,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/nbtg3apoiz.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/nbtg3apoiz.json",
+        "pages": 2,
+        "examples": [
+          "index",
+          "getting-started-on-strensiq-request-a-starter-kit"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/nbtg3apoiz.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/nbtg3apoiz.json",
+        "pages": 2,
+        "examples": [
+          "index",
+          "getting-started-on-strensiq-request-a-starter-kit"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/nbtg3apoiz.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/nbtg3apoiz.m3u8",
+        "pages": 2,
+        "examples": [
+          "index",
+          "getting-started-on-strensiq-request-a-starter-kit"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p00a;rcb=0;ord=9843033652502;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_nJHcF5jmhbDRFNk_1fHlzj7d5_9IBPsYHg;~oref=https%3A%2F%2Fstrensiq.com%2F",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p00a;rcb=0;ord=9843033652502;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_nJHcF5jmhbDRFNk_1fHlzj7d5_9IBPsYHg;~oref=https%3A%2F%2Fstrensiq.com%2F",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=2601451096300378095;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmD6DQeRuOGGrTnOGw1Cv7b4wGGW3tNRUJIdpg;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p00a;rcb=0;ord=9843033652502;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_nJHcF5jmhbDRFNk_1fHlzj7d5_9IBPsYHg;~oref=https%3A%2F%2Fstrensiq.com%2F",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=2601451096300378095;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmD6DQeRuOGGrTnOGw1Cv7b4wGGW3tNRUJIdpg;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p00a;rcb=0;ord=9843033652502;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_nJHcF5jmhbDRFNk_1fHlzj7d5_9IBPsYHg;~oref=https%3A%2F%2Fstrensiq.com%2F",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1ydl2nws1m.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/1ydl2nws1m.json",
+        "pages": 1,
+        "examples": [
+          "what-is-hpp"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "pages": 1,
+        "examples": [
+          "what-is-hpp"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=14353806078237941505;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmA7I9yJyOqhVhWGaUhGdrJrvp53GoUh1jQ53A;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=14353806078237941505;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmA7I9yJyOqhVhWGaUhGdrJrvp53GoUh1jQ53A;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "pages": 1,
+        "examples": [
+          "what-is-hpp"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1ydl2nws1m.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/1ydl2nws1m.m3u8",
+        "pages": 1,
+        "examples": [
+          "what-is-hpp"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/ob77y2e82u.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/ob77y2e82u.json",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/ob77y2e82u.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/ob77y2e82u.json",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p00;rcb=7;ord=7838038484434;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637898_HOZt_XO57pnbSqTOOMgMKjiUgGQjmpo2RA;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-works",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p00;rcb=7;ord=7838038484434;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637898_HOZt_XO57pnbSqTOOMgMKjiUgGQjmpo2RA;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-works",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=14603397242294737283;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDE34BDaHpSOQbYKRwQBwgXTCohDk7BF_jSyg;_dc_time=1796637898;src=15140623;type=stren00;cat=stq_p00;rcb=7;ord=7838038484434;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637898_HOZt_XO57pnbSqTOOMgMKjiUgGQjmpo2RA;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-works",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=14603397242294737283;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDE34BDaHpSOQbYKRwQBwgXTCohDk7BF_jSyg;_dc_time=1796637898;src=15140623;type=stren00;cat=stq_p00;rcb=7;ord=7838038484434;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637898_HOZt_XO57pnbSqTOOMgMKjiUgGQjmpo2RA;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-works",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/ob77y2e82u.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/ob77y2e82u.m3u8",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p000;rcb=14;ord=8447778646841;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938468~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637899_UsOjIPuYpRZ0BDLAHLqP2b-N1nz5uXz_Cw;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-helps",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p000;rcb=14;ord=8447778646841;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938468~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637899_UsOjIPuYpRZ0BDLAHLqP2b-N1nz5uXz_Cw;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-helps",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=911450982184145144;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDUwhRDfzLzM8GtQTjMTK25Jmz54RzjxAW9jw;_dc_time=1796637899;src=15140623;type=stren00;cat=stq_p000;rcb=14;ord=8447778646841;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938468~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637899_UsOjIPuYpRZ0BDLAHLqP2b-N1nz5uXz_Cw;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-helps",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=911450982184145144;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDUwhRDfzLzM8GtQTjMTK25Jmz54RzjxAW9jw;_dc_time=1796637899;src=15140623;type=stren00;cat=stq_p000;rcb=14;ord=8447778646841;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938468~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637899_UsOjIPuYpRZ0BDLAHLqP2b-N1nz5uXz_Cw;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-strensiq%2Fhow-strensiq-helps",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/n7gkrn9k9p.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/n7gkrn9k9p.m3u8",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/x7dbxri12l.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/x7dbxri12l.m3u8",
+        "pages": 1,
+        "examples": [
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p001;rcb=8;ord=7565668637451;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385423~121284210~123322201~123785233~124324574~124324582;epver=2;dc_random=1796637904_PcJWm66DKF0QjlGB5J1DxjkaeJMSbptysA;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Frequest-a-starter-kit",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p001;rcb=8;ord=7565668637451;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385423~121284210~123322201~123785233~124324574~124324582;epver=2;dc_random=1796637904_PcJWm66DKF0QjlGB5J1DxjkaeJMSbptysA;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Frequest-a-starter-kit",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-request-a-starter-kit"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=10303609879835712920;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBwo_mh_kyHCdWky9KfTkb03Dv2Ueo8mz_A4w;_dc_time=1796637905;src=15140623;type=stren00;cat=stq_p001;rcb=8;ord=7565668637451;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385423~121284210~123322201~123785233~124324574~124324582;epver=2;dc_random=1796637904_PcJWm66DKF0QjlGB5J1DxjkaeJMSbptysA;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Frequest-a-starter-kit",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=10303609879835712920;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBwo_mh_kyHCdWky9KfTkb03Dv2Ueo8mz_A4w;_dc_time=1796637905;src=15140623;type=stren00;cat=stq_p001;rcb=8;ord=7565668637451;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385423~121284210~123322201~123785233~124324574~124324582;epver=2;dc_random=1796637904_PcJWm66DKF0QjlGB5J1DxjkaeJMSbptysA;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Frequest-a-starter-kit",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-request-a-starter-kit"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p002;rcb=17;ord=3593149798037;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637905_8ejAQeWw7ybBgginJOEzj1YL0xHbMMj-_w;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fresources",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p002;rcb=17;ord=3593149798037;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637905_8ejAQeWw7ybBgginJOEzj1YL0xHbMMj-_w;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fresources",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-resources"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=10932458878011061849;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDm7TLwhYh8B0_lpdTznQlK21YUPGKWml60Gw;_dc_time=1796637905;cid=CAQS4gEAogo4dTVasvUT8c-rX5LUC3NQX77rP3gKd09913IEpRpi-2SUv46cf9R69oZPYF5bsiNgJryzBRCLC48pmtFT1KovWfs2Wi9JXH5I_ItRYc-zOHUHMm9BJuBWn2wa9UM_0YdIHJLNR-Wo1vAUuvVBbOV3Q5MI8FMmbrvMwYLvf2DNVBQ9f2-Bx5GiwuqECnmsHtw0HnrE2LZHwaEWSx5j1ub6s8pZ5jjdheDutFiYxD4AhFdfVo9drxUsLhGdJVdQL1_fbx_zjPXy3k3tCgvh7jXQXe5lomChLhxnsQnTThmq;eps=AHas8cB0pmgbdbFEGXZOoWoC6P5SNXXTeDbwIjrX6Ctg-lEETqpRM99qGsLLiwPMbHxNaT_nVsoJtbDRZAL_n_gXcTLqvAR0OnPWlfNdyVLhh5wbtQ;src=15140623;type=stren00;cat=stq_p002;rcb=17;ord=3593149798037;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637905_8ejAQeWw7ybBgginJOEzj1YL0xHbMMj-_w;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fresources",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=10932458878011061849;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmDm7TLwhYh8B0_lpdTznQlK21YUPGKWml60Gw;_dc_time=1796637905;cid=CAQS4gEAogo4dTVasvUT8c-rX5LUC3NQX77rP3gKd09913IEpRpi-2SUv46cf9R69oZPYF5bsiNgJryzBRCLC48pmtFT1KovWfs2Wi9JXH5I_ItRYc-zOHUHMm9BJuBWn2wa9UM_0YdIHJLNR-Wo1vAUuvVBbOV3Q5MI8FMmbrvMwYLvf2DNVBQ9f2-Bx5GiwuqECnmsHtw0HnrE2LZHwaEWSx5j1ub6s8pZ5jjdheDutFiYxD4AhFdfVo9drxUsLhGdJVdQL1_fbx_zjPXy3k3tCgvh7jXQXe5lomChLhxnsQnTThmq;eps=AHas8cB0pmgbdbFEGXZOoWoC6P5SNXXTeDbwIjrX6Ctg-lEETqpRM99qGsLLiwPMbHxNaT_nVsoJtbDRZAL_n_gXcTLqvAR0OnPWlfNdyVLhh5wbtQ;src=15140623;type=stren00;cat=stq_p002;rcb=17;ord=3593149798037;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637905_8ejAQeWw7ybBgginJOEzj1YL0xHbMMj-_w;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fresources",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-resources"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/lwumean70z.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/lwumean70z.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/5ftsyl0rtt.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/5ftsyl0rtt.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/fr2scysowk.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/fr2scysowk.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/3fg9byz5fy.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/3fg9byz5fy.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/v1992ca9s6.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/v1992ca9s6.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/gbkh15moo0.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/gbkh15moo0.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/dsiu21mrco.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/dsiu21mrco.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/zrfdtt4rx0.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/zrfdtt4rx0.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/mtm50f22ga.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/mtm50f22ga.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/jvrk3obesg.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/jvrk3obesg.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/kdpkf3u2h6.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/kdpkf3u2h6.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/dnu6lkzitl.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/dnu6lkzitl.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/il1vfp6x61.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/il1vfp6x61.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/ooziso6506.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/ooziso6506.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/dhim2jwc1e.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/dhim2jwc1e.json",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/fr2scysowk.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/fr2scysowk.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/mtm50f22ga.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/mtm50f22ga.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3fg9byz5fy.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/3fg9byz5fy.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/v1992ca9s6.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/v1992ca9s6.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/dnu6lkzitl.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/dnu6lkzitl.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/zrfdtt4rx0.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/zrfdtt4rx0.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/5ftsyl0rtt.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/5ftsyl0rtt.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/ooziso6506.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/ooziso6506.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/lwumean70z.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/lwumean70z.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/jvrk3obesg.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/jvrk3obesg.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/gbkh15moo0.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/gbkh15moo0.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/kdpkf3u2h6.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/kdpkf3u2h6.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/dsiu21mrco.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/dsiu21mrco.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/il1vfp6x61.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/il1vfp6x61.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/dhim2jwc1e.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/dhim2jwc1e.m3u8",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p003;rcb=16;ord=256791535982;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637911_qfk5jaQfJQFUG_pwdaHmzX4hX202HwVIWQ;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fpeer-connects",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p003;rcb=16;ord=256791535982;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637911_qfk5jaQfJQFUG_pwdaHmzX4hX202HwVIWQ;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fpeer-connects",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-peer-connects"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=11182874470754148961;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmB9RUwlD5_ZOAEkehBgYe1Zq2bmZ7m1bkuHcQ;_dc_time=1796637911;cid=CAQS4gEAogo4dbAqVLqFtULWorm-YH6O1plk6JcoR3RzlBSUxCLv9UceSDg_FRtHmjIkHsMFRSSKUejiir-Nm-2b5vySJ3QqVAUVyyksbhsoRtFUHugyCM8aYZPod6HQPuBVI2L6o_SED2I7lNx8q3esInkfbhex_ILoybchnHJyo9165pEVE86WbuRheYqn9U8vK-7jMoNexFv8PlD_Fc6SAMelb4P0z9ARz8aeaEramfjb3qHp4FSlN8nPTkr2RRLHBn7WdWuhiSgZtoOoU5uhm6sJN8ozgDLJB7K-52g_f_j4D40r;eps=AHas8cCJttWy3ZKujUa4SQfzFoCfMzXTfW-W3WdMcZcac4ZimOefiY-WQCx_fk65XXHt5HJUDuUzp7otTx1Psfbr5W3HXPkp9g9eL6FaGmBAYxLadQ;src=15140623;type=stren00;cat=stq_p003;rcb=16;ord=256791535982;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637911_qfk5jaQfJQFUG_pwdaHmzX4hX202HwVIWQ;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fpeer-connects",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=11182874470754148961;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmB9RUwlD5_ZOAEkehBgYe1Zq2bmZ7m1bkuHcQ;_dc_time=1796637911;cid=CAQS4gEAogo4dbAqVLqFtULWorm-YH6O1plk6JcoR3RzlBSUxCLv9UceSDg_FRtHmjIkHsMFRSSKUejiir-Nm-2b5vySJ3QqVAUVyyksbhsoRtFUHugyCM8aYZPod6HQPuBVI2L6o_SED2I7lNx8q3esInkfbhex_ILoybchnHJyo9165pEVE86WbuRheYqn9U8vK-7jMoNexFv8PlD_Fc6SAMelb4P0z9ARz8aeaEramfjb3qHp4FSlN8nPTkr2RRLHBn7WdWuhiSgZtoOoU5uhm6sJN8ozgDLJB7K-52g_f_j4D40r;eps=AHas8cCJttWy3ZKujUa4SQfzFoCfMzXTfW-W3WdMcZcac4ZimOefiY-WQCx_fk65XXHt5HJUDuUzp7otTx1Psfbr5W3HXPkp9g9eL6FaGmBAYxLadQ;src=15140623;type=stren00;cat=stq_p003;rcb=16;ord=256791535982;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~120213116~120385422~121284210~123322201~124324574~124324582~124689246;epver=2;dc_random=1796637911_qfk5jaQfJQFUG_pwdaHmzX4hX202HwVIWQ;~oref=https%3A%2F%2Fstrensiq.com%2Fgetting-started-on-strensiq%2Fpeer-connects",
+        "pages": 1,
+        "examples": [
+          "getting-started-on-strensiq-peer-connects"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3c5joowduw.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/3c5joowduw.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/38x4ro5yp3.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/38x4ro5yp3.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/38x4ro5yp3.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/38x4ro5yp3.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=12092824719115894528;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBj_P-KqvJil_yS78JY3U91z-A7cQeBDug22Q;_dc_time=1796637913;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=12092824719115894528;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBj_P-KqvJil_yS78JY3U91z-A7cQeBDug22Q;_dc_time=1796637913;src=15140623;type=stren00;cat=stq_p004;rcb=14;ord=3918621013354;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938468~117776795~118131810~119404697~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637913_snUJtZU03XF7MGDu-iCuYs4PZ3DvqnuKZA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhow-to-use-strensiq",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/3c5joowduw.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/3c5joowduw.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/38x4ro5yp3.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/38x4ro5yp3.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-how-to-use-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/medias/upjoknzbll.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/medias/upjoknzbll.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/medias/cxyn00hlwy.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/medias/cxyn00hlwy.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.net",
+        "path": "/embed/medias/iaxk7hepy5.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.net/embed/medias/iaxk7hepy5.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p006;rcb=8;ord=7562717080783;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~119404696~120213116~120385422~123322201~123785232~124324574~124324582~124334915;epver=2;dc_random=1796637917_4LeOZebXAZvezsq6G6o8rxpSNxskj1MzkA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ffaqs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p006;rcb=8;ord=7562717080783;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~119404696~120213116~120385422~123322201~123785232~124324574~124324582~124334915;epver=2;dc_random=1796637917_4LeOZebXAZvezsq6G6o8rxpSNxskj1MzkA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ffaqs",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=13110644880714926631;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBbvlZdG8Ke4yLiEAq1WVb3qLZMD3GziGMqNA;_dc_time=1796637918;cid=CAQS4gEAogo4ddhTTtKLNCiy1WnOSZ5t0wh9ktSMRao5yI3kFWXZ64zksxJcFYieHxVvW2ujq8UX5dx50q66zN0X84_YJWdxFsvIpEvCIsAoS6VPNFty0JwDjyPxQgMdBu67w4kIqOb-k57xm9ur_8twl5wy_O6VpXLmvhFZb390diOAQkPxGLHOMBbx3Xj0kqqEQe8EzpyXVlqEUa5mNyre4Y1RrSsVrs7-OjpxeHAbzv8FwIW3jySFQ5wF470VEg_9il18Npop5QtXc88XO2n_XDFUNMLtU3CK4_ZEYvT81yZt9Mou;eps=AHas8cC9-_OU6hlJgNliQFJv8jh3e3FcL-27CHRs02y2YNRAJYfBvT8ooZVs1JCHCPvl9nyyYqO89qn2ayy9t_m8DPWBWdTXkMn1tjV39Vlgz6hALg;src=15140623;type=stren00;cat=stq_p006;rcb=8;ord=7562717080783;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~119404696~120213116~120385422~123322201~123785232~124324574~124324582~124334915;epver=2;dc_random=1796637917_4LeOZebXAZvezsq6G6o8rxpSNxskj1MzkA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ffaqs",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=13110644880714926631;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBbvlZdG8Ke4yLiEAq1WVb3qLZMD3GziGMqNA;_dc_time=1796637918;cid=CAQS4gEAogo4ddhTTtKLNCiy1WnOSZ5t0wh9ktSMRao5yI3kFWXZ64zksxJcFYieHxVvW2ujq8UX5dx50q66zN0X84_YJWdxFsvIpEvCIsAoS6VPNFty0JwDjyPxQgMdBu67w4kIqOb-k57xm9ur_8twl5wy_O6VpXLmvhFZb390diOAQkPxGLHOMBbx3Xj0kqqEQe8EzpyXVlqEUa5mNyre4Y1RrSsVrs7-OjpxeHAbzv8FwIW3jySFQ5wF470VEg_9il18Npop5QtXc88XO2n_XDFUNMLtU3CK4_ZEYvT81yZt9Mou;eps=AHas8cC9-_OU6hlJgNliQFJv8jh3e3FcL-27CHRs02y2YNRAJYfBvT8ooZVs1JCHCPvl9nyyYqO89qn2ayy9t_m8DPWBWdTXkMn1tjV39Vlgz6hALg;src=15140623;type=stren00;cat=stq_p006;rcb=8;ord=7562717080783;npa=0;auiddc=48121417.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~119404696~120213116~120385422~123322201~123785232~124324574~124324582~124334915;epver=2;dc_random=1796637917_4LeOZebXAZvezsq6G6o8rxpSNxskj1MzkA;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ffaqs",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/iaxk7hepy5.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/iaxk7hepy5.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/upjoknzbll.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/upjoknzbll.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/cxyn00hlwy.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/cxyn00hlwy.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/xmwo6tjp8i.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/xmwo6tjp8i.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/captions/xmwo6tjp8i.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/captions/xmwo6tjp8i.json",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p005;rcb=13;ord=9276858694797;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~121284210~123322201~123785234~124324574~124324582;epver=2;dc_random=1796637918_Ew-2tepiKiZsLwkDYBs3kL-0zzDgUCXr8Q;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ftips-for-using-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p005;rcb=13;ord=9276858694797;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~121284210~123322201~123785234~124324574~124324582;epver=2;dc_random=1796637918_Ew-2tepiKiZsLwkDYBs3kL-0zzDgUCXr8Q;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ftips-for-using-strensiq",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=18014476449255483327;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBXhHuDUVmxwtj_1XeqH1F4LOlPahUvJHpA5A;_dc_time=1796637919;cid=CAQS4gEAogo4dRdRgH6qy5RMSFy2Pi1_iNAWFj9ACXyKIDC9M7hX3vaq721zkweR8nmIoimM0uIBqhZjeKpcdIABBlRNBK4WeC-VGrR-EQ1EhfvN6eDjNSeJPYU1iRltSEyub0kbUL8quPHY5nrv2grelPGvjcgU8Pi-THlYTLOq-8BANKxNwwk9JNlTxvG05r3g1soqxW_OxAuBvQuUtcEsIHZoGrmgx4OACV7iaSC7zHs9wJcLvT-QMOyEXirQTP-gnJsB5Sn4LivSO_GkTVHk090SQwRnWzxkAc5Tiyvl7N7TYlsK;eps=AHas8cBzuveetQVc4OBfVMDHRxQe6VphYKiGPPxMAUBWX2Bo6Ngp0aJ3Jcm3cODB7mlP1fbCJvpyaEKrFEwzulhZnHCh-KjZszdyaDMJejJyeMa0WA;src=15140623;type=stren00;cat=stq_p005;rcb=13;ord=9276858694797;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~121284210~123322201~123785234~124324574~124324582;epver=2;dc_random=1796637918_Ew-2tepiKiZsLwkDYBs3kL-0zzDgUCXr8Q;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ftips-for-using-strensiq",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=18014476449255483327;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBXhHuDUVmxwtj_1XeqH1F4LOlPahUvJHpA5A;_dc_time=1796637919;cid=CAQS4gEAogo4dRdRgH6qy5RMSFy2Pi1_iNAWFj9ACXyKIDC9M7hX3vaq721zkweR8nmIoimM0uIBqhZjeKpcdIABBlRNBK4WeC-VGrR-EQ1EhfvN6eDjNSeJPYU1iRltSEyub0kbUL8quPHY5nrv2grelPGvjcgU8Pi-THlYTLOq-8BANKxNwwk9JNlTxvG05r3g1soqxW_OxAuBvQuUtcEsIHZoGrmgx4OACV7iaSC7zHs9wJcLvT-QMOyEXirQTP-gnJsB5Sn4LivSO_GkTVHk090SQwRnWzxkAc5Tiyvl7N7TYlsK;eps=AHas8cBzuveetQVc4OBfVMDHRxQe6VphYKiGPPxMAUBWX2Bo6Ngp0aJ3Jcm3cODB7mlP1fbCJvpyaEKrFEwzulhZnHCh-KjZszdyaDMJejJyeMa0WA;src=15140623;type=stren00;cat=stq_p005;rcb=13;ord=9276858694797;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385422~121284210~123322201~123785234~124324574~124324582;epver=2;dc_random=1796637918_Ew-2tepiKiZsLwkDYBs3kL-0zzDgUCXr8Q;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Ftips-for-using-strensiq",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/xmwo6tjp8i.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://fast.wistia.com/embed/medias/xmwo6tjp8i.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/9feb8641fa595484bf438fb8964c7ca71fdeb6c6.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/9feb8641fa595484bf438fb8964c7ca71fdeb6c6.m3u8",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "embed-cloudfront.wistia.com",
+        "path": "/deliveries/9feb8641fa595484bf438fb8964c7ca71fdeb6c6.m3u8/seg-1-v1-a1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://embed-cloudfront.wistia.com/deliveries/9feb8641fa595484bf438fb8964c7ca71fdeb6c6.m3u8/seg-1-v1-a1.ts",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-tips-for-using-strensiq"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p007;rcb=13;ord=1537805849048;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938468~117776795~118131810~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637919_lIe-AKk2WzT60goB8NHhvhf3x-lZhlHheg;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhpp-star",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p007;rcb=13;ord=1537805849048;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938468~117776795~118131810~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637919_lIe-AKk2WzT60goB8NHhvhf3x-lZhlHheg;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhpp-star",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-hpp-star"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=14312507306281582481;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmB_b-gNedPHYVjOO0xcp-CSC-yRGEXNQ0dPiQ;_dc_time=1796637919;cid=CAQS4gEAogo4df8L0nlJIGkNwZWfzsNfXmc7YQg_4vcqSMTb4pX3V6ngi2ZNbEtsleiWFJSCKqQ3c8dva9Z8q3Awh7orhYkMXSPzyDR8Z0wy5qIpa8w9-7wClGeUdMFoECvX3DEmMCHlgt4DVQZOB4YbckQ4i3Jm7gN4E3UXLV81cn1NuvNAQYTtW6s5VmaYdKaRM-wmdzV9AvNm_WMGrcrOoxkyz9HqG85CXqqWQmupdHEeTF_ngNYSgkAAo5ZXDSKE1BnNc9xh7aG8OCI5VAIgp30P14aHNchqt5igGKpUozATx5XN;eps=AHas8cDy-vogV_44HbjQDaXW898FaP5GxU6HLh7sV0z2Pkhb9bMQHwOefQL41lDp_dh-m3fzuCfSMLsru3U3CCoXzLsCPoY2La6AOWarxAN8U261yQ;src=15140623;type=stren00;cat=stq_p007;rcb=13;ord=1537805849048;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938468~117776795~118131810~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637919_lIe-AKk2WzT60goB8NHhvhf3x-lZhlHheg;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhpp-star",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=14312507306281582481;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmB_b-gNedPHYVjOO0xcp-CSC-yRGEXNQ0dPiQ;_dc_time=1796637919;cid=CAQS4gEAogo4df8L0nlJIGkNwZWfzsNfXmc7YQg_4vcqSMTb4pX3V6ngi2ZNbEtsleiWFJSCKqQ3c8dva9Z8q3Awh7orhYkMXSPzyDR8Z0wy5qIpa8w9-7wClGeUdMFoECvX3DEmMCHlgt4DVQZOB4YbckQ4i3Jm7gN4E3UXLV81cn1NuvNAQYTtW6s5VmaYdKaRM-wmdzV9AvNm_WMGrcrOoxkyz9HqG85CXqqWQmupdHEeTF_ngNYSgkAAo5ZXDSKE1BnNc9xh7aG8OCI5VAIgp30P14aHNchqt5igGKpUozATx5XN;eps=AHas8cDy-vogV_44HbjQDaXW898FaP5GxU6HLh7sV0z2Pkhb9bMQHwOefQL41lDp_dh-m3fzuCfSMLsru3U3CCoXzLsCPoY2La6AOWarxAN8U261yQ;src=15140623;type=stren00;cat=stq_p007;rcb=13;ord=1537805849048;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938468~117776795~118131810~120213116~120385423~123322201~124324574~124324582;epver=2;dc_random=1796637919_lIe-AKk2WzT60goB8NHhvhf3x-lZhlHheg;~oref=https%3A%2F%2Fstrensiq.com%2Flife-with-strensiq%2Fhpp-star",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-hpp-star"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "pages": 1,
+        "examples": [
+          "events"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=12394708503732214968;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmACYpKVMbdkBg0Z_bPr2UvjymvKBHtPqRNUiQ;_dc_time=1796637925;cid=CAQS4gEAogo4dRWpjNDaNyHify8BLmJQYY9yS48dsbMUSmXPCy0FS4nLTbNWaf7iXr-0iFL6QQvemqG7OorzGV7iYDoVa4BCgNqRvUM73IqSPAo8rQa5UXMRkRjMvP6SaW38zG5wDQ1vNgFbPWvuF6vR5mtSwVxLHSZuI5TCYEK6ILZ0gcgrLVjMU1XR4zKCRfoKvz50SB_H6kNPUBsDEA4cyU_EeNoWbr58aGYLQz9uvW1nLlk3079vmNoHosyBMH1uJ4nR-Yxc4VEip2KVoqgu_I_TF1Uh35nC4vzqvBJTYfr1fZOe;eps=AHas8cCo7t1X2i5ferWZeh0llKyIHHqAyYgR--hseLF9tY4_DMynM8cZUnCPB9xBdkbU1dosWX7XipquJSHWhh3j6u6MtbZeTA9gxmIjz-sg5GEmrg;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=12394708503732214968;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmACYpKVMbdkBg0Z_bPr2UvjymvKBHtPqRNUiQ;_dc_time=1796637925;cid=CAQS4gEAogo4dRWpjNDaNyHify8BLmJQYY9yS48dsbMUSmXPCy0FS4nLTbNWaf7iXr-0iFL6QQvemqG7OorzGV7iYDoVa4BCgNqRvUM73IqSPAo8rQa5UXMRkRjMvP6SaW38zG5wDQ1vNgFbPWvuF6vR5mtSwVxLHSZuI5TCYEK6ILZ0gcgrLVjMU1XR4zKCRfoKvz50SB_H6kNPUBsDEA4cyU_EeNoWbr58aGYLQz9uvW1nLlk3079vmNoHosyBMH1uJ4nR-Yxc4VEip2KVoqgu_I_TF1Uh35nC4vzqvBJTYfr1fZOe;eps=AHas8cCo7t1X2i5ferWZeh0llKyIHHqAyYgR--hseLF9tY4_DMynM8cZUnCPB9xBdkbU1dosWX7XipquJSHWhh3j6u6MtbZeTA9gxmIjz-sg5GEmrg;src=15140623;type=stren00;cat=stq_p009;rcb=5;ord=1498697593230;npa=0;auiddc=1994983130.1796637898;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c30h2v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~121284210~123322201~124324574~124324582~124689244;epver=2;dc_random=1796637925_c8xKDSfP9xpc-HRwb37tVB2PyN1aXjJgEg;~oref=https%3A%2F%2Fstrensiq.com%2Fevents",
+        "pages": 1,
+        "examples": [
+          "events"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snowcompan400821.jitterbit.net",
+        "path": "/apis/1.0.0/events",
+        "query": [
+          "apikey"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://snowcompan400821.jitterbit.net/apis/1.0.0/events",
+        "pages": 1,
+        "examples": [
+          "events"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p00-;rcb=0;ord=4125221548802;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~118131810~120213116~120385422~123322201~124324574~124324582~124664542~124689245;epver=2;dc_random=1796637925_Ssa2blquW6c9UfIMFo-cPeZdMR09rhJToQ;~oref=https%3A%2F%2Fstrensiq.com%2Fimportant-safety-information",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p00-;rcb=0;ord=4125221548802;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~118131810~120213116~120385422~123322201~124324574~124324582~124664542~124689245;epver=2;dc_random=1796637925_Ssa2blquW6c9UfIMFo-cPeZdMR09rhJToQ;~oref=https%3A%2F%2Fstrensiq.com%2Fimportant-safety-information",
+        "pages": 1,
+        "examples": [
+          "important-safety-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=1719388150500859279;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmCy1-sZFtL6GTrIMqyA5H2EK0k_q3EyCirzTA;_dc_time=1796637925;cid=CAQS4gEAogo4dTiH2iyglD2KQHfFlxY0NUhIltwTTcmIlwc5fMJBjKBA6-JKPFQ8fRDoOOw0_4fcrP-aLnszB_sfq6Q39vTjFjBVvN513g-OgcSVVVtpHJyhHVs-HIoxYZerJHcW7YO1A0GE08X-1dKj9KkkkDt8QvTnZzNRzaWVZvOBpKR0z544PahhgZZZVN1Jpnivsx0-Bj5gOQlxhp9mufbJTsmCDU_-R_aDUkeGuHGrSccJoeoLvYQU24RMOn8_1cK_9cY4TsoOgtwCDo5tJ7GhCWmZ66Ef67Wz_40ioxvvnXcp;eps=AHas8cC4BmD0talehoYt2KIQtZeEeEn9RCLV4trwzy4JoNNx3A0ZcCLgna9pex9rrZJHdEZI06odE6Dsv_7KeNu2cSIWsi7g0Enn20nHimo5WIAJ4w;src=15140623;type=stren00;cat=stq_p00-;rcb=0;ord=4125221548802;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~118131810~120213116~120385422~123322201~124324574~124324582~124664542~124689245;epver=2;dc_random=1796637925_Ssa2blquW6c9UfIMFo-cPeZdMR09rhJToQ;~oref=https%3A%2F%2Fstrensiq.com%2Fimportant-safety-information",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=1719388150500859279;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmCy1-sZFtL6GTrIMqyA5H2EK0k_q3EyCirzTA;_dc_time=1796637925;cid=CAQS4gEAogo4dTiH2iyglD2KQHfFlxY0NUhIltwTTcmIlwc5fMJBjKBA6-JKPFQ8fRDoOOw0_4fcrP-aLnszB_sfq6Q39vTjFjBVvN513g-OgcSVVVtpHJyhHVs-HIoxYZerJHcW7YO1A0GE08X-1dKj9KkkkDt8QvTnZzNRzaWVZvOBpKR0z544PahhgZZZVN1Jpnivsx0-Bj5gOQlxhp9mufbJTsmCDU_-R_aDUkeGuHGrSccJoeoLvYQU24RMOn8_1cK_9cY4TsoOgtwCDo5tJ7GhCWmZ66Ef67Wz_40ioxvvnXcp;eps=AHas8cC4BmD0talehoYt2KIQtZeEeEn9RCLV4trwzy4JoNNx3A0ZcCLgna9pex9rrZJHdEZI06odE6Dsv_7KeNu2cSIWsi7g0Enn20nHimo5WIAJ4w;src=15140623;type=stren00;cat=stq_p00-;rcb=0;ord=4125221548802;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~117776795~118131810~120213116~120385422~123322201~124324574~124324582~124664542~124689245;epver=2;dc_random=1796637925_Ssa2blquW6c9UfIMFo-cPeZdMR09rhJToQ;~oref=https%3A%2F%2Fstrensiq.com%2Fimportant-safety-information",
+        "pages": 1,
+        "examples": [
+          "important-safety-information"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "connect.facebook.net",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "www.google-analytics.com",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "pages": 15,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "pages": 14,
+        "examples": [
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works",
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      {
+        "host": "fast.wistia.com",
+        "pages": 9,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "browser.sentry-cdn.com",
+        "pages": 9,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      },
+      {
+        "host": "code.jquery.com",
+        "pages": 2,
+        "examples": [
+          "index",
+          "getting-started-on-strensiq-strensiq-videos"
+        ]
+      },
+      {
+        "host": "fast.wistia.net",
+        "pages": 1,
+        "examples": [
+          "life-with-strensiq-faqs"
+        ]
+      },
+      {
+        "host": "stackpath.bootstrapcdn.com",
+        "pages": 1,
+        "examples": [
+          "important-safety-information"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 19,
+        "examples": [
+          "index",
+          "what-is-hpp",
+          "what-is-strensiq-how-strensiq-works"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://strensiq.com/formbuilder",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[f7397598-21b9-498f-957d-a1e86ba078f8].Value",
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[0fc46aef-16a7-4221-b295-2633fcfd08e3].Value",
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[31c9fed9-37db-4736-aa01-cd9fb938c745].Value",
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[65ef1a1d-8f35-410e-a804-2679ac0a5452].Value",
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[d7cddc0c-72e9-4f8e-be27-118a15ec65b7].Value",
+          "fxb.87670f45-2100-45a2-9a02-d80a71abdbeb.Fields[02489b03-084f-4617-8d86-96a62f8c92b9].Value"
+        ],
+        "pages": 5,
+        "examples": [
+          "getting-started-on-strensiq-request-a-starter-kit",
+          "getting-started-on-strensiq-resources",
+          "getting-started-on-strensiq-peer-connects"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "404",
+      "verdict": "ok",
+      "notes": "no hero; centred Page Not Found + HOMEPAGE button; <title> About the Disease is the source title"
+    },
+    {
+      "slug": "events",
+      "verdict": "suspect",
+      "notes": "hero (Perspectives event, girl-on-swing photo) renders; recorded h1 Upcoming Events has no visible list — events list is client-rendered from snowcompan400821.jitterbit.net/apis/1.0.0/events and showed no items at capture"
+    },
+    {
+      "slug": "getting-started-on-strensiq-peer-connects",
+      "verdict": "ok",
+      "notes": "HERE FOR YOU hero, form, teal CTA band"
+    },
+    {
+      "slug": "getting-started-on-strensiq-request-a-starter-kit",
+      "verdict": "ok",
+      "notes": "STARTING STRENSIQ WITH COURAGE hero, kit diagram, pill callout, form, video-promo band, CTA band"
+    },
+    {
+      "slug": "getting-started-on-strensiq-resources",
+      "verdict": "ok",
+      "notes": "card grid, form, quote band, pharmacy block, journey timeline, advocacy grid; screenshot 1455px wide = horizontal overflow on source"
+    },
+    {
+      "slug": "getting-started-on-strensiq-strensiq-videos",
+      "verdict": "ok",
+      "notes": "video card grids 3-up (Wistia); record title null (source has empty <title>)"
+    },
+    {
+      "slug": "getting-started-on-strensiq",
+      "verdict": "suspect",
+      "notes": "source defect: empty section stub, unstyled raw HTML (nav lists + ISI + footer, no body); byte-identical screenshot to life-with-strensiq; persists across two captures"
+    },
+    {
+      "slug": "important-safety-information",
+      "verdict": "ok",
+      "notes": "full ISI; nav wraps LIFE WITH STRENSIQ to 2nd row at 1440"
+    },
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "teal hero CELEBRATING ELEVEN YEARS badge + illustration; WHICH BEST DESCRIBES YOU? card carousel; icon columns; quote band"
+    },
+    {
+      "slug": "life-with-strensiq-faqs",
+      "verdict": "ok",
+      "notes": "15 Q/A rendered expanded as flat list (no collapsed accordion visible)"
+    },
+    {
+      "slug": "life-with-strensiq-how-to-use-strensiq",
+      "verdict": "ok",
+      "notes": "LIVE WITH CONFIDENCE hero; dosing callout, video-promo bands, icon columns, body diagram; screenshot 1552px wide = horizontal overflow"
+    },
+    {
+      "slug": "life-with-strensiq-hpp-star",
+      "verdict": "ok",
+      "notes": "PAYING IT FORWARD hero + form; source <title> says Request a Starter Kit"
+    },
+    {
+      "slug": "life-with-strensiq-tips-for-using-strensiq",
+      "verdict": "ok",
+      "notes": "DO/DO NOT icon lists, video-promo band, icon columns, OneSource promo, CTA band"
+    },
+    {
+      "slug": "life-with-strensiq",
+      "verdict": "suspect",
+      "notes": "source defect: same empty unstyled stub as getting-started-on-strensiq"
+    },
+    {
+      "slug": "sign-up",
+      "verdict": "ok",
+      "notes": "FEEL PREPARED WITH HPP hero + form"
+    },
+    {
+      "slug": "site-map",
+      "verdict": "ok",
+      "notes": "SITE MAP link list; source <title> Site Map | NMOSD HCP Website (source copy defect)"
+    },
+    {
+      "slug": "what-is-hpp",
+      "verdict": "ok",
+      "notes": "WHAT IS HYPOPHOSPHATASIA (HPP)? hero; IQ callout, icon columns, diagrams, quote band, video-promo, OneSource promo, CTA band; screenshot 1495px wide = overflow"
+    },
+    {
+      "slug": "what-is-strensiq-how-strensiq-helps",
+      "verdict": "ok",
+      "notes": "STRENSIQ IMPROVES BONE HEALTH; tables, donut/bar charts, IQ callouts, OneSource promo, CTA band"
+    },
+    {
+      "slug": "what-is-strensiq-how-strensiq-works",
+      "verdict": "ok",
+      "notes": "STRENSIQ REPLACES WHAT'S MISSING; diagrams, IQ callouts, video-promo, OneSource promo, CTA band"
+    },
+    {
+      "slug": "what-is-strensiq",
+      "verdict": "suspect",
+      "notes": "source defect: server returns a 4 KB blank shell (empty role=main, no chrome) at both URL forms — confirmed by curl; nothing to capture"
+    }
+  ]
+}

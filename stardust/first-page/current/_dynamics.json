@@ -1,0 +1,534 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-07T10:03:41.822Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://strensiq.com/"
+  ],
+  "reachSource": "stardust/first-page/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://strensiq.com/",
+   "status": 200,
+   "host": "strensiq.com",
+   "title": "STRENSIQ® (asfotase alfa) | Official Patient Website",
+   "forms": [
+    {
+     "name": "fxb_eaf88b2e-cc60-47d8-b019-825ea4f9f85f_6ee0f5d9-7238-4609-878f-b049b1eb9f79",
+     "action": "https://strensiq.com/formbuilder?sc_site=strensiq_com_redesign&fxb.FormItemId=6ee0f5d9-7238-4609-878f-b049b1eb9f79&fxb.HtmlPrefix=fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 8,
+     "signature": [
+      "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].Value",
+      "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].Value",
+      "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].Value",
+      "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[023ccfb9-20aa-422f-ac6e-500035749f93].Value",
+      "select:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[f16c82d8-46c4-4c42-8e67-ffb34b01ce49].Value",
+      "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[460f5bcf-5fd0-4865-95ba-be34d5899af6].Value",
+      "checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[c609bbd7-9e15-4de4-b5d3-c0e8dcd4e283].Value",
+      "checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[60aafe10-8913-465c-8f93-5ebac2a63811].Value"
+     ],
+     "hidden": [
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormSessionId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.IsSessionExpired",
+      "__RequestVerificationToken",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormItemId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.PageItemId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].ItemId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].ItemId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].ItemId",
+      "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index"
+     ],
+     "tokens": [
+      "__RequestVerificationToken"
+     ],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": "https://alexiononesource.com/strensiq",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Alexion",
+     "href": "https://alexion.com/",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Privacy Notice",
+     "href": "https://alexion.com/Legal#privacynotice",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "www.hppregistry.com",
+     "href": "https://hppregistry.com/",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "www.hppregistry.com",
+     "href": "https://hppregistry.com/",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Additional support through OneSource™",
+     "href": "https://alexiononesource.com/",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Legal",
+     "href": "https://alexion.com/Legal#legalstatement",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Privacy Notice",
+     "href": "https://alexion.com/Legal#privacynotice",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Terms of Use",
+     "href": "https://alexion.com/Legal#termsofuse",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Contact Us",
+     "href": "https://alexion.com/contact-alexion",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Cookie Policy",
+     "href": "https://policy.cookiereports.com/42ea041a-en-gb.html",
+     "marker": "ignore-popup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Privacy Policy",
+     "href": "https://alexion.com/Legal#privacynotice",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Privacy Policy",
+     "href": "https://alexion.com/Legal#privacynotice",
+     "marker": "ignore-popup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "You are leaving Strensiq.com",
+     "textLen": 433,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "You are leaving Strensiq.com",
+     "textLen": 433,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "You are leaving Strensiq.com",
+     "textLen": 433,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "You are leaving Strensiq.com",
+     "textLen": 401,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "h5",
+     "heading": "",
+     "textLen": 99,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "h5",
+     "heading": "",
+     "textLen": 231,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "h5",
+     "heading": "",
+     "textLen": 40,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 29,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Strictly Necessary Cookies",
+     "textLen": 11198,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 24547,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": true
+    }
+   ],
+   "dialogCount": 12,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://strensiq.com/4be8d8c1-32ba-48b3-a0f6-84163c0c4d37",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    }
+   ],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use-168dab11-0753-043d-7c16-ede5947fc64d",
+     "https://support.apple.com/en-gb/guide/safari/sfri11471/mac",
+     "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop?redirectslug=enable-and-disable-cookies-website-preferences&redirectlocale=en-US"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 3,
+   "inlineFetch": false,
+   "mainText": 10130,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "strensiq.com": 48,
+    "stackpath.bootstrapcdn.com": 1,
+    "use.typekit.net": 5,
+    "cdnjs.cloudflare.com": 2,
+    "fonts.googleapis.com": 1,
+    "p.typekit.net": 3,
+    "www.googletagmanager.com": 1,
+    "cdn.jsdelivr.net": 2,
+    "code.jquery.com": 1,
+    "policy.cookiereports.com": 2,
+    "fast.wistia.com": 12,
+    "browser.sentry-cdn.com": 1,
+    "embed-ssl.wistia.com": 1,
+    "distillery.wistia.com": 1,
+    "pipedream.wistia.com": 3
+   },
+   "thirdPartyHosts": [
+    "stackpath.bootstrapcdn.com",
+    "use.typekit.net",
+    "cdnjs.cloudflare.com",
+    "fonts.googleapis.com",
+    "p.typekit.net",
+    "www.googletagmanager.com",
+    "cdn.jsdelivr.net",
+    "code.jquery.com",
+    "policy.cookiereports.com",
+    "fast.wistia.com",
+    "browser.sentry-cdn.com",
+    "embed-ssl.wistia.com",
+    "distillery.wistia.com",
+    "pipedream.wistia.com"
+   ],
+   "scripts": [
+    "https://www.googletagmanager.com/gtm.js?id=GTM-KDSJKZV",
+    "https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js",
+    "https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js",
+    "https://code.jquery.com/jquery-3.5.1.slim.min.js",
+    "https://policy.cookiereports.com/42ea041a_panel-en-gb.js",
+    "https://policy.cookiereports.com/j/jquery.min.js",
+    "https://fast.wistia.com/assets/external/E-v1.js",
+    "https://fast.wistia.com/assets/external/popover.js@0938780b149cb7efff14f5b99f01163885aae617",
+    "https://fast.wistia.com/assets/external/captions.js",
+    "https://browser.sentry-cdn.com/9.6.1/bundle.min.js",
+    "https://fast.wistia.com/assets/external/tag-manager.js@0938780b149cb7efff14f5b99f01163885aae617",
+    "https://fast.wistia.com/assets/external/interFontFace.js@0938780b149cb7efff14f5b99f01163885aae617",
+    "https://strensiq.com/Content/Alexion_strensiq_com_redesign/js/accordion.js",
+    "https://strensiq.com/Content/Alexion_strensiq_com_redesign/js/bundle.min.js",
+    "https://strensiq.com/Content/Alexion_strensiq_com_redesign/js/core.bundle.min.js",
+    "https://strensiq.com/Content/Alexion_strensiq_com_redesign/js/owl.carousel.min.js",
+    "https://strensiq.com/Content/Alexion_strensiq_com_redesign/scripts/main.js",
+    "https://strensiq.com/sitecore%20modules/Web/ExperienceForms/scripts/jquery.unobtrusive-ajax.min.js",
+    "https://strensiq.com/sitecore%20modules/Web/ExperienceForms/scripts/form.tracking.js",
+    "https://strensiq.com/sitecore%20modules/Web/ExperienceForms/scripts/form.conditions.js",
+    "https://fast.wistia.com/assets/external/playPauseLoadingControl.js@0938780b149cb7efff14f5b99f01163885aae617",
+    "https://fast.wistia.com/assets/external/engines/hls_video.js@0938780b149cb7efff14f5b99f01163885aae617",
+    "https://fast.wistia.com/assets/external/allIntegrations.js@0938780b149cb7efff14f5b99f01163885aae617"
+   ],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [
+    "GET fast.wistia.com/embed/medias/nbtg3apoiz.json",
+    "GET fast.wistia.com/embed/captions/nbtg3apoiz.json",
+    "GET fast.wistia.com/embed/medias/nbtg3apoiz.m3u8",
+    "POST distillery.wistia.com/x",
+    "POST pipedream.wistia.com/mput"
+   ],
+   "postBodies": [
+    {
+     "url": "https://distillery.wistia.com/x",
+     "body": "eyJhY2NvdW50X2tleSI6Indpc3RpYS1wcm9kdWN0aW9uXzgzMDQyNCIsImV2ZW50X2RldGFpbHMiOlt7ImtleSI6ImluaXRpYWxpemVkIiwidmFsdWUiOiIwLjAiLCJ0aW1lRGVsdGEiOjAsInVuaXF1ZVBsYXllZFRpbWUiOjAsInVuaXF1ZVBsYXllZFJhdGlvIjowLCJsYXN0QWNjb3VudEluc3RhbmNlIjoibm9uZSIsImxhc3RNZWRpYUluc3RhbmNlIjoibm9uZSIsImlzVW5pcXVlIjp0cnVlfV0sInBhZ2VfdGl0bGUiOiJTVFJFTlNJUcKuIChhc2ZvdGFzZSBhbGZhKSB8IE9mZmljaWFsIFBhdGllbnQgV2Vic2l0ZSIsImJyb3dz"
+    },
+    {
+     "url": "https://pipedream.wistia.com/mput?topic=metrics",
+     "body": "{\"type\":\"sample\",\"key\":\"player/initembed-latency\",\"value\":16.30000001192093}\n{\"type\":\"sample\",\"key\":\"player/initembed-latency.legacy\",\"value\":16.30000001192093}\n{\"type\":\"sample\",\"key\":\"player/initembed-latency\",\"value\":17.399999976158142}\n{\"type\":\"sample\",\"key\":\"player/initembed-latency.legacy\",\"value\":17.399999976158142}\n{\"type\":\"count\",\"key\":\"player/option-sources\",\"value\":1,\"optionSources\":{\"cu"
+    },
+    {
+     "url": "https://pipedream.wistia.com/mput?topic=metrics",
+     "body": "{\"type\":\"count\",\"key\":\"player/initembed\",\"value\":1,\"request_id\":0,\"location\":\"https://strensiq.com\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36\",\"account_key\":\"wistia-production_830424\",\"at\":0,\"video_id\":\"nbtg3apoiz\",\"embed_type\":\"vulcan-v2\",\"duration\":500.63,\"autoplay\":false,\"in_iframe\":false,\"device_pix"
+    },
+    {
+     "url": "https://pipedream.wistia.com/mput?topic=metrics",
+     "body": "{\"type\":\"count\",\"key\":\"player/integrations-setup\",\"value\":1,\"href\":\"https://strensiq.com/\"}\n{\"type\":\"count\",\"key\":\"player/integrations-setup\",\"value\":1,\"href\":\"https://strensiq.com/\"}"
+    }
+   ],
+   "textAtLoad": 10130,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-fxb-eaf88b2e-cc60-47d8-b019-825ea4f9f85f-6ee0f5d9-723",
+   "class": "F",
+   "feature": "form \"fxb_eaf88b2e-cc60-47d8-b019-825ea4f9f85f_6ee0f5d9-7238-4609-878f-b049b1eb9f79\" → origin /formbuilder (8 fields, tokens: __RequestVerificationToken)",
+   "signature": [
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].Value",
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].Value",
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].Value",
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[023ccfb9-20aa-422f-ac6e-500035749f93].Value",
+    "select:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[f16c82d8-46c4-4c42-8e67-ffb34b01ce49].Value",
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[460f5bcf-5fd0-4865-95ba-be34d5899af6].Value",
+    "checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[c609bbd7-9e15-4de4-b5d3-c0e8dcd4e283].Value",
+    "checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[60aafe10-8913-465c-8f93-5ebac2a63811].Value"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[023ccfb9-20aa-422f-ac6e-500035749f93].Value,select:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[f16c82d8-46c4-4c42-8e67-ffb34b01ce49].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[460f5bcf-5fd0-4865-95ba-be34d5899af6].Value,checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[c609bbd7-9e15-4de4-b5d3-c0e8dcd4e283].Value,checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[60aafe10-8913-465c-8f93-5ebac2a63811].Value",
+    "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormSessionId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.IsSessionExpired,__RequestVerificationToken,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.PageItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-en-us-en-gb-en-us",
+   "class": "I18N",
+   "feature": "locale variants en-us,en-gb,en-US",
+   "hint": "locale",
+   "evidence": [
+    "https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use-168dab11-0753-043d-7c16-ede5947fc64d",
+    "https://support.apple.com/en-gb/guide/safari/sfri11471/mac",
+    "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop?redirectslug=enable-and-disable-cookies-website-preferences&redirectlocale=en-US"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-ignore-popup-target-outside-dom-at-capture",
+   "class": "M",
+   "feature": "modal trigger ignore-popup → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [
+    "https://alexiononesource.com/strensiq",
+    "https://alexion.com/",
+    "https://alexion.com/Legal#privacynotice",
+    "https://hppregistry.com/"
+   ],
+   "pages": [
+    "/"
+   ],
+   "reach": {
+    "pages": 11,
+    "of": 1
+   }
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-policy-cookiereports-com",
+   "class": "T",
+   "feature": "unknown third-party host policy.cookiereports.com",
+   "hint": "inspect",
+   "evidence": [
+    "policy.cookiereports.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-browser-sentry-cdn-com",
+   "class": "T",
+   "feature": "unknown third-party host browser.sentry-cdn.com",
+   "hint": "inspect",
+   "evidence": [
+    "browser.sentry-cdn.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-video-hosted-player",
+   "class": "V",
+   "feature": "video: hosted player",
+   "role": "video: hosted player",
+   "hint": "media",
+   "evidence": [
+    "fast.wistia.com",
+    "embed-ssl.wistia.com",
+    "distillery.wistia.com",
+    "pipedream.wistia.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 1,
+  "of": 1,
+  "endpoints": {
+   "GET fast.wistia.com/embed/medias/nbtg3apoiz.json": 1,
+   "GET fast.wistia.com/embed/captions/nbtg3apoiz.json": 1,
+   "POST www.google.com/ccm/collect": 1,
+   "POST ad.doubleclick.net/ccm/s/collect": 1,
+   "POST www.google-analytics.com/j/collect": 1,
+   "POST analytics.google.com/g/collect": 1,
+   "POST policy.cookiereports.com/consent/": 1,
+   "POST ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p00a;rcb=19;ord=6024756941339;npa=0;auiddc=39207563.1796637418;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~119404696~119793972~120213116~120385423~123322203~124324574~124324582~124334915;epver=2;dc_random=1796637418_ETKtZGzB330g--mpWEpu55ipUFIrm33GCA;~oref=https%3A%2F%2Fstrensiq.com%2F": 1,
+   "GET www.google.com/gmp/conversion/_dc_unique_id=18083045468895615608;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBPVOl_YaD02s38XFqMeJhjt-592gdZbORcSQ;_dc_time=1796637418;src=15140623;type=stren00;cat=stq_p00a;rcb=19;ord=6024756941339;npa=0;auiddc=39207563.1796637418;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~119404696~119793972~120213116~120385423~123322203~124324574~124324582~124334915;epver=2;dc_random=1796637418_ETKtZGzB330g--mpWEpu55ipUFIrm33GCA;~oref=https%3A%2F%2Fstrensiq.com%2F": 1,
+   "GET fast.wistia.com/embed/medias/nbtg3apoiz.m3u8": 1,
+   "POST distillery.wistia.com/x": 1,
+   "POST pipedream.wistia.com/mput": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {
+   "ignore-popup": 11
+  }
+ }
+}

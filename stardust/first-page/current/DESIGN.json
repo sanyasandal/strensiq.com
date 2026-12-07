@@ -1,0 +1,220 @@
+{
+  "extensions": {
+    "breakpoints": {
+      "containerMaxWidth": "1316px",
+      "probeWidth": 2560,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 1316,
+          "via": "other",
+          "selector": "#wistia-nbtg3apoiz-1_popover",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1190,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1160,
+          "via": "max-width",
+          "selector": "#ISI > div.isi-sticky.isi-fullHome > div.isi-stickyHeader.isi-header > div.l-grid",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1089,
+          "via": "fixed",
+          "selector": "div.l-col.l-col-12 > div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1050,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-lets-connect.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 980,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-getting-started.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 826,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 768,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 680,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__copy > h2.font-druk",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 595,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-life-with.container-fluid > div.hpp-dtc-life-with__content.container > div.row.content-holder > div.container.col-12",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 550,
+          "via": "max-width",
+          "selector": "div.new-hero-grid > div.hero-box.new-hero__copy > div.desktop-only > p",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 524,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded > li",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 498,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-getting-started.container-fluid > div.container > div.row.content-holder > div.col-xs-12.col-sm-6",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 472,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 420,
+          "via": "max-width",
+          "selector": "#wistia-nbtg3apoiz-1",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 357,
+          "via": "fixed",
+          "selector": "#wistia-nbtg3apoiz-1 > div.wistia_click_to_play > p.video-desc",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 283,
+          "via": "fixed",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__promo",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 246,
+          "via": "fixed",
+          "selector": "div.container > div.row > div.col-12.hpp-dtc-lets-connect_title > h1.h1.main-title",
+          "pages": [
+            "https://strensiq.com/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://strensiq.com/",
+          "section": 0,
+          "selector": "body.anniversary > header.site-header.header",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 1,
+          "selector": "body.anniversary > div.hpp-dtc-m-sidebar.d-none",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 2,
+          "selector": "body.anniversary > div",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 3,
+          "selector": "body.anniversary > footer.hpp-dtc-footer.container-fluid",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 4,
+          "selector": "#CookieReportsPanel",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 5,
+          "selector": "#wistia-nbtg3apoiz-1_popover_container",
+          "px": 1316
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-12-07T09:57:16.782Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://strensiq.com/"
+        ]
+      }
+    }
+  }
+}

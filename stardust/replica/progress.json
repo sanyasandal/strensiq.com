@@ -1,0 +1,136 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-07T11:45:26.269Z"
+  },
+  "types": {
+    "index": {
+      "pageType": "landing",
+      "archetype": "index",
+      "url": "https://strensiq.com/",
+      "track": "first-page",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "41 advisory (surface/ground on hidden quiz copy)",
+            "pixelPct": 6.57,
+            "heightDelta": -26,
+            "clipped": 0,
+            "overflow": 0,
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+              "why": "licensed Adobe Fonts kit + self-hosted commercial faces substituted with metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 3507–7097 (ISI)",
+              "pct": null,
+              "heightPx": 26,
+              "cause": "font substitution: three ISI list items in the 254 px column wrap −1/+1/+1 lines (Mulish vs Azo Sans); every section above matches Δh 0",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Let's Connect quiz at step 1 (no card selected); steps 2–3 and the hidden results section authored hidden",
+              "where": "quiz",
+              "restoreAtDelivery": "quiz state machine (stepOneCard / nextBtn / prevBtn / step2Card) ported in index.js; form submission blocked (regulated PII)"
+            },
+            {
+              "what": "ISI tray shown collapsed at the viewport bottom (first chunk)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "tray hides (bottom:-40vh) once the in-page ISI header is reached; +/- expands to 100vh − header"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "41 advisory (surface/ground on hidden quiz copy)",
+            "pixelPct": 4.99,
+            "heightDelta": 26,
+            "clipped": 0,
+            "overflow": 0,
+            "pass": false
+          },
+          "justified": [
+            {
+              "probe": "content",
+              "flag": "🟠 FONT FORK (azo-sans-web / Azo Sans → Mulish; Druk → League Gothic)",
+              "why": "licensed Adobe Fonts kit + self-hosted commercial faces substituted with metric-matched OFL faces (recreation-procedure § Fonts policy); brand family first in every stack",
+              "permanent": true
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 2644–4154 (ISI)",
+              "pct": null,
+              "heightPx": -26,
+              "cause": "font substitution: one ISI paragraph (\"The most common side effects…\") wraps to 3 lines on Mulish vs 4 on Azo Sans at 1109 px; every section above matches Δh 0",
+              "flaggedFor": "user",
+              "permanent": true
+            }
+          ],
+          "captureState": [
+            {
+              "what": "Let's Connect quiz at step 1 (no card selected); steps 2–3 and the hidden results section authored hidden",
+              "where": "quiz",
+              "restoreAtDelivery": "quiz state machine (stepOneCard / nextBtn / prevBtn / step2Card) ported in index.js; form submission blocked (regulated PII)"
+            },
+            {
+              "what": "ISI tray shown collapsed at the viewport bottom (first chunk)",
+              "where": "isi-sticky",
+              "restoreAtDelivery": "tray hides (bottom:-40vh) once the in-page ISI header is reached; +/- expands to 100vh − header"
+            }
+          ]
+        }
+      },
+      "fontSubstitution": {
+        "body": "azo-sans-web / Azo Sans → Mulish (two static faces 400/700 mirroring Azo’s 400/700-only matching; size-adjust 100.8% / 99.2%, metrics normalised to Azo 1.03/0.27)",
+        "display": "Druk Bold → League Gothic (size-adjust 102%)",
+        "icons": "Font Awesome 4.7 fa-angle-right self-hosted (OFL)"
+      },
+      "portations": [
+        {
+          "what": "Let's Connect quiz markup (server HTML reduced to its JS hooks) + its state machine JS",
+          "why": "JS-hydrated widget whose recommendation copy lives in the source JS (CSS-portation fallback 2)",
+          "scope": "section.hpp-dtc-lets-connect"
+        }
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/index.json, index-360.json",
+        "implemented": [
+          "mobile-header --hidden/--visible scroll morph (150px)",
+          "mobile menu toggle + sidenav",
+          "floating sub-nav (<1024, while in-page ISI header in view)",
+          "ISI tray --hidden at in-page ISI, --full + u-lockPage on toggle",
+          "quiz .selected / .active / dot-selected / step transitions",
+          "desktop sub-nav hover (max-height .5s, opacity .3s, links translateX(-10px)→0)",
+          "Sign Up/Events hover #0084b1",
+          "side-rail icon color hover",
+          "site-wide a transition .5s cubic-bezier(.215,.61,.355,1)",
+          "quiz button transition .3s"
+        ],
+        "dead": [
+          "step-1 card / getting-started CTA / quick-link / video-link hovers (no measured diff)",
+          "header scroll-morph on desktop (static)",
+          "bootstrap collapse/show on the hidden desktop .navbar-collapse at <1024 (non-visual)",
+          ".hpp-dtc-lets-connect_results (all rows d-none; JS commented out) — kept hidden for content parity"
+        ]
+      }
+    }
+  }
+}

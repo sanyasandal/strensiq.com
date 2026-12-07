@@ -1,0 +1,167 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-07T10:03:55.623Z",
+  "input": "stardust/first-page/current/_dynamics.json",
+  "target": "https://main--strensiq.com--sanyasandal.aem.page",
+  "migrated": null,
+  "knowledge": null,
+  "chrome": null
+ },
+ "rows": [
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "f-form-fxb-eaf88b2e-cc60-47d8-b019-825ea4f9f85f-6ee0f5d9-723",
+   "class": "F",
+   "feature": "form \"fxb_eaf88b2e-cc60-47d8-b019-825ea4f9f85f_6ee0f5d9-7238-4609-878f-b049b1eb9f79\" → origin /formbuilder (8 fields, tokens: __RequestVerificationToken)",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[023ccfb9-20aa-422f-ac6e-500035749f93].Value,select:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[f16c82d8-46c4-4c42-8e67-ffb34b01ce49].Value,text:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[460f5bcf-5fd0-4865-95ba-be34d5899af6].Value,checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[c609bbd7-9e15-4de4-b5d3-c0e8dcd4e283].Value,checkbox:fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[60aafe10-8913-465c-8f93-5ebac2a63811].Value",
+    "fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormSessionId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.IsSessionExpired,__RequestVerificationToken,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.FormItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.PageItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[ee208d1f-3938-422a-9c2c-dec8425d7f50].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[b4d9da02-0926-478c-a767-3870375135d8].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields[888ab617-520d-44e4-9de7-565eac0d5940].ItemId,fxb.eaf88b2e-cc60-47d8-b019-825ea4f9f85f.Fields.Index"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "i18n-locale-variants-en-us-en-gb-en-us",
+   "class": "I18N",
+   "feature": "locale variants en-us,en-gb,en-US",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use-168dab11-0753-043d-7c16-ede5947fc64d",
+    "https://support.apple.com/en-gb/guide/safari/sfri11471/mac",
+    "https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop?redirectslug=enable-and-disable-cookies-website-preferences&redirectlocale=en-US"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "m-modal-trigger-ignore-popup-target-outside-dom-at-capture",
+   "class": "M",
+   "feature": "modal trigger ignore-popup → target outside DOM at capture",
+   "pages": 1,
+   "probed": 1,
+   "reach": {
+    "pages": 11,
+    "of": 1
+   },
+   "evidence": [
+    "https://alexiononesource.com/strensiq",
+    "https://alexion.com/",
+    "https://alexion.com/Legal#privacynotice",
+    "https://hppregistry.com/"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-policy-cookiereports-com",
+   "class": "T",
+   "feature": "unknown third-party host policy.cookiereports.com",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "policy.cookiereports.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-browser-sentry-cdn-com",
+   "class": "T",
+   "feature": "unknown third-party host browser.sentry-cdn.com",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "browser.sentry-cdn.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-video-hosted-player",
+   "class": "V",
+   "feature": "video: hosted player",
+   "pages": 1,
+   "probed": 1,
+   "reach": null,
+   "evidence": [
+    "fast.wistia.com",
+    "embed-ssl.wistia.com",
+    "distillery.wistia.com",
+    "pipedream.wistia.com"
+   ],
+   "pattern": "media-as-url",
+   "disposition": "embed-passthrough",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "media",
+   "decision": "none (player ids are public)"
+  }
+ ]
+}

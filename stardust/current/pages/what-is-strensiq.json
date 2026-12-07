@@ -1,0 +1,82 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T10:04:55.543Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "what-is-strensiq",
+  "url": "https://strensiq.com/what-is-strensiq",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T10:04:55.543Z",
+  "finalUrl": "https://strensiq.com/what-is-strensiq",
+  "title": "STRENSIQ® (asfotase alfa) | About the Disease",
+  "description": "Hypophosphatasia (HPP) is a rare, inherited disease that affects the bones and other parts of the body. Please see Important Safety Information and full Prescribing Information.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": "website"
+  },
+  "headings": [],
+  "body": [],
+  "codeBlocks": [],
+  "ctas": [],
+  "links": [],
+  "media": {
+    "imgs": [],
+    "allImgCount": 0,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 0,
+    "mainTextLen": 155,
+    "realImageCount": 0,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": true,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 0,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/what-is-strensiq.png",
+  "renderedHtml": "pages/what-is-strensiq.html",
+  "slots": {
+    "type": "unique",
+    "archetype": false,
+    "headline": null,
+    "sections": [],
+    "subheads": 0,
+    "modules": [],
+    "forms": 0,
+    "media": {
+      "imgs": 0,
+      "wistia": 0
+    },
+    "note": "source serves a blank 4 KB shell (empty role=main, no header/footer); linked from top nav"
+  }
+}

@@ -1,0 +1,1944 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T10:19:48.102Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_dynamics.json",
+      "stardust/current/pages/*.json"
+    ],
+    "synthesizedInputs": [],
+    "mode": "descriptive current-state (replica source)"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T10:19:48.105Z",
+  "title": "Design System: STRENSIQ.com (current state)",
+  "extensions": {
+    "colorMeta": {
+      "teal": {
+        "role": "primary",
+        "displayName": "Strensiq Deep Teal",
+        "canonical": "#005d55"
+      },
+      "lime": {
+        "role": "accent",
+        "displayName": "Strensiq Lime",
+        "canonical": "#dfdf00"
+      },
+      "lime-hover": {
+        "role": "accent",
+        "displayName": "Lime hover",
+        "canonical": "#bdbd00"
+      },
+      "sky": {
+        "role": "action",
+        "displayName": "Action Blue",
+        "canonical": "#00a8e1"
+      },
+      "sky-hover": {
+        "role": "action",
+        "displayName": "Action Blue hover",
+        "canonical": "#0084b1"
+      },
+      "isi-navy": {
+        "role": "surface",
+        "displayName": "ISI Navy",
+        "canonical": "#1b274d"
+      },
+      "ink": {
+        "role": "text",
+        "displayName": "Body Ink",
+        "canonical": "#343434"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "green": {
+        "role": "success",
+        "displayName": "Do Green",
+        "canonical": "#69be28"
+      },
+      "link": {
+        "role": "link",
+        "displayName": "Copy link blue",
+        "canonical": "#113dcb"
+      },
+      "tint": {
+        "role": "surface",
+        "displayName": "Sky tint",
+        "canonical": "#ecf8fe"
+      },
+      "hairline": {
+        "role": "border",
+        "displayName": "Hairline",
+        "canonical": "#eaeaea"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Druk Bold (condensed display)",
+        "purpose": "Hero and section headlines, uppercase; lime on teal, teal on white"
+      },
+      "body": {
+        "displayName": "Azo Sans Web",
+        "purpose": "Body 18/30, sub-heads 700"
+      },
+      "ui": {
+        "displayName": "Azo Sans (self-hosted)",
+        "purpose": "Header buttons, nav, 14px 700 uppercase tracking 1px"
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu",
+        "value": "rgba(52,52,52,0.05) 0 0 2px 2px",
+        "purpose": "nav dropdown panels"
+      }
+    ],
+    "motion": [
+      {
+        "name": "source-libs",
+        "value": "animate.css + Bootstrap transitions",
+        "purpose": "reveal/transition classes on source; prefers-reduced-motion respected (15 queries)"
+      }
+    ],
+    "layoutBreakpoints": [
+      {
+        "name": "mobile",
+        "value": "0–767px"
+      },
+      {
+        "name": "tablet",
+        "value": "768–1023px"
+      },
+      {
+        "name": "desktop",
+        "value": "≥1024px"
+      },
+      {
+        "name": "bootstrap-lg",
+        "value": "992px"
+      },
+      {
+        "name": "bootstrap-xl",
+        "value": "1200px"
+      },
+      {
+        "name": "wide",
+        "value": "1366px"
+      }
+    ],
+    "layoutBreakpointsEvidence": "@media counts in Content/Alexion_strensiq_com_redesign styles: max-1023 ×98, min-1024 ×77, 320–767 ×56, min-1200 ×48, max-767 ×29, 768–1023 ×27, 768–991 ×26, min-992 ×23 (stardust/.work/site-scope/css)",
+    "componentStyle": {
+      "buttonPrimary": {
+        "bg": "#00a8e1",
+        "fg": "#fff",
+        "radius": "0",
+        "padding": "9px 8px 6px",
+        "font": "Azo Sans 14px 700 uppercase 1px"
+      },
+      "buttonEvents": {
+        "bg": "#dfdf00",
+        "fg": "#005d55"
+      },
+      "buttonOutline": {
+        "bg": "transparent",
+        "fg": "#005d55",
+        "border": "1px solid #005d55",
+        "padding": "5px 23px",
+        "font": "azo-sans-web 16px 700 1.6px",
+        "hover": "bg #005d55 fg #fff"
+      },
+      "buttonOutlineOnTeal": {
+        "fg": "#fff",
+        "border": "1px solid #fff",
+        "hover": "bg #fff fg #005d55"
+      }
+    },
+    "motifs": [
+      "lime condensed caps on deep teal",
+      "split photo/teal hero",
+      "circle portraits and icons",
+      "rounded 15/30/36px callouts",
+      "fixed ISI tray",
+      "fixed social rail"
+    ],
+    "voice": {
+      "register": "brand (pharma patient DTC, fair-balance regulated)",
+      "heroHeadline": "11 Years of supporting patients with HPP",
+      "ctas": [
+        "SIGN UP",
+        "REQUEST A STRENSIQ PATIENT STARTER KIT",
+        "LEARN MORE ABOUT ONESOURCE™"
+      ]
+    },
+    "pageTypes": {
+      "landing": {
+        "archetype": "index",
+        "url": "https://strensiq.com/",
+        "members": [
+          "index"
+        ]
+      },
+      "article": {
+        "archetype": "what-is-hpp",
+        "url": "https://strensiq.com/what-is-hpp",
+        "members": [
+          "what-is-hpp",
+          "life-with-strensiq-how-to-use-strensiq",
+          "life-with-strensiq-tips-for-using-strensiq",
+          "life-with-strensiq-faqs"
+        ]
+      },
+      "program": {
+        "archetype": "what-is-strensiq-how-strensiq-works",
+        "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+        "members": [
+          "what-is-strensiq-how-strensiq-works",
+          "what-is-strensiq-how-strensiq-helps"
+        ]
+      },
+      "listing": {
+        "archetype": "getting-started-on-strensiq-strensiq-videos",
+        "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+        "members": [
+          "getting-started-on-strensiq-strensiq-videos",
+          "getting-started-on-strensiq-resources",
+          "events"
+        ]
+      },
+      "form": {
+        "archetype": "getting-started-on-strensiq-request-a-starter-kit",
+        "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+        "members": [
+          "getting-started-on-strensiq-request-a-starter-kit",
+          "sign-up",
+          "getting-started-on-strensiq-peer-connects",
+          "life-with-strensiq-hpp-star"
+        ]
+      },
+      "static": {
+        "archetype": "important-safety-information",
+        "url": "https://strensiq.com/important-safety-information",
+        "members": [
+          "important-safety-information",
+          "site-map"
+        ]
+      },
+      "unique": {
+        "archetype": "404",
+        "url": "https://strensiq.com/404",
+        "members": [
+          "404",
+          "getting-started-on-strensiq",
+          "life-with-strensiq",
+          "what-is-strensiq"
+        ],
+        "notes": "404 → EDS 404.html; the three stubs are empty/blank on source (dynamic-features #20)"
+      }
+    },
+    "modules": [
+      {
+        "id": "site-header",
+        "name": "Site header",
+        "kind": "chrome",
+        "status": "candidate",
+        "signals": [
+          "headings",
+          "ctas"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "logo",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "utility-links",
+            "type": "link[]",
+            "required": true
+          },
+          {
+            "name": "nav",
+            "type": "link-tree",
+            "required": true
+          },
+          {
+            "name": "cta-sign-up",
+            "type": "link"
+          },
+          {
+            "name": "cta-events",
+            "type": "link"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "*all 19 chrome pages",
+            "selector": "header.site-header, #mobile-header"
+          }
+        ],
+        "notes": "absolute over hero, black→transparent gradient, white logo; mobile header swaps white/green logo"
+      },
+      {
+        "id": "isi-tray",
+        "name": "ISI tray + full ISI",
+        "kind": "chrome",
+        "status": "candidate",
+        "signals": [
+          "ctas",
+          "dom-class"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "isi-heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "isi-body",
+            "type": "richtext",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "*all 19 chrome pages",
+            "selector": ".isi-sticky, #ISI"
+          }
+        ],
+        "notes": "regulatory; fixed bottom bar #1b274d + expand toggle; in-flow copy before footer"
+      },
+      {
+        "id": "site-footer",
+        "name": "Site footer",
+        "kind": "chrome",
+        "status": "candidate",
+        "signals": [
+          "headings:QUICK LINKS/CONNECT ON SOCIAL 19/19",
+          "ctas 19/19"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "quick-links",
+            "type": "link[]"
+          },
+          {
+            "name": "social",
+            "type": "link[]"
+          },
+          {
+            "name": "legal-links",
+            "type": "link[]"
+          },
+          {
+            "name": "legal-copy",
+            "type": "richtext"
+          },
+          {
+            "name": "alexion-logo",
+            "type": "image"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "*all 19 chrome pages",
+            "selector": "footer.hpp-dtc-footer"
+          }
+        ]
+      },
+      {
+        "id": "social-rail",
+        "name": "Social/share rail",
+        "kind": "chrome",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-m-sidebar 19/19"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "links",
+            "type": "link[]"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "*all 19 chrome pages",
+            "selector": ".hpp-dtc-m-sidebar"
+          }
+        ]
+      },
+      {
+        "id": "hero-split",
+        "name": "Interior split hero (photo + teal panel)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-m-hero 14 pages",
+          "vision"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "caption",
+            "type": "text"
+          },
+          {
+            "name": "eyebrow",
+            "type": "text"
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext"
+          },
+          {
+            "name": "quote",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "getting-started-on-strensiq-strensiq-videos",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "getting-started-on-strensiq-peer-connects",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "life-with-strensiq-how-to-use-strensiq",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "life-with-strensiq-faqs",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "life-with-strensiq-hpp-star",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "sign-up",
+            "selector": ".hpp-dtc-m-hero"
+          },
+          {
+            "slug": "events",
+            "selector": ".hpp-dtc-m-hero"
+          }
+        ]
+      },
+      {
+        "id": "hero-home",
+        "name": "Home anniversary hero",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision",
+          "styles/anniversary.css"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "badge",
+            "type": "text"
+          },
+          {
+            "name": "headline",
+            "type": "text"
+          },
+          {
+            "name": "lede",
+            "type": "text"
+          },
+          {
+            "name": "illustration",
+            "type": "image"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": "#anniversary"
+          }
+        ]
+      },
+      {
+        "id": "page-subnav",
+        "name": "In-page sub-nav (jump links / mobile accordion)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "_dynamics cr-…pagesubnavlinks 7 pages"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "title",
+            "type": "text"
+          },
+          {
+            "name": "links",
+            "type": "anchor[]"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "getting-started-on-strensiq-strensiq-videos",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "life-with-strensiq-faqs",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": ".pagesubnavlinks"
+          },
+          {
+            "slug": "life-with-strensiq-how-to-use-strensiq",
+            "selector": ".pagesubnavlinks"
+          }
+        ]
+      },
+      {
+        "id": "section-heading",
+        "name": "Centered condensed section heading + intro",
+        "kind": "atom",
+        "status": "candidate",
+        "signals": [
+          "census h2 Druk-bold 42–45px teal"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "intro",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": "h2"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": "h2"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": "h2"
+          }
+        ]
+      },
+      {
+        "id": "icon-columns",
+        "name": "3-up circle-icon columns",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-icons-panel 2",
+          "vision 6+ pages"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "items",
+            "type": "card[] (icon,title,text)"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".hpp-dtc-icons-panel"
+          },
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-icons-panel"
+          },
+          {
+            "slug": "life-with-strensiq-how-to-use-strensiq",
+            "selector": ".hpp-dtc-icons-panel"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".hpp-dtc-icons-panel"
+          }
+        ]
+      },
+      {
+        "id": "pill-callout",
+        "name": "Pill / rounded teal callout",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-callout-fill 3",
+          "radius 30–36px"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "icon",
+            "type": "image"
+          },
+          {
+            "name": "text",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-callout-fill"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": ".hpp-dtc-callout-fill"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".hpp-dtc-callout-fill"
+          }
+        ]
+      },
+      {
+        "id": "iq-callout",
+        "name": "\"IQ\" mark callout (lime outline box)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision 4 pages",
+          "hpp-dtc-m-callout"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "text",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-m-callout"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": ".hpp-dtc-m-callout"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": ".hpp-dtc-m-callout"
+          }
+        ]
+      },
+      {
+        "id": "quote-band",
+        "name": "Teal quote band with circle portrait",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-life-with 4",
+          "vision"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "portrait",
+            "type": "image"
+          },
+          {
+            "name": "quote",
+            "type": "richtext"
+          },
+          {
+            "name": "attribution",
+            "type": "text"
+          },
+          {
+            "name": "cta",
+            "type": "link"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".hpp-dtc-life-with"
+          },
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-life-with"
+          },
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": ".hpp-dtc-life-with"
+          },
+          {
+            "slug": "life-with-strensiq-how-to-use-strensiq",
+            "selector": ".hpp-dtc-life-with"
+          }
+        ]
+      },
+      {
+        "id": "video-promo-band",
+        "name": "Full-width photo band with teal box + Wistia play link",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "wistia_embed 9 pages",
+          "vision"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image"
+          },
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "text",
+            "type": "richtext"
+          },
+          {
+            "name": "video",
+            "type": "wistia-id"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".wistia_embed"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": ".wistia_embed"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": ".wistia_embed"
+          },
+          {
+            "slug": "life-with-strensiq-how-to-use-strensiq",
+            "selector": ".wistia_embed"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".wistia_embed"
+          }
+        ]
+      },
+      {
+        "id": "video-grid",
+        "name": "Video card grid (3-up)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "15 Wistia media on strensiq-videos"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "cards",
+            "type": "card[] (wistia-id,title,text)"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "getting-started-on-strensiq-strensiq-videos",
+            "selector": "#patient-stories"
+          }
+        ]
+      },
+      {
+        "id": "card-grid",
+        "name": "Logo/image card grid with outline button",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-m-card",
+          "hpp-dtc-m-hpp-patient-advocacy"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "cards",
+            "type": "card[] (image,title,text,cta)"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": ".hpp-dtc-m-card"
+          }
+        ]
+      },
+      {
+        "id": "card-carousel",
+        "name": "\"Which best describes you?\" card carousel",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision",
+          "swiper-icons"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "cards",
+            "type": "card[] (image,title,text,cta)"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".hpp-dtc-getting-started"
+          }
+        ]
+      },
+      {
+        "id": "lets-connect-quiz",
+        "name": "\"Let's connect\" step quiz → sign-up form",
+        "kind": "widget",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-lets-connect",
+          "#quiz"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "steps",
+            "type": "config"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "index",
+            "selector": ".hpp-dtc-lets-connect"
+          }
+        ]
+      },
+      {
+        "id": "patient-support-promo",
+        "name": "\"HPP PATIENT SUPPORT\" OneSource promo",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "headings h2 HPP PATIENT SUPPORT 6 pages",
+          "cta LEARN MORE ABOUT ONESOURCE™ 5",
+          "dom-class hpp-dtc-m-hpp-patient-support 5"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "image",
+            "type": "image"
+          },
+          {
+            "name": "quote",
+            "type": "richtext"
+          },
+          {
+            "name": "logos",
+            "type": "image[]"
+          },
+          {
+            "name": "cta",
+            "type": "link"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-m-hpp-patient-support"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-works",
+            "selector": ".hpp-dtc-m-hpp-patient-support"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": ".hpp-dtc-m-hpp-patient-support"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".hpp-dtc-m-hpp-patient-support"
+          },
+          {
+            "slug": "life-with-strensiq-faqs",
+            "selector": ".hpp-dtc-m-hpp-patient-support"
+          }
+        ]
+      },
+      {
+        "id": "cta-band",
+        "name": "Teal \"Looking for… / Ready to get started\" CTA band",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "dom-class hpp-dtc-looking-for-resources 5",
+          "heading READY TO GET STARTED WITH STRENSIQ? 2"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "text",
+            "type": "richtext"
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".hpp-dtc-looking-for-resources"
+          },
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": ".hpp-dtc-looking-for-resources"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": ".hpp-dtc-looking-for-resources"
+          },
+          {
+            "slug": "getting-started-on-strensiq-peer-connects",
+            "selector": ".hpp-dtc-looking-for-resources"
+          },
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": ".hpp-dtc-looking-for-resources"
+          }
+        ]
+      },
+      {
+        "id": "sign-up-form",
+        "name": "Sitecore form block (regulated)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "forms /formbuilder 6 pages",
+          "dom-class hpp-dtc-m-hpp-patient-support-form 3"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text"
+          },
+          {
+            "name": "intro",
+            "type": "richtext"
+          },
+          {
+            "name": "definition",
+            "type": "form-definition"
+          },
+          {
+            "name": "success",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "sign-up",
+            "selector": "form[action=\"/formbuilder\"]"
+          },
+          {
+            "slug": "index",
+            "selector": "form[action=\"/formbuilder\"]"
+          },
+          {
+            "slug": "getting-started-on-strensiq-request-a-starter-kit",
+            "selector": "form[action=\"/formbuilder\"]"
+          },
+          {
+            "slug": "getting-started-on-strensiq-peer-connects",
+            "selector": "form[action=\"/formbuilder\"]"
+          },
+          {
+            "slug": "life-with-strensiq-hpp-star",
+            "selector": "form[action=\"/formbuilder\"]"
+          },
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": "form[action=\"/formbuilder\"]"
+          }
+        ],
+        "notes": "regulated-pii — submission blocked (dynamic-features #1–#6)"
+      },
+      {
+        "id": "faq-list",
+        "name": "FAQ list (Q/A, expanded)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "faqs 15 h2 questions"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "items",
+            "type": "qa[]"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "life-with-strensiq-faqs",
+            "selector": ".hpp-dtc-p-faqs"
+          }
+        ]
+      },
+      {
+        "id": "data-table",
+        "name": "Clinical data table",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "table on how-strensiq-helps"
+        ],
+        "confidence": "medium",
+        "slots": [
+          {
+            "name": "caption",
+            "type": "text"
+          },
+          {
+            "name": "rows",
+            "type": "table"
+          },
+          {
+            "name": "footnotes",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": "table"
+          }
+        ]
+      },
+      {
+        "id": "chart-figure",
+        "name": "Donut/bar chart figure (image)",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision how-strensiq-helps"
+        ],
+        "confidence": "speculative",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image"
+          },
+          {
+            "name": "caption",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-strensiq-how-strensiq-helps",
+            "selector": "img"
+          }
+        ]
+      },
+      {
+        "id": "skeleton-hotspots",
+        "name": "Skeleton diagram with symptom modals",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "_dynamics cr-…skeletonarea/skeletonmodal"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image"
+          },
+          {
+            "name": "hotspots",
+            "type": "item[] (label,modal-richtext)"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "what-is-hpp",
+            "selector": ".skeletonarea"
+          }
+        ]
+      },
+      {
+        "id": "do-dont-list",
+        "name": "DO / DO NOT icon lists",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision tips page"
+        ],
+        "confidence": "speculative",
+        "slots": [
+          {
+            "name": "do",
+            "type": "item[]"
+          },
+          {
+            "name": "dont",
+            "type": "item[]"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "life-with-strensiq-tips-for-using-strensiq",
+            "selector": "—"
+          }
+        ]
+      },
+      {
+        "id": "journey-timeline",
+        "name": "Zig-zag prescription-to-treatment timeline",
+        "kind": "section",
+        "status": "candidate",
+        "signals": [
+          "vision resources"
+        ],
+        "confidence": "speculative",
+        "slots": [
+          {
+            "name": "steps",
+            "type": "item[]"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "getting-started-on-strensiq-resources",
+            "selector": "—"
+          }
+        ]
+      },
+      {
+        "id": "exit-interstitial",
+        "name": "Leaving-site modal",
+        "kind": "runtime",
+        "status": "candidate",
+        "signals": [
+          "#cookieModal raw HTML",
+          "195 trigger links"
+        ],
+        "confidence": "high",
+        "slots": [
+          {
+            "name": "internal-copy",
+            "type": "richtext"
+          },
+          {
+            "name": "external-copy",
+            "type": "richtext"
+          }
+        ],
+        "instances": [
+          {
+            "slug": "*all 19 chrome pages",
+            "selector": "#cookieModal"
+          }
+        ]
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1200px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "1200px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 1200,
+          "via": "max-width",
+          "selector": "div > section > div > div.l-grid",
+          "pages": [
+            "https://strensiq.com/important-safety-information"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1286,
+          "via": "max-width",
+          "selector": "div > section.how-sq-works.hpp-dtc-m-hero > div.row.mx-0 > div.col-12.content",
+          "pages": [
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1190,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1160,
+          "via": "max-width",
+          "selector": "#ISI > div.isi-sticky.isi-fullHome > div.isi-stickyHeader.isi-header > div.l-grid",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1136,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p > strong",
+          "pages": [
+            "https://strensiq.com/important-safety-information"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1089,
+          "via": "fixed",
+          "selector": "div.l-col.l-col-12 > div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1050,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-lets-connect.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1004,
+          "via": "fixed",
+          "selector": "div.looking-for-strensiq.container-fluid > div.looking-for-strensiq__content.container > div.row.looking-for-strensiq-tips > div.l-ten",
+          "pages": [
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/important-safety-information"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 980,
+          "via": "max-width",
+          "selector": "body.anniversary > div > section.hpp-dtc-getting-started.container-fluid > div.container",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 958,
+          "via": "max-width",
+          "selector": "div.hpp-dtc-icons-panel__content.container > div.container > section.hpp-dtc-callout-fill-block > div.hpp-dtc-callout-fill",
+          "pages": [
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 893,
+          "via": "fixed",
+          "selector": "div.container > div.col-12.col-lg-11 > div.hpp-dtc-m-callout > h3.h3",
+          "pages": [
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 826,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 793,
+          "via": "fixed",
+          "selector": "div.container > section.hpp-dtc-callout-fill-block > div.hpp-dtc-callout-fill > p.font-azo-sans",
+          "pages": [
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 768,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 680,
+          "via": "max-width",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__copy > h2.font-druk",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 659,
+          "via": "max-width",
+          "selector": "section.hpp-dtc-m-hero.position-relative > div.row.mx-0 > div.container.col-12 > div.hero-box",
+          "pages": [
+            "https://strensiq.com/what-is-hpp"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 629,
+          "via": "fixed",
+          "selector": "div.hpp-dtc-m-hpp-patient-support.container-fluid > div.container > div.row.px-4 > div",
+          "pages": [
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 595,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-life-with.container-fluid > div.hpp-dtc-life-with__content.container > div.row.content-holder > div.container.col-12",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 550,
+          "via": "max-width",
+          "selector": "div.new-hero-grid > div.hero-box.new-hero__copy > div.desktop-only > p",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 524,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > ul.isi__list.isi__list--rounded > li",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 498,
+          "via": "fixed",
+          "selector": "section.hpp-dtc-getting-started.container-fluid > div.container > div.row.content-holder > div.col-xs-12.col-sm-6",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 472,
+          "via": "fixed",
+          "selector": "div.isi-body > div.isi-block > p.isi__paragraph > strong",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 445,
+          "via": "fixed",
+          "selector": "div.isi-block > p.isi__paragraph.isi--fs18 > strong > a.isi__link",
+          "pages": [
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/important-safety-information"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 420,
+          "via": "max-width",
+          "selector": "#wistia-nbtg3apoiz-1",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 385,
+          "via": "fixed",
+          "selector": "div.container.main-content-holder > div.images-holder.d-none > div.row > div.col-5.patient_history-image-main",
+          "pages": [
+            "https://strensiq.com/what-is-hpp"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 357,
+          "via": "fixed",
+          "selector": "#wistia-nbtg3apoiz-1 > div.wistia_click_to_play > p.video-desc",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+            "https://strensiq.com/important-safety-information",
+            "https://strensiq.com/404"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 320,
+          "via": "max-width",
+          "selector": "div > div.col-12.col-lg-7 > div.quote-container > div.quote-box",
+          "pages": [
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 283,
+          "via": "fixed",
+          "selector": "#anniversary > div.new-hero-grid > div.hero-box.new-hero__promo",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 246,
+          "via": "fixed",
+          "selector": "div.container > div.row > div.col-12.hpp-dtc-lets-connect_title > h1.h1.main-title",
+          "pages": [
+            "https://strensiq.com/",
+            "https://strensiq.com/what-is-hpp",
+            "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+            "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+            "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://strensiq.com/",
+          "section": 0,
+          "selector": "#anniversary",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 1,
+          "selector": "body.anniversary > div > section.hpp-dtc-lets-connect.container-fluid",
+          "px": 1050
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 2,
+          "selector": "body.anniversary > div > section.hpp-dtc-getting-started.container-fluid",
+          "px": 980
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 3,
+          "selector": "body.anniversary > div > section.hpp-dtc-life-with.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/",
+          "section": 4,
+          "selector": "#ISI",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 0,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 1,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > section.pagesubnav.subnav-intersected",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 2,
+          "selector": "#hppandalp",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 3,
+          "selector": "#signsandsymptoms",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 4,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > div.hpp-dtc-icons-panel-wrapper",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 5,
+          "selector": "#howitsdiagnosed",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 6,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > div.hpp-dtc-life-with.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 7,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > div.hpp-dtc-icons-panel-wrapper",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 8,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 9,
+          "selector": "#specialistswhocanhelp",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 10,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > div.hpp-dtc-m-hpp-patient-support.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 11,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > div.hpp-dtc-looking-for-resources.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-hpp",
+          "section": 12,
+          "selector": "#ISI",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 0,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 1,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.pagesubnav.subnav-intersected",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 2,
+          "selector": "#howhealthybonesareformed",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 3,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.iq.how-sq-works",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 4,
+          "selector": "#howstrensiqworksinthebody",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 5,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.how-sq-works.hpp-dtc-m-hero",
+          "px": 1286
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 6,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.how-sq-works",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 7,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.how-sq-works.strensiq-treats",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 8,
+          "selector": "#iq2",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 9,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > section.hpp-dtc-m-hpp-patient-support.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 10,
+          "selector": "body.hpp-dtc-p-how-strensiq-works.body-reset > div > div.looking-for-strensiq.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "section": 11,
+          "selector": "#ISI",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 0,
+          "selector": "body.strensiq-videos > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 1,
+          "selector": "body.strensiq-videos > div > section.pagesubnav.subnav-intersected",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 2,
+          "selector": "#patient-stories",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 3,
+          "selector": "#injection-videos",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 4,
+          "selector": "#onesource-videos",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 5,
+          "selector": "#strensiq-faqs",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "section": 6,
+          "selector": "#ISI",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 0,
+          "selector": "body.body-reset > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 1,
+          "selector": "body.body-reset > div > section.pagesubnav.subnav-intersected",
+          "px": 1200
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 2,
+          "selector": "#whatsinside",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 3,
+          "selector": "#howtorequest",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 4,
+          "selector": "body.body-reset > div > section.hpp-dtc-m-hero.position-relative",
+          "px": 500
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 5,
+          "selector": "body.body-reset > div > div.hpp-dtc-looking-for-resources.container-fluid",
+          "px": 1190
+        },
+        {
+          "url": "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "section": 6,
+          "selector": "#ISI",
+          "px": 1160
+        },
+        {
+          "url": "https://strensiq.com/important-safety-information",
+          "section": 0,
+          "selector": "div.l-row > div.l-col.l-col-12 > div.isi-body > div.isi-header",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/important-safety-information",
+          "section": 1,
+          "selector": "div.l-row > div.l-col.l-col-12 > div.isi-body > div.isi-block",
+          "px": 813
+        },
+        {
+          "url": "https://strensiq.com/important-safety-information",
+          "section": 2,
+          "selector": "div.l-row > div.l-col.l-col-12 > div.isi-body > div.isi-block",
+          "px": 1136
+        },
+        {
+          "url": "https://strensiq.com/404",
+          "section": 0,
+          "selector": "body.hpp-dtc-p-what-is-hpp.body-reset > div > section.pushdown",
+          "px": null
+        },
+        {
+          "url": "https://strensiq.com/404",
+          "section": 1,
+          "selector": "#ISI",
+          "px": 1160
+        }
+      ],
+      "capRegister": [
+        "contentMaxWidth differs between archetypes: fluid (https://strensiq.com/), 1200 (https://strensiq.com/what-is-hpp), 1200 (https://strensiq.com/what-is-strensiq/how-strensiq-works), 1160 (https://strensiq.com/getting-started-on-strensiq/strensiq-videos), 1200 (https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit), 1200 (https://strensiq.com/important-safety-information), 1160 (https://strensiq.com/404) — decide per template in the inconsistency register",
+        "shellMaxWidth differs between archetypes: fluid (https://strensiq.com/), fluid (https://strensiq.com/what-is-hpp), fluid (https://strensiq.com/what-is-strensiq/how-strensiq-works), fluid (https://strensiq.com/getting-started-on-strensiq/strensiq-videos), fluid (https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit), 1200 (https://strensiq.com/important-safety-information), fluid (https://strensiq.com/404)",
+        "module cap 1286px on a single section (div > section.how-sq-works.hpp-dtc-m-hero > div.row.mx-0 > div.col-12.content, https://strensiq.com/what-is-strensiq/how-strensiq-works) — intent or mistake? register it",
+        "module cap 1136px on a single section (div.isi-body > div.isi-block > p > strong, https://strensiq.com/important-safety-information) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-12-07T10:19:56.393Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://strensiq.com/",
+          "https://strensiq.com/what-is-hpp",
+          "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+          "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+          "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+          "https://strensiq.com/important-safety-information",
+          "https://strensiq.com/404"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Header Sign Up (blue, square).",
+      "html": "<a class=\"btn-primary\">SIGN UP</a>",
+      "css": ".btn-primary{background:#00a8e1;color:#fff;font:700 14px/1 \"Azo Sans\",sans-serif;letter-spacing:1px;text-transform:uppercase;padding:9px 8px 6px;border-radius:0}.btn-primary:hover{background:#0084b1}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Teal outline CTA on white; inverts on hover.",
+      "html": "<a class=\"btn-outline\">HOW STRENSIQ WORKS</a>",
+      "css": ".btn-outline{border:1px solid #005d55;color:#005d55;background:transparent;font:700 16px azo-sans-web,sans-serif;letter-spacing:1.6px;text-transform:uppercase;padding:5px 23px;border-radius:0}.btn-outline:hover{background:#005d55;color:#fff}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Courage on teal",
+    "overview": "A pharma patient site: deep-teal panels carrying lime condensed all-caps headlines, warm patient photography, and a regulatory ISI tray on every page.",
+    "keyCharacteristics": [
+      "Druk condensed caps display",
+      "teal/lime/blue tri-colour",
+      "split photo heroes",
+      "circle portraits",
+      "persistent ISI"
+    ],
+    "dos": [
+      "Keep the ISI tray visible at first viewport"
+    ],
+    "donts": [
+      "Do not round buttons (radius 0)"
+    ]
+  }
+}

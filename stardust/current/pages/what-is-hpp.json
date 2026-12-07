@@ -1,0 +1,1150 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T10:04:58.766Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "what-is-hpp",
+  "url": "https://strensiq.com/what-is-hpp",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T10:04:58.766Z",
+  "finalUrl": "https://strensiq.com/what-is-hpp",
+  "title": "STRENSIQ® (asfotase alfa) | About Hypophosphatasia",
+  "description": "Hypophosphatasia (HPP) is a rare, inherited disease with symptoms that may show up at any age and can get worse at any time. Please see Important Safety Information and full Prescribing Information, including Boxed WARNING.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "What is hypophosphatasia (HPP)?"
+    },
+    {
+      "tag": "h2",
+      "text": "HPP AND ALP"
+    },
+    {
+      "tag": "h3",
+      "text": "All people have the ALPL gene, which makes an enzyme called ALP. The body needs ALP to form healthy bones."
+    },
+    {
+      "tag": "h2",
+      "text": "HPP SIGNS AND SYMPTOMS"
+    },
+    {
+      "tag": "h2",
+      "text": "HPP Symptoms throughout a person’s life"
+    },
+    {
+      "tag": "h4",
+      "text": "Infants"
+    },
+    {
+      "tag": "h4",
+      "text": "Children and adolescents"
+    },
+    {
+      "tag": "h4",
+      "text": "Adults"
+    },
+    {
+      "tag": "h2",
+      "text": "How A Doctor May Diagnose HPP"
+    },
+    {
+      "tag": "h3",
+      "text": "It’s The combination of one or more HPP symptoms with persistently low ALP levels that have no other explanation that can lead your doctor to diagnose HPP"
+    },
+    {
+      "tag": "h2",
+      "text": "The power of an hpp diagnosis"
+    },
+    {
+      "tag": "h2",
+      "text": "Conditions that can look like HPP"
+    },
+    {
+      "tag": "h4",
+      "text": "Weak bones"
+    },
+    {
+      "tag": "h4",
+      "text": "Chronic pain and joint problems"
+    },
+    {
+      "tag": "h4",
+      "text": "Tooth loss"
+    },
+    {
+      "tag": "h3",
+      "text": "WHAT WAS YOUR HPP DIAGNOSIS JOURNEY LIKE?"
+    },
+    {
+      "tag": "h2",
+      "text": "SPECIALISTS WHO CAN HELP WITH HPP"
+    },
+    {
+      "tag": "h2",
+      "text": "Geneticists"
+    },
+    {
+      "tag": "h2",
+      "text": "Orthopedists"
+    },
+    {
+      "tag": "h2",
+      "text": "endocrinologists"
+    },
+    {
+      "tag": "h2",
+      "text": "Rheumatologists"
+    },
+    {
+      "tag": "h2",
+      "text": "HPP PATIENT SUPPORT"
+    },
+    {
+      "tag": "h2",
+      "text": "LOOKING FOR HPP RESOURCES?"
+    },
+    {
+      "tag": "h3",
+      "text": "Quick links"
+    },
+    {
+      "tag": "h3",
+      "text": "Connect on social"
+    }
+  ],
+  "body": [
+    "Important Safety Info",
+    "Prescribing Info",
+    "Patient Prescribing Info",
+    "Instructions for Use",
+    "Visit HCP Site",
+    "WHAT IS HPP?",
+    "WHAT IS STRENSIQ? How STRENSIQ works How STRENSIQ helps",
+    "How STRENSIQ works",
+    "How STRENSIQ helps",
+    "GETTING STARTED ON STRENSIQ Request a starter kit Resources STRENSIQ Videos Connect with an HPP STAR",
+    "Request a starter kit",
+    "Resources",
+    "STRENSIQ Videos",
+    "Connect with an HPP STAR",
+    "LIFE WITH STRENSIQ How to use STRENSIQ Tips for using STRENSIQ Frequently Asked Questions Share your HPP journey",
+    "How to use STRENSIQ",
+    "Tips for using STRENSIQ",
+    "Frequently Asked Questions",
+    "Share your HPP journey",
+    "RAY, HPP star",
+    "Hypophosphatasia (hypo-fahs-fuh-TAY-shuh), or HPP, is a rare, inherited disease that affects the bones and other parts of the body.",
+    "People with HPP have a mutation in the ALPL gene, which may cause missing or not enough alkaline phosphatase (ALP) enzyme. This means that people with HPP have ALP levels lower than the healthy normal for their age and sex. When this is the case, the body has trouble making healthy bones. Low ALP levels can make bones soft, weak, and deformed, and cause other symptoms of HPP.",
+    "Learn more about ALP and how STRENSIQ® (asfotase alfa) works to replace it.",
+    "HPP looks different for every person. The condition can affect people of all ages and may vary in terms of severity of signs and symptoms—even in the same family. New symptoms can appear at any age. Symptoms can continue long-term, and they can worsen over time.",
+    "HPP can affect many different parts of the body. Early tooth loss, frequent bone injuries, and muscle weakness and pain are some examples of impact.",
+    "Use the skeletal graphic to explore more impacts of HPP.",
+    "Not an exhaustive list",
+    "Short limbs, abnormal chest or head shape, and soft skull bones",
+    "Life-threatening complications, such as pressure on the brain, seizures, and difficulty breathing",
+    "When left untreated, chances of survival are low for infants with HPP",
+    "Slow or stunted growth",
+    "Difficulty doing things their friends can do, from basic activities like walking, bending, or climbing stairs to high-energy activities like riding a bike or skating",
+    "Muscle pain, weakness, and fatigue that peers their age don’t experience",
+    "Continued difficulties that may have been experienced during childhood and adolescent activities",
+    "Daily challenges, such as trouble walking, running, standing from a sitting position, and picking things up",
+    "Severe muscle, joint, or bone pain that could limit activity",
+    "It is common for people of all ages with HPP to need some form of an assistive device to help them get around.",
+    "A person who shows signs and symptoms of HPP should talk to their doctor about taking a blood test to examine their ALP level. After a thorough exam and reviewing medical history, if blood test results reveal their ALP level is low for someone of their age and sex, a doctor may diagnose them with HPP. HPP is often misdiagnosed. ALP can be low because of HPP, but it can also be low for other reasons. Because HPP is rare, not every doctor has the same amount of experience with the disease. Also, some of the symptoms of HPP can be symptoms for other, more common conditions.",
+    "Signs and symptoms on physical examination, x-rays, or in patient history",
+    "Persistently low ALP enzyme levels*‎‎",
+    "Check with your doctor for the appropriate age- and sex-adjusted reference range.",
+    "After all those years, I finally received my diagnosis, and I felt vindicated and surprisingly happy. I knew there was a treatment, and I was excited to try it.”",
+    "Sheila, HPP STAR",
+    "Below are other diseases that may be more common and have shared symptoms with HPP. Diseases in bold often have overlapping symptoms and therefore can be common misdiagnoses.",
+    "Hear others talk about getting diagnosed with HPP.",
+    "When it comes to rare diseases, specialists are important. Specialists are trained to treat rare diseases and may better understand ways to manage symptoms.",
+    "If you believe you or someone you care for has HPP but has not been diagnosed, look for a specialist who may be familiar with HPP. Some specialists who may be able to help include:",
+    "Study the role that genes play in disease and health",
+    "Study the bones, joints, ligaments, tendons, and muscles",
+    "Study hormone imbalances",
+    "Study pain and disorders of the joints, muscles, tendons, bones, and other connective tissues",
+    "Enroll in OneSource™ to get personalized patient support from Alexion at 1.888.765.4747.",
+    "AT ONESOURCE, WE ARE BY YOUR SIDE THROUGHOUT YOUR JOURNEY, FROM LEARNING ABOUT YOUR CONDITION TO HELPING YOU ACCESS THE THERAPY YOU'VE BEEN PRESCRIBED. PATIENTS' NEEDS ARE OUR TOP PRIORITY.",
+    "–Deana, ONESOURCE CASE MANAGER",
+    "Understanding HPP is easier when a community of support is eager to help. Explore the resources available to people living with HPP and their loved ones, including educational events and connecting with patient advocacy organizations.",
+    "What is the most important information I should know about STRENSIQ® (asfotase alfa)? STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions. Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:",
+    "difficulty breathing",
+    "choking sensation",
+    "swelling of your eyes, lips, or tongue",
+    "dizziness",
+    "nausea or vomiting",
+    "fever",
+    "headache",
+    "sweating",
+    "feeling irritable",
+    "chills",
+    "skin redness",
+    "skin rash or hives",
+    "itching or numbness of the tongue, lips, cheeks, or gums",
+    "What are the other possible side effects of STRENSIQ? STRENSIQ may cause other serious side effects, including:",
+    "skin thickening or pits at the injection site (lipodystrophy). Lipodystrophy is common and has happened after several months in people treated with STRENSIQ.",
+    "calcium build-up in the eyes and kidneys. People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ.",
+    "immune-related effects. You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite.",
+    "The most common side effects of STRENSIQ include local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects.",
+    "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:",
+    "have had an allergic reaction to STRENSIQ.",
+    "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby.",
+    "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ.",
+    "Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.",
+    "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to www.hppregistry.com",
+    "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+    "INDICATION",
+    "What is STRENSIQ? STRENSIQ® (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP).",
+    "Please see the full Prescribing Information and Patient Information, including Boxed WARNING regarding severe allergic (hypersensitivity) reaction.",
+    "What is the most important information I should know about STRENSIQ® (asfotase alfa)? STRENSIQ may cause serious side effects, including severe allergic (hypersensitivity) reactions. Allergic reactions are common with STRENSIQ treatment and can be severe and life-threatening. Severe allergic reactions have happened in some people within minutes after receiving STRENSIQ and more than 1 year after starting treatment with STRENSIQ. Stop using STRENSIQ and go to the nearest hospital emergency room right away if you or your loved one get any of the following signs and symptoms of a serious allergic reaction:",
+    "difficulty breathing",
+    "choking sensation",
+    "swelling of your eyes, lips, or tongue",
+    "dizziness",
+    "nausea or vomiting",
+    "fever",
+    "headache",
+    "sweating",
+    "feeling irritable",
+    "chills",
+    "skin redness",
+    "skin rash or hives",
+    "itching or numbness of the tongue, lips, cheeks, or gums",
+    "What are the other possible side effects of STRENSIQ? STRENSIQ may cause other serious side effects, including:",
+    "skin thickening or pits at the injection site (lipodystrophy). Lipodystrophy is common and has happened after several months in people treated with STRENSIQ.",
+    "calcium build-up in the eyes and kidneys. People with HPP are at increased risk for developing calcium build-up in the body. Calcium build-up in the eyes and kidneys has happened and is a common side effect of STRENSIQ. Calcium build-up in the eyes and kidneys may also happen in people with HPP who are not treated with STRENSIQ. Your healthcare provider should check your eyes and kidneys before and during treatment with STRENSIQ.",
+    "immune-related effects. You may develop antibodies during treatment that may decrease how well STRENSIQ works. Tell your healthcare provider right away if you get worsening symptoms of HPP including: difficulty breathing, difficulty walking, feeling tired, bone pain, stiff joints, or loss of appetite.",
+    "The most common side effects of STRENSIQ include local skin injection site reactions such as skin redness, bruising, color change, pain, itching, hardening of the skin (induration), swelling, and bumps. These are not all the possible side effects of STRENSIQ. For more information, ask your healthcare provider or pharmacist. Call your healthcare provider for medical advice about side effects.",
+    "You will begin receiving STRENSIQ under the supervision of a healthcare provider. Tell your healthcare provider about all your medical conditions, including if you:",
+    "have had an allergic reaction to STRENSIQ.",
+    "are pregnant or plan to become pregnant. It is not known if STRENSIQ will harm your unborn baby.",
+    "are breastfeeding or plan to breastfeed. It is not known if STRENSIQ passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby if you use STRENSIQ.",
+    "Tell your healthcare provider about all the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.",
+    "There is a registry for people who use STRENSIQ. The purpose of this registry is to collect information about HPP and about what happens when you use STRENSIQ for a long time. For more information about this registry, talk with your healthcare provider or go to www.hppregistry.com",
+    "To report SUSPECTED SIDE EFFECTS, contact Alexion Pharmaceuticals, Inc. at 1-844-259-6783 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.",
+    "INDICATION",
+    "What is STRENSIQ? STRENSIQ (asfotase alfa) is a prescription medicine used to treat people with perinatal, infantile, and juvenile onset hypophosphatasia (HPP).",
+    "Please see the full Prescribing Information and Patient Information, including Boxed WARNING regarding severe allergic (hypersensitivity) reaction.",
+    "Request a STRENSIQ Patient Starter Kit",
+    "How to use STRENSIQ",
+    "Register for an HPP event",
+    "Additional support through OneSource™",
+    "This website is intended for US audiences only. The views and experiences expressed on STRENSIQ.com are solely those of the patients or their caregivers. Individual results may vary. ALEXION, STRENSIQ, and the OneSource logo are registered trademarks and OneSource is a trademark of Alexion Pharmaceuticals, Inc. © 2026, Alexion Pharmaceuticals, Inc. All rights reserved. US/STQ-H/0104 03/26 V2",
+    "Legal",
+    "Terms of Use",
+    "Contact Us",
+    "Cookie Policy",
+    "Your Privacy Choices"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Important Safety Info",
+      "href": "/important-safety-information"
+    },
+    {
+      "label": "Prescribing Info",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Prescribing Info",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Instructions for Use",
+      "href": "/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf"
+    },
+    {
+      "label": "Visit HCP Site",
+      "href": "https://strensiq-hcp.com/"
+    },
+    {
+      "label": "WHAT IS HPP?",
+      "href": "/what-is-hpp"
+    },
+    {
+      "label": "WHAT IS STRENSIQ?",
+      "href": "/what-is-strensiq"
+    },
+    {
+      "label": "GETTING STARTED ON STRENSIQ",
+      "href": "/getting-started-on-strensiq"
+    },
+    {
+      "label": "LIFE WITH STRENSIQ",
+      "href": "#"
+    },
+    {
+      "label": "Sign Up",
+      "href": "/sign-up.html"
+    },
+    {
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "label": "WHAT IS HPP?",
+      "href": null
+    },
+    {
+      "label": "HOW STRENSIQ WORKS",
+      "href": "/what-is-strensiq/how-strensiq-works"
+    },
+    {
+      "label": "1.888.765.4747",
+      "href": "tel:1.888.765.4747"
+    },
+    {
+      "label": "Learn More about OneSource™",
+      "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=whatishpp_button"
+    },
+    {
+      "label": "RESOURCES",
+      "href": "/getting-started-on-strensiq/resources"
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information and Patient Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "www.hppregistry.com",
+      "href": "https://hppregistry.com/"
+    },
+    {
+      "label": "Prescribing Information",
+      "href": "https://alexion.com/documents/strensiq_uspi.pdf"
+    },
+    {
+      "label": "Patient Information",
+      "href": "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf"
+    },
+    {
+      "label": "Request a STRENSIQ Patient Starter Kit",
+      "href": "/getting-started-on-strensiq/request-a-starter-kit"
+    },
+    {
+      "label": "How to use STRENSIQ",
+      "href": "/life-with-strensiq/how-to-use-strensiq"
+    },
+    {
+      "label": "Register for an HPP event",
+      "href": "/events"
+    },
+    {
+      "label": "Additional support through OneSource™",
+      "href": "https://alexiononesource.com/"
+    },
+    {
+      "label": "Legal",
+      "href": "https://alexion.com/Legal#legalstatement"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "https://alexion.com/Legal#termsofuse"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://alexion.com/contact-alexion"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+    },
+    {
+      "label": "Your Privacy Choices",
+      "href": "https://do-not-sell-my-personal-information.astrazeneca.com/"
+    }
+  ],
+  "links": [
+    "https://strensiq.com/important-safety-information",
+    "https://alexion.com/documents/strensiq_uspi.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq-Patient-Prescribing-Information.pdf",
+    "https://strensiq.com/-/media/strensiq_com_redesign/pdfs/Strensiq_INSTRUCTIONS_FOR_USE.pdf",
+    "https://strensiq-hcp.com/",
+    "https://strensiq.com/",
+    "https://strensiq.com/sign-up",
+    "https://strensiq.com/events",
+    "https://strensiq.com/what-is-hpp",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-works",
+    "https://strensiq.com/what-is-strensiq/how-strensiq-helps",
+    "https://strensiq.com/getting-started-on-strensiq/request-a-starter-kit",
+    "https://strensiq.com/getting-started-on-strensiq/resources",
+    "https://strensiq.com/getting-started-on-strensiq/strensiq-videos",
+    "https://strensiq.com/getting-started-on-strensiq/peer-connects",
+    "https://strensiq.com/life-with-strensiq/how-to-use-strensiq",
+    "https://strensiq.com/life-with-strensiq/tips-for-using-strensiq",
+    "https://strensiq.com/life-with-strensiq/faqs",
+    "https://strensiq.com/life-with-strensiq/hpp-star",
+    "https://strensiq.com/what-is-strensiq",
+    "https://strensiq.com/getting-started-on-strensiq",
+    "https://strensiq.com/what-is-hpp#",
+    "https://strensiq.com/sign-up.html",
+    "https://strensiq.com/what-is-hpp#hppandalp",
+    "https://strensiq.com/what-is-hpp#signsandsymptoms",
+    "https://strensiq.com/what-is-hpp#howitsdiagnosed",
+    "https://strensiq.com/what-is-hpp#specialistswhocanhelp",
+    "https://facebook.com/Strensiq",
+    "https://alexiononesource.com/strensiq",
+    "tel:1.888.765.4747",
+    "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=whatishpp_button",
+    "https://hppregistry.com/",
+    "https://alexiononesource.com/",
+    "https://instagram.com/strensiq_asfotase_alfa",
+    "https://youtube.com/channel/UClrGbdno8N6kKW6va-0_hhQ",
+    "https://alexion.com/",
+    "https://alexion.com/Legal#legalstatement",
+    "https://alexion.com/Legal#privacynotice",
+    "https://alexion.com/Legal#termsofuse",
+    "https://alexion.com/contact-alexion",
+    "https://policy.cookiereports.com/42ea041a-en-gb.html",
+    "https://do-not-sell-my-personal-information.astrazeneca.com/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--green.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/STRENSIQ_logo--white.svg",
+        "alt": "STRENSIQ",
+        "w": 255,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/images/icons/arrowdown-icon.svg",
+        "alt": "Dropdown icon",
+        "w": 240,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-facebook-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 27
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-hands-icon.svg",
+        "alt": "",
+        "w": 26,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-location-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 23
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-calendar-icon.svg",
+        "alt": "",
+        "w": 27,
+        "h": 22
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/sidebar/sidebar-share-icon.svg",
+        "alt": "",
+        "w": 29,
+        "h": 29
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/Header_Img_What_Is_HPP_1920.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1066
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/components/internal-nav/jump-btn.svg",
+        "alt": "Jump Btn",
+        "w": 62,
+        "h": 62
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/components/callout/icon_iq.svg",
+        "alt": "",
+        "w": 150,
+        "h": 150
+      },
+      {
+        "src": "https://strensiq.com//-/media/strensiq_com_redesign/what-is-hpp/skeleton.svg",
+        "alt": "Human body",
+        "w": 196,
+        "h": 582
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/infants.svg",
+        "alt": "Infants",
+        "w": 184,
+        "h": 184
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/children.svg",
+        "alt": "Children and adolescents",
+        "w": 184,
+        "h": 184
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/adults.svg",
+        "alt": "Adults",
+        "w": 184,
+        "h": 184
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/aged-old.svg",
+        "alt": "Aged",
+        "w": 85,
+        "h": 85
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/patient_history.svg",
+        "alt": "",
+        "w": 248,
+        "h": 248
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/plus.svg",
+        "alt": "",
+        "w": 75,
+        "h": 75
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/enzyme_level.svg",
+        "alt": "",
+        "w": 382,
+        "h": 600
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/patient_history.svg",
+        "alt": "",
+        "w": 248,
+        "h": 248
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/plus.svg",
+        "alt": "",
+        "w": 75,
+        "h": 75
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/enzyme_level.svg",
+        "alt": "",
+        "w": 382,
+        "h": 600
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/sheila_on_water.png",
+        "alt": "THE POWER OF AN",
+        "w": 642,
+        "h": 642
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/weak-bones.svg",
+        "alt": "#",
+        "w": 184,
+        "h": 184
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/joint-pain.svg",
+        "alt": "#",
+        "w": 164,
+        "h": 164
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/tooth-loss.svg",
+        "alt": "#",
+        "w": 184,
+        "h": 184
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/tablet-assets/what-is-hpp/what-was-yout-hpp-diagnosis-journey-like-tablet-1x.jpg",
+        "alt": "",
+        "w": 1152,
+        "h": 765
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/geneticists.svg",
+        "alt": "genetics",
+        "w": 164,
+        "h": 164
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/orthopedists.svg",
+        "alt": "orthopedists",
+        "w": 100,
+        "h": 100
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/endocrinologists.svg",
+        "alt": "endocrinologists",
+        "w": 100,
+        "h": 100
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/what-is-hpp/rheumatologists.svg",
+        "alt": "rheumatologists",
+        "w": 100,
+        "h": 100
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/patient-support-manager.png",
+        "alt": "",
+        "w": 1360,
+        "h": 852
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/one-source-logo.png",
+        "alt": "One source Logo",
+        "w": 383,
+        "h": 126
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/strensiq-logo.png",
+        "alt": "Strensiq Logo",
+        "w": 278,
+        "h": 134
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/one-source-logo.png",
+        "alt": "One source Logo",
+        "w": 383,
+        "h": 126
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/strensiq-logo.png",
+        "alt": "Strensiq Logo",
+        "w": 278,
+        "h": 134
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/facebook-icon.svg",
+        "alt": "Facebook",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/instagram-icon.svg",
+        "alt": "Instagram",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/youtube-icon.svg",
+        "alt": "Youtube",
+        "w": 45,
+        "h": 45
+      },
+      {
+        "src": "https://strensiq.com/-/media/strensiq_com_redesign/global/alexion-logo.svg",
+        "alt": "Alexion",
+        "w": 176,
+        "h": 48
+      },
+      {
+        "src": "https://embed-ssl.wistia.com/deliveries/7cc59cb1ab69c395e08303eaf5f531e7.webp?image_crop_resized=943x525",
+        "alt": "Video Thumbnail",
+        "w": 707,
+        "h": 393
+      }
+    ],
+    "allImgCount": 43,
+    "cssBackgrounds": [],
+    "modals": [
+      "Press O for more optionsClick for sound @keyframes VOLUME_SMALL_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } @keyframes VOLUME_LARGE_WAVE_FLASH { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 1; } 100% { opacity: 0; } } .volume__small-wave { animation: VOLUME_SMALL_WAVE_FLASH 2s infinite; opacity: 0; } .volume__large-wave { animation: VOLUME_LARGE_WAVE_FLASH 2s infinite .3s; opacity: 0; } 8:13 @media (prefers-reduced-motion: no-preference) { @keyframes w-control-bar-fade-in { 0% { opacity: 0; transform: translateX(50%) translateY(10px); } 100% { opacity: 1; transform: translateX(50%) translateY(0px); } } } #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset{font-size:14px;} #wistia_chrome_23 #wistia_grid_68_wrapper div.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper span.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper label.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper fieldset.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper button.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper img.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper a.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper svg.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper p.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper a.w-css-reset{border:0;} #wistia_chrome_23 #wistia_grid_68_wrapper h1.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper h2.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper h3.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper p.w-css-reset{margin:1.4em 0;} #wistia_chrome_23 #wistia_grid_68_wrapper a.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper span.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper svg.w-css-reset{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper ul.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper ol.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper li.w-css-reset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper ul:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper ol:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper li:before.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper ul:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper ol:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper li:after.w-css-reset{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper label.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_23 #wistia_grid_68_wrapper button.w-css-reset{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_68_wrapper img.w-css-reset{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset button::-moz-focus-inner{border: 0;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree {font-size:14px;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree div{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree span{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree label{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree fieldset{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree button{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree img{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree a{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree svg{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree p{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree a{border:0;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree h1{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:2em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree h2{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.5em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree h3{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:1.17em;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree p{margin:1.4em 0;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree a{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree span{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree svg{display:inline;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ul{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ol{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree li{box-sizing:inherit;box-shadow:none;color:inherit;display:block;float:none;font:inherit;font-family:inherit;font-style:normal;font-weight:normal;font-size:inherit;letter-spacing:0;line-height:inherit;margin:0;max-height:none;max-width:none;min-height:0;min-width:0;padding:0;position:static;text-decoration:none;text-transform:none;text-shadow:none;transition:none;word-wrap:normal;-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-webkit-font-smoothing:antialiased;list-style-type:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ul:before{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ol:before{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree li:before{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ul:after{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree ol:after{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree li:after{display:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree label{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;float:none;outline:none} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree button{background-attachment:scroll;background-color:transparent;background-image:none;background-position:0 0;background-repeat:no-repeat;background-size:100% 100%;border:0;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree img{border:0;display:inline-block;vertical-align:top;border-radius:0;outline:none;position:static} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-tree button::-moz-focus-inner{border: 0;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-max-width-none-important{max-width:none!important} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-button-important{border-radius:0!important;color:var(--wistia-player-icon-color)!important;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-css-reset-dialog-button-important{border-radius:0!important;color:#fff!important;} #wistia_chrome_23 #wistia_grid_68_wrapper .w-big-play-button:focus-visible{box-shadow:inset 0 0 0 2px #ffffff, inset 0 0 0 4px #101014!important;} #wistia_grid_68_wrapper{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;font-family:Arial,sans-serif;font-size:14px;height:100%;position:relative;text-align:left;width:100%;} #wistia_grid_68_wrapper *{-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box;} #wistia_grid_68_above{position:relative;} #wistia_grid_68_main{display:block;height:100%;position:relative;} #wistia_grid_68_behind{height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_68_center{height:100%;overflow:hidden;position:relative;width:100%;} #wistia_grid_68_front{display:none;height:100%;left:0;position:absolute;top:0;width:100%;} #wistia_grid_68_top_inside{position:absolute;left:0;top:0;width:100%;} #wistia_grid_68_top{width:100%;position:absolute;bottom:0;left:0;} #wistia_grid_68_bottom_inside{position:absolute;left:0;bottom:0;width:100%;} #wistia_grid_68_bottom{width:100%;position:absolute;top:0;left:0;} #wistia_grid_68_left_inside{height:100%;position:absolute;left:0;top:0;} #wistia_grid_68_left{height:100%;position:absolute;right:0;top:0;} #wistia_grid_68_right_inside{height:100%;right:0;position:absolute;top:0;} #wistia_grid_68_right{height:100%;left:0;position:absolute;top:0;} #wistia_grid_68_below{position:relative;}"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--blue": "#00A8E1",
+    "--indigo": "#6610f2",
+    "--purple": "#6f42c1",
+    "--pink": "#e83e8c",
+    "--red": "#dc3545",
+    "--orange": "#fd7e14",
+    "--yellow": "#ffc107",
+    "--green": "#69BE28",
+    "--teal": "#20c997",
+    "--cyan": "#17a2b8",
+    "--white": "#FFFFFF",
+    "--gray": "#6c757d",
+    "--gray-dark": "#343a40",
+    "--primary": "#00A8E1",
+    "--secondary": "#6c757d",
+    "--success": "#28a745",
+    "--info": "#17a2b8",
+    "--warning": "#ffc107",
+    "--danger": "#dc3545",
+    "--light": "#f8f9fa",
+    "--dark": "#343a40",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-sans-serif": "\"Helvetica Neue\", helvetica, arial, sans-serif",
+    "--font-family-monospace": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+    "--dark-green": "#005D55",
+    "--custom-yellow": "#dfdf00",
+    "--isi-padding": "30px",
+    "--isi-max-width": "1200px",
+    "--vh": "9px"
+  },
+  "_signals": {
+    "filteredInterstitials": 1,
+    "distinctHeadings": 25,
+    "mainTextLen": 47711,
+    "realImageCount": 42,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1ydl2nws1m.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 5232,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/medias/1ydl2nws1m.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_gsid",
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "_gsid",
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_r",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 3,
+        "hits": 1,
+        "example": "https://www.google-analytics.com/j/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_fv",
+          "_gaz",
+          "_p",
+          "_s",
+          "_ss",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gtm",
+          "ibt",
+          "ngs",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "policy.cookiereports.com",
+        "path": "/consent/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://policy.cookiereports.com/consent/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/activity;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.google.com",
+        "path": "/gmp/conversion/_dc_unique_id=14353806078237941505;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmA7I9yJyOqhVhWGaUhGdrJrvp53GoUh1jQ53A;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 42,
+        "hits": 1,
+        "example": "https://www.google.com/gmp/conversion/_dc_unique_id=14353806078237941505;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmA7I9yJyOqhVhWGaUhGdrJrvp53GoUh1jQ53A;_dc_time=1796637893;src=15140623;type=stren00;cat=stq_p0;rcb=8;ord=5121542312478;npa=0;auiddc=1717120647.1796637893;uaa=arm;uab=64;uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6;uamb=0;uam=;uap=macOS;uapv=26.6.2;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c21v9202115095z8831971016za20gzb831971016zd831971016xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~117776795~118131810~119404696~119860443~120213116~120385422~123322201~124324574~124324582;epver=2;dc_random=1796637893_FH2HoCL-87CyD7Jwl4-cRmYhVxs04Z7Sig;~oref=https%3A%2F%2Fstrensiq.com%2Fwhat-is-hpp",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fast.wistia.com",
+        "path": "/embed/medias/1ydl2nws1m.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "status": 200,
+        "bytes": 1365,
+        "hits": 1,
+        "example": "https://fast.wistia.com/embed/medias/1ydl2nws1m.m3u8",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "pipedream.wistia.com",
+        "path": "/mput",
+        "query": [
+          "topic"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 2,
+        "hits": 3,
+        "example": "https://pipedream.wistia.com/mput",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "distillery.wistia.com",
+        "path": "/x",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://distillery.wistia.com/x",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "fast.wistia.com",
+        "count": 7
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 4
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 3
+      },
+      {
+        "host": "ajax.googleapis.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.jsdelivr.net",
+        "count": 1
+      },
+      {
+        "host": "browser.sentry-cdn.com",
+        "count": 1
+      },
+      {
+        "host": "policy.cookiereports.com",
+        "count": 1
+      },
+      {
+        "host": "www.google-analytics.com",
+        "count": 1
+      },
+      {
+        "host": "cdn.mouseflow.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 1,
+    "triggers": [
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/strensiq?utm_source=strensiq.com&utm_medium=referral&utm_campaign=whatishpp_button"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://hppregistry.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexiononesource.com/"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#legalstatement"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#privacynotice"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/Legal#termsofuse"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://alexion.com/contact-alexion"
+      },
+      {
+        "marker": "ignore-popup",
+        "href": "https://policy.cookiereports.com/42ea041a-en-gb.html"
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 11,
+      "thirdPartyScriptHosts": 9,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/what-is-hpp.png",
+  "renderedHtml": "pages/what-is-hpp.html",
+  "slots": {
+    "type": "article",
+    "archetype": true,
+    "headline": {
+      "text": "What is hypophosphatasia (HPP)?",
+      "source": "_computed-styles.json lime heading",
+      "selector": "body > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(2) > div > div > h3"
+    },
+    "sections": [
+      {
+        "tag": "h2",
+        "text": "HPP AND ALP"
+      },
+      {
+        "tag": "h2",
+        "text": "HPP SIGNS AND SYMPTOMS"
+      },
+      {
+        "tag": "h2",
+        "text": "HPP Symptoms throughout a person’s life"
+      },
+      {
+        "tag": "h2",
+        "text": "How A Doctor May Diagnose HPP"
+      },
+      {
+        "tag": "h2",
+        "text": "The power of an hpp diagnosis"
+      },
+      {
+        "tag": "h2",
+        "text": "Conditions that can look like HPP"
+      },
+      {
+        "tag": "h2",
+        "text": "SPECIALISTS WHO CAN HELP WITH HPP"
+      },
+      {
+        "tag": "h2",
+        "text": "Geneticists"
+      },
+      {
+        "tag": "h2",
+        "text": "Orthopedists"
+      },
+      {
+        "tag": "h2",
+        "text": "endocrinologists"
+      },
+      {
+        "tag": "h2",
+        "text": "Rheumatologists"
+      },
+      {
+        "tag": "h2",
+        "text": "HPP PATIENT SUPPORT"
+      },
+      {
+        "tag": "h2",
+        "text": "LOOKING FOR HPP RESOURCES?"
+      }
+    ],
+    "subheads": 10,
+    "modules": [
+      "site-header",
+      "isi-tray",
+      "site-footer",
+      "social-rail",
+      "hero-split",
+      "page-subnav",
+      "section-heading",
+      "icon-columns",
+      "pill-callout",
+      "iq-callout",
+      "quote-band",
+      "video-promo-band",
+      "patient-support-promo",
+      "cta-band",
+      "skeleton-hotspots",
+      "exit-interstitial"
+    ],
+    "forms": 0,
+    "media": {
+      "imgs": 42,
+      "wistia": 1
+    }
+  }
+}
