@@ -1,20 +1,287 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* stylelint-disable no-descending-specificity -- the canon's source order IS the gated
+   cascade (stardust/prototypes/canon.css); reordering to satisfy the rule would change it */
+
+/* footer — strensiq.com chrome (replica canon .hpp-dtc-footer, stardust/prototypes/canon.css) */
+.footer .hpp-dtc-footer {
+  padding: 50px 0;
+  background-color: var(--dark-green);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.footer .hpp-dtc-footer-content {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 30px;
 }
 
-footer .footer p {
-  margin: 0;
+.footer .hpp-dtc-footer .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.footer .hpp-dtc-footer .footer-col {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.footer .hpp-dtc-footer a,
+.footer .hpp-dtc-footer li,
+.footer .hpp-dtc-footer p {
+  color: var(--white);
+}
+
+.footer .hpp-dtc-footer .subtitle {
+  margin-bottom: 11px;
+  color: var(--yellow);
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 1px;
+}
+
+.footer .hpp-dtc-footer .quick-links {
+  margin-bottom: 23px;
+}
+
+.footer .hpp-dtc-footer .quick-links ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer .hpp-dtc-footer .quick-links li {
+  width: 100%;
+  border-bottom: 1px solid rgb(150 150 150 / 30%);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 1px;
+}
+
+.footer .hpp-dtc-footer .quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 0;
+  font-weight: 600;
+}
+
+.footer .hpp-dtc-footer .quick-links a::after {
+  content: "";
+  flex: 0 0 10px;
+  width: 10px;
+  height: 10px;
+  background: url("/icons/arrow-right.svg") 100% / contain no-repeat;
+}
+
+.footer .hpp-dtc-footer .social-media {
+  margin-bottom: 54px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgb(150 150 150 / 30%);
+}
+
+.footer .hpp-dtc-footer .social-media .subtitle {
+  margin-bottom: 27px;
+}
+
+.footer .hpp-dtc-footer .social-media a {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.footer .hpp-dtc-footer .social-media img {
+  width: 45px;
+  height: 45px;
+}
+
+.footer .hpp-dtc-footer .alexion-logo {
+  display: block;
+  width: 200px;
+  height: auto;
+  margin-bottom: 46px;
+}
+
+.footer .hpp-dtc-footer p {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.footer .hpp-dtc-footer .legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 16px;
+  align-items: center;
+  max-width: max-content;
+  margin-top: 40px;
+}
+
+.footer .hpp-dtc-footer .legal-links li {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.footer .hpp-dtc-footer .legal-links li::after {
+  content: "|";
+  margin: 0 13px;
+}
+
+.footer .hpp-dtc-footer .legal-links li:last-child::after {
+  content: "";
+}
+
+.footer .hpp-dtc-footer .legal-links a {
+  display: block;
+}
+
+.footer .hpp-dtc-footer .legal-links .privacy-choices-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.footer .hpp-dtc-footer .privacy-choices-link::before {
+  content: "";
+  flex: 1 0 auto;
+  width: 30px;
+  height: 14px;
+  margin-right: 4px;
+  background: url("/icons/privacy-choices-icon.svg") no-repeat;
+}
+
+.footer .hpp-dtc-footer .br-lg {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .footer .hpp-dtc-footer {
+    padding: 67px 0 55px;
+  }
+
+  .footer .hpp-dtc-footer-content {
+    padding: 0 35px;
+  }
+
+  .footer .hpp-dtc-footer .social-media {
+    margin-bottom: 43px;
+  }
+
+  .footer .hpp-dtc-footer .social-media .subtitle {
+    margin-bottom: 20px;
+  }
+
+  .footer .hpp-dtc-footer p {
+    max-width: 88%;
+  }
+
+  .footer .hpp-dtc-footer .br-sm-lg {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  .footer .hpp-dtc-footer {
+    padding: 46px 0 63px;
+  }
+
+  .footer .hpp-dtc-footer-content {
+    margin: 0 auto;
+  }
+
+  .footer .hpp-dtc-footer .footer-col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .footer .hpp-dtc-footer .footer-col-links {
+    order: 2;
+  }
+
+  .footer .hpp-dtc-footer .subtitle {
+    line-height: 30px;
+  }
+
+  .footer .hpp-dtc-footer .quick-links .subtitle {
+    margin-bottom: 18px;
+  }
+
+  .footer .hpp-dtc-footer .quick-links ul {
+    justify-content: space-between;
+  }
+
+  .footer .hpp-dtc-footer .quick-links li {
+    width: 46%;
+  }
+
+  .footer .hpp-dtc-footer .quick-links li:nth-child(2) {
+    order: 3;
+  }
+
+  .footer .hpp-dtc-footer .quick-links li:nth-child(3) {
+    order: 2;
+  }
+
+  .footer .hpp-dtc-footer .quick-links li:nth-child(4) {
+    order: 4;
+  }
+
+  .footer .hpp-dtc-footer .quick-links a {
+    padding: 10px 0;
+  }
+
+  .footer .hpp-dtc-footer .social-media {
+    margin-bottom: 0;
+  }
+
+  .footer .hpp-dtc-footer .alexion-logo {
+    width: 176px;
+    margin: 10px 0 41px;
+  }
+
+  .footer .hpp-dtc-footer p {
+    max-width: 95.9%;
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .footer .hpp-dtc-footer .legal-links {
+    margin-top: 36px;
+  }
+
+  .footer .hpp-dtc-footer .legal-links li {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .footer .hpp-dtc-footer .legal-links li::after {
+    margin: 0 11px;
+  }
+
+  .footer .hpp-dtc-footer .br-lg,
+  .footer .hpp-dtc-footer .br-sm-lg {
+    display: inline;
+  }
+
+  /* static template (important-safety-information.css): logo capped at 175px */
+  body.header-alt .footer .hpp-dtc-footer .alexion-logo {
+    max-width: 175px;
+  }
+}
+
+@media (width >= 1024px) {
+  /* static template (important-safety-information.css >= 1024): padding-inline 2.15rem */
+  body.header-alt .footer .hpp-dtc-footer-content {
+    padding: 0 2.15rem;
+  }
+}
+
+@media (width >= 1200px) {
+  .footer .hpp-dtc-footer-content {
+    padding: 0 0 0 35px;
   }
 }

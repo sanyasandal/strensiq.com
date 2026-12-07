@@ -1,36 +1,199 @@
-/* stylelint-disable max-line-length */
-@font-face {
-  font-family: roboto-condensed;
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/roboto-condensed-bold.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+/*
+ * strensiq.com — brand faces (loaded by loadFonts(), not parsed at first paint).
+ * Lifted from the replica canon (stardust/prototypes/canon.css). The live brand faces
+ * (azo-sans-web / Azo Sans, Druk, cubano, A750-Sans) are licensed and NOT shipped here
+ * (dynamics A7/A8); these are the metric-matched OFL substitutes the canon gated on all
+ * seven archetypes. The brand family stays first in every stack (styles.css :root).
+ */
 
+/* Mulish → "Mulish Azo": Azo Sans ships 400 + 700 only (live renders 500 as 400, 600 as
+   700), so two static faces mirror that matching; size-adjust per face, ascent/descent
+   divided by the same factor so every face keeps Azo's 1.03 / 0.27 line metrics. */
 @font-face {
-  font-family: roboto;
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/roboto-bold.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: roboto;
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('../fonts/roboto-medium.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: roboto;
-  font-style: normal;
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
   font-weight: 400;
+  font-style: normal;
   font-display: swap;
-  src: url('../fonts/roboto-regular.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  size-adjust: 100.7%;
+  ascent-override: 102.28%;
+  descent-override: 26.81%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 101%;
+  ascent-override: 101.98%;
+  descent-override: 26.73%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-italic-latin-var.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  size-adjust: 100.7%;
+  ascent-override: 102.28%;
+  descent-override: 26.81%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-italic-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  size-adjust: 101%;
+  ascent-override: 101.98%;
+  descent-override: 26.73%;
+  line-gap-override: 0%;
+}
+
+/* League Gothic → "League Gothic Druk": raw width ratio vs druk-bold 1.013–1.014 → 100 %;
+   line metrics keep the effective 91.8 / 21.42 of the gated face. */
+@font-face {
+  font-family: "League Gothic Druk";
+  src: url("../fonts/league-gothic-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 100%;
+  ascent-override: 91.8%;
+  descent-override: 21.42%;
+  line-gap-override: 0%;
+}
+
+/* Per-glyph metric faces (unicode-range; declared after the primary faces so they are
+   matched first): live str-width at 16px, azo-sans-web vs Mulish — ® 0.55 / 0.54,
+   ™ 0.68 / 0.68, — 0.78 / 0.78 (400 / 700). */
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+00AE;
+  size-adjust: 55%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+00AE;
+  size-adjust: 54.1%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+2122;
+  size-adjust: 68.1%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+2122;
+  size-adjust: 67.8%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+2014;
+  size-adjust: 77.8%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+2014;
+  size-adjust: 77.5%;
+}
+
+/* Bold capitals: Azo 700 A–Z run narrower against Mulish than its lowercase (nav labels
+   0.993) — a capitals-only 700 face at 99.2 % keeps the desktop nav row near live. */
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A;
+  size-adjust: 99.2%;
+  ascent-override: 103.83%;
+  descent-override: 27.22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Mulish Azo";
+  src: url("../fonts/mulish-italic-latin-var.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0041-005A;
+  size-adjust: 99.2%;
+  ascent-override: 103.83%;
+  descent-override: 27.22%;
+  line-gap-override: 0%;
+}
+
+/* cubano (Adobe kit) → Lilita One: live quote copy width ratio 1.000; ascent/descent =
+   cubano's 100 / 20. */
+@font-face {
+  font-family: "Lilita Cubano";
+  src: url("../fonts/lilita-one-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 20%;
+  line-gap-override: 0%;
+}
+
+/* A750-Sans Bold (PageSubnav "Jump to" < 1024, weight 900) → Public Sans 700 at 97.8 %;
+   ascent/descent = A750's 93 / 30 divided by the factor. */
+@font-face {
+  font-family: "Public Sans A750";
+  src: url("../fonts/public-sans-700-latin.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 97.8%;
+  ascent-override: 95.09%;
+  descent-override: 30.67%;
+  line-gap-override: 0%;
+}
+
+/* Font Awesome 4.7 (SIL OFL) — only the source's fa-angle-right glyph (U+F105), subset */
+@font-face {
+  font-family: FontAwesome;
+  src: url("../fonts/fontawesome-angle-right.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
 }

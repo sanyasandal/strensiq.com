@@ -1,0 +1,291 @@
+/* stylelint-disable no-descending-specificity -- the canon's source order IS the gated
+   cascade (stardust/prototypes/canon.css); reordering to satisfy the rule would change it */
+
+/*
+ * isi — Important Safety Information chrome (replica canon, stardust/prototypes/canon.css):
+ * the sticky tray (fixed bottom until the in-page ISI is reached, +/- expands it) and the
+ * in-page block. The canon's per-element classes (isi__paragraph, isi--fs18, isi__list…)
+ * cannot be authored, so the same rules key on the authored structure of /fragments/isi:
+ * the first three elements are the 16px boxed-warning lead (< 768), everything from the
+ * 4th on is the 18px copy; the first list is the rounded two-column list.
+ */
+.isi .isi-sticky {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 259;
+  display: flex;
+  flex-direction: column;
+  height: 147px;
+  font-family: var(--font-azo);
+  font-size: 16px;
+  transition: all 0.25s linear;
+}
+
+.isi .isi-sticky.isi-sticky-hidden {
+  bottom: -40vh;
+}
+
+/* 404 + site-map — the pages' inline style: .isi-sticky.isi-fullHome { bottom: -40vh } */
+.isi .isi-sticky.isi-full-home {
+  bottom: -40vh;
+}
+
+/* core.css .isi-header { position: relative; z-index: 111 } — the bar paints over .isi-scroll */
+.isi .isi-header {
+  position: relative;
+  z-index: 111;
+  color: var(--white);
+  font-family: var(--font-azo);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
+}
+
+/* 404 + site-map — the pages' inline style: .isi-header { z-index: initial } */
+.isi.isi-tray-off .isi-header {
+  z-index: auto;
+}
+
+.isi .isi-header .l-grid {
+  position: relative;
+  display: flex;
+  height: 72px;
+  padding: 7.5px 30px 4.5px 33.5px;
+  background-color: var(--navy);
+}
+
+.isi .isi-banner {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding-top: 3px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 32px;
+  letter-spacing: 0.16px;
+}
+
+.isi .isi-banner strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 19px;
+  letter-spacing: 0.16px;
+}
+
+.isi .isi-expand-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  height: 100%;
+}
+
+.isi .isi-showmore,
+.isi .isi-showless {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 100%;
+  background: var(--cyan);
+  color: var(--white);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.isi .isi-showless {
+  display: none;
+}
+
+.isi .isi-sticky-full .isi-showmore {
+  display: none;
+}
+
+.isi .isi-sticky-full .isi-showless {
+  display: flex;
+}
+
+.isi .isi-scroll {
+  position: absolute;
+  inset: 28px 0 0;
+  overflow: hidden scroll;
+  background: var(--white);
+  scrollbar-width: none;
+}
+
+.isi .isi-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.isi .isi-scroll > .l-grid {
+  position: relative;
+  z-index: 1;
+  display: flow-root;
+  padding: 65px 29px 40px 33.5px;
+  color: var(--text);
+}
+
+.isi .isi-in-page-wrap .l-grid {
+  display: flow-root;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 29px 0 33.5px;
+  padding-bottom: 40px !important;
+  font-family: var(--font-azo);
+  font-size: 16px;
+}
+
+/* copy — canon .isi .isi__paragraph / .isi__header / .isi li */
+.isi .isi-block > p,
+.isi .isi-block li {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.16px;
+}
+
+/* canon .isi--fs18: everything after the boxed-warning lead */
+.isi .isi-block > :nth-child(n + 4),
+.isi .isi-block > :nth-child(n + 4) li {
+  font-size: 18px !important;
+  line-height: 26px !important;
+}
+
+.isi .isi-block strong {
+  font-weight: 700;
+}
+
+.isi .isi-block > ul {
+  margin: 0 0 16px 44px;
+  list-style-type: disc;
+}
+
+.isi .isi-block > ul:first-of-type {
+  margin-left: 20px;
+  padding-left: 24px;
+  list-style-type: circle;
+  columns: 2;
+}
+
+.isi .isi-block a {
+  color: var(--link-blue);
+  text-decoration: underline;
+}
+
+/* ISI block rhythm — per-position margins as measured on the live block (1440 / 360); lists
+   keep their 16px from the list rule above (higher specificity than > *) */
+.isi .isi-block > * {
+  margin-bottom: 20px;
+}
+
+.isi .isi-block > :nth-child(3),
+.isi .isi-block > :nth-child(6),
+.isi .isi-block > :nth-child(11) {
+  margin-bottom: 0;
+}
+
+/* how-strensiq-helps.css `div>div>div:nth-child(1)>p>strong { letter-spacing: .77px }` reaches
+   every ISI paragraph lead on the pages that load that sheet (theme how-strensiq-helps) */
+body.how-strensiq-helps .isi :is(.isi-scroll, .isi-in-page-wrap) p > strong {
+  letter-spacing: 0.77px;
+}
+
+@media (width >= 768px) {
+  .isi .isi-sticky {
+    height: 230px;
+  }
+
+  .isi .isi-header .l-grid {
+    height: auto;
+    padding: 15.7px 0 15.7px 60px;
+  }
+
+  .isi .isi-showmore,
+  .isi .isi-showless {
+    width: 72.31px;
+    height: 72.31px;
+  }
+
+  .isi .isi-banner strong {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 19px;
+  }
+
+  .isi .isi-block > p,
+  .isi .isi-block li {
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0.18px;
+  }
+
+  .isi .isi-scroll > .l-grid,
+  .isi .isi-in-page-wrap .l-grid {
+    padding-right: 65.3px;
+    padding-left: 58.5px;
+  }
+
+  .isi .isi-block > :nth-child(12) {
+    margin-bottom: 10px;
+  }
+}
+
+@media (width >= 1024px) {
+  .isi .isi-sticky {
+    height: 190px;
+  }
+
+  .isi .isi-header .l-grid {
+    height: 50px;
+  }
+
+  .isi .isi-showmore,
+  .isi .isi-showless {
+    width: 50px;
+    height: 50px;
+  }
+
+  .isi .isi-showless::before {
+    content: "SHOW LESS";
+    position: absolute;
+    top: 50%;
+    left: -145px;
+    font-size: 17px;
+    letter-spacing: 0.17px;
+    transform: translateY(-50%);
+  }
+
+  .isi .isi-block > ul:not(:first-of-type) {
+    margin-left: 40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .isi .isi-header .l-grid {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding-left: 31px;
+  }
+
+  .isi .isi-scroll > .l-grid {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 40px 25.6px;
+  }
+
+  .isi .isi-in-page-wrap .l-grid {
+    max-width: 1160px;
+    padding: 20px 25.6px 0;
+  }
+}
+
+/* css_main.css (>= 1366) .isi-scroll > .l-grid { padding-right: 0 } */
+@media (width >= 1366px) {
+  .isi .isi-scroll > .l-grid {
+    padding-right: 0;
+  }
+}

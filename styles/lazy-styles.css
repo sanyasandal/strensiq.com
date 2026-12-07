@@ -1,1 +1,64 @@
-/* add global styles that can be loaded post LCP here */
+/* post-LCP global styles */
+
+/* ---------- exit-link interstitial ("You are leaving Strensiq.com") — scripts/delayed.js
+   builds the <dialog> from /fragments/exit-modal (canon .exit-modal) ---------- */
+.exit-modal {
+  max-width: 500px;
+  padding: 0;
+  border: 0;
+  background: var(--dark-green);
+  color: var(--white);
+  text-align: center;
+}
+
+.exit-modal::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.exit-modal .exit-modal-close {
+  display: block;
+  margin-left: auto;
+  padding: 10px 16px;
+  color: var(--white);
+  font-size: 24px;
+}
+
+.exit-modal .exit-modal-body {
+  padding: 0 30px 20px;
+}
+
+.exit-modal .exit-modal-body h3 {
+  margin-bottom: 10px;
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.exit-modal .exit-modal-body :is(h5, p) {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.exit-modal .exit-modal-body a {
+  text-decoration: underline;
+}
+
+.exit-modal .exit-modal-footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 30px 30px;
+}
+
+.exit-modal .btn {
+  padding: 8px 16px;
+  border: 1px solid var(--white);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}

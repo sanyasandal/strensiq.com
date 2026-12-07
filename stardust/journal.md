@@ -267,3 +267,32 @@ There are 27 module candidates and 20 dynamic-feature rows; the six regulated fo
 - `blocks.mjs` + `plan.mjs` deduped 12 "blocks" from the sidecars' `data-module` values (live Sitecore containers:
   HeroModule ×13, PageSubnav ×13, FullStack …). Those are not EDS blocks; the C0 foundation unit locks the real
   library (`stardust/eds-block-library.md`) from the 27-module catalog before any cluster converts.
+
+## C0 foundation (3-foundation + 6-chrome) — canon lifted into styles + header/footer/isi blocks, chrome docs ready, DA gated on token (2026-12-07)
+- Runtime probe → `stardust/runtime-contract.json` (vanilla EDS 2026 vintage: `p.button-wrapper`, formatted-only
+  buttons, trusted-types default policy, template/theme metadata → body classes, no client section-metadata fold).
+- Foundation: `styles/styles.css` (canon tokens + base, Bootstrap border-box reset, `--nav-height: 0` overlay chrome,
+  button system = the source `.cta` outline, EW edit-mode repaint, empty-section collapse, Arial/Arial Narrow
+  metric fallbacks measured against the substitutes), `styles/fonts.css` (all canon faces incl. ® ™ — and A–Z
+  per-glyph faces; Font Awesome subset to U+F105, 452 B), `styles/lazy-styles.css` (exit modal). Fonts self-hosted
+  under `fonts/`; the brand family stays first in every stack; no licensed file ships (A7/A8 open).
+- Chrome: `blocks/header` (mobile header + scroll morph + side nav, desktop header + hover dropdowns, floating
+  sub-nav, side rail, cookie bar; active states from the path), `blocks/footer`, `blocks/isi` (auto-appended last
+  section from `/fragments/isi`; `isi: off` / `tray-off` metadata; 404 parks the tray), `scripts/delayed.js`
+  (exit interstitial from `/fragments/exit-modal`, ignore-popup/third-party rules re-derived from hrefs, off-site
+  targets). Canon BEM/camelCase classes kebab-cased for stylelint; values unchanged. `scripts.js` gained the ISI
+  auto-block, a `sections:loaded` event, the template stylesheet loader (`/templates/<t>/<t>.css`) and delayed.js.
+- Logos/icons are code-origin fixed assets under `/icons` (the STRENSIQ SVG logos embed raster data, 38–43 KB —
+  over the DA media limit); authored docs use `:icon:` for rail/social/Alexion marks. Boilerplate demo blocks
+  (cards, columns, hero), roboto fonts and search icon removed. `@babel/core` peer added to the lockfile (lint had
+  no parser); `.eslintignore` excludes `stardust/`; `content/` added to `.hlxignore`; `lint:breakpoints` wired.
+- Chrome documents: `content/nav.html`, `content/nav-isi.html` (ISI page: older nav without STRENSIQ Videos + the
+  cookie bar), `content/footer.html`, `content/fragments/isi.html` (tray + in-page copies verbatim; the live
+  370–383 px-only `<br>`s dropped), `content/fragments/exit-modal.html` — all `Robots: noindex`, David's-Model lint
+  0/0, ASCII-only.
+- Block library locked: `stardust/eds-block-library.md` — 4 chrome units + 22 content blocks with owners.
+- QA (harness, structural only): `npm run lint` clean; chrome probe 46/46 (1440/360: header rows, 67 px nav row,
+  dropdown hover, rail 366 px, ISI 13+13, tray hide/expand, menu toggle, scroll morph, floating sub-nav + dropdown,
+  exit modal both copies + ignore-popup new tab, header-alt + cookie bar + margin, 404 tray); qa-gate 11 ok / 2
+  expected fails (header block h=0 = overlay chrome; cap probe on a content-less page sees only the ISI 1160 cap).
+- Stopped before any DA PUT / preview (DA_TOKEN not yet issued).

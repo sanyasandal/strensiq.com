@@ -1,0 +1,29 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:deploy (C0 foundation, runtime-detection probe)",
+    "writtenAt": "2026-12-07",
+    "readArtifacts": ["scripts/scripts.js", "scripts/aem.js", "head.html", "404.html", "package.json"]
+  },
+  "runtime": "vanilla-eds",
+  "boilerplate": "@adobe/aem-boilerplate 1.3.0 (2026 main vintage: trusted-types default policy, buildWidgetAutoBlocks, consent-check)",
+  "blockWrapperClass": "block",
+  "blockDom": "div.section.<name>-container > div.<name>-wrapper > div.<name>.block[data-block-name][data-block-status]",
+  "defaultContentWrapper": "div.default-content-wrapper",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonizationRule": "p a[href] alone in its <p> (p text === a text, no <img>), wrapped in <strong> (primary), <em> (secondary) or both (accent); the emphasis tag is replaced by the classed anchor; URL-display links skipped",
+  "wrapTextNodes": "decorateBlock folds a cell whose first child is not P/PRE/UL/OL/PICTURE/TABLE/H1-6 (or PICTURE followed by more) into one <p>",
+  "sectionMetadata": "not folded client-side (aem.js); the delivery pipeline folds section-metadata server-side; build-harness.mjs mirrors it locally",
+  "templateAndTheme": "decorateTemplateAndTheme(): <meta name=template> and <meta name=theme> values (comma-split, toClassName) become body classes",
+  "chrome": "loadHeader/loadFooter build header/footer blocks in loadLazy; blocks fetch /nav and /footer (overridable by nav/footer metadata) via loadFragment",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "trustedTypes": "head.html CSP require-trusted-types-for 'script'; scripts.js installs a permissive 'default' policy (strips <script> only for createContextualFragment / document.write) — innerHTML assignments work",
+  "csp": "script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https: (no wasm-unsafe-eval; inline on* handlers never fire)",
+  "emptySectionCollapse": true,
+  "bodyGate": "styles.css body { display: none } + body.appear { display: block } (loadEager adds appear after decorateMain)",
+  "headerReservation": "header { height: var(--nav-height) } + header .header visibility hidden until data-block-status=loaded; this site's chrome is overlay (#108): --nav-height 0, both header bars position fixed/absolute",
+  "fontLoading": "loadFonts() loads styles/fonts.css eagerly at innerWidth >= 900 or with the fonts-loaded session flag, always in loadLazy",
+  "delayed": "loadDelayed() imports scripts/consent-check.js (stock) and scripts/delayed.js (project: exit-link interstitial + external-link targets); no 3 s timer in this vintage",
+  "errorPage": "404.html is a code-bus file (window.isErrorPage = true); it loads scripts.js, so decorateMain/auto-blocks/chrome run on it",
+  "lint": "eslint airbnb-base (@babel/eslint-parser; @babel/core peer now in the lockfile) + stylelint-config-standard; .eslintignore excludes stardust/ (pipeline tooling and prototypes, not runtime)"
+}

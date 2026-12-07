@@ -1,0 +1,17 @@
+{
+  "units": {
+    "foundation": {
+      "status": "running",
+      "kind": "foundation",
+      "templates": [
+        "*"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "gates": {},
+      "startedAt": "2026-12-07T14:45:38.057Z",
+      "endedAt": null,
+      "verdict": null
+    }
+  }
+}

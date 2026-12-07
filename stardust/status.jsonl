@@ -68,3 +68,8 @@
 {"ts":"2026-12-07T14:43:44Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"20 pages: 7 archetypes pending, 10 siblings content-pending, 3 stubs → redirects"}
 {"ts":"2026-12-07T14:43:44Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
 {"ts":"2026-12-07T14:45:17Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"coarse dedup (12 Sitecore containers); real block library locked in C0 → stardust/eds-block-library.md"}
+{"ts":"2026-12-07T14:45:38Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"C0 foundation unit running (code + chrome docs; DA PUT waits on token)"}
+{"ts":"2026-12-07T14:56:39Z","skill":"stardust:deploy","phase":"3-foundation","event":"start","track":"c0"}
+{"ts":"2026-12-07T15:18:14Z","skill":"stardust:deploy","phase":"3-foundation","event":"end","track":"c0","detail":"styles/fonts/lazy-styles + runtime-contract; lint clean; block library 26 rows","artifact":"stardust/eds-block-library.md"}
+{"ts":"2026-12-07T15:18:14Z","skill":"stardust:deploy","phase":"6-chrome","event":"start","track":"c0"}
+{"ts":"2026-12-07T15:18:14Z","skill":"stardust:deploy","phase":"6-chrome","event":"end","track":"c0","detail":"header/footer/isi blocks + delayed.js; chrome probe 46/46; DA PUT pending token","next":"coordinator: DA PUT + preview/publish nav, nav-isi, footer, fragments/isi, fragments/exit-modal"}

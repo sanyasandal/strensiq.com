@@ -1,89 +1,110 @@
+/* stylelint-disable no-descending-specificity -- the canon's source order IS the gated
+   cascade (stardust/prototypes/canon.css); reordering to satisfy the rule would change it */
+
 /*
- * Copyright 2020 Adobe. All rights reserved.
- * This file is licensed to you under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License. You may obtain a copy
- * of the License at http://www.apache.org/licenses/LICENSE-2.0
+ * strensiq.com — foundation (tokens, metric-matched fallback faces, base, buttons, section
+ * scaffold). Lifted from the replica canon (stardust/prototypes/canon.css): values come from
+ * the source CSS (styles_main.css, css_main.css, styles_core.css, anniversary.css) and
+ * computed styles at 1440/360. The source runs Bootstrap 4's reboot, so every box is
+ * border-box — the reset below is the source's own.
  *
- * Unless required by applicable law or agreed to in writing, software distributed under
- * the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR REPRESENTATIONS
- * OF ANY KIND, either express or implied. See the License for the specific language
- * governing permissions and limitations under the License.
+ * Fonts: no proprietary webfont ships. The live faces (azo-sans-web / Azo Sans, Druk,
+ * cubano, A750-Sans) are licensed (dynamics A7/A8) and stay FIRST in every stack; the
+ * self-hosted OFL substitutes in styles/fonts.css (Mulish, League Gothic, Lilita One,
+ * Public Sans, Font Awesome 4.7 subset) render in their place. Chrome lives in
+ * blocks/header, blocks/footer, blocks/isi; the exit modal in styles/lazy-styles.css.
  */
 
+/* metric-matched local fallbacks (first paint, before fonts.css lands) — Arial measured
+   against the substitutes (stardust/.work/c0/probes/fallback-metrics.mjs): Mulish Azo 400
+   paragraph width ratio 1.0387; League Gothic Druk uppercase vs Arial Narrow 0.6457; line
+   metrics divided by the factor so the line box matches the brand face (1.03 / 0.27 and
+   0.918 / 0.2142). */
+@font-face {
+  font-family: mulish-azo-fallback;
+  src: local("Arial");
+  size-adjust: 103.87%;
+  ascent-override: 99.16%;
+  descent-override: 25.99%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: league-gothic-druk-fallback;
+  src: local("Arial Narrow");
+  size-adjust: 64.57%;
+  ascent-override: 142.17%;
+  descent-override: 33.17%;
+  line-gap-override: 0%;
+}
+
 :root {
-  /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  /* fonts — the live family first, then the substitute, then its metric fallback */
+  --font-body: azo-sans-web, "Azo Sans", "Mulish Azo", mulish-azo-fallback, arial, sans-serif;
+  --font-azo: "Azo Sans", "Mulish Azo", mulish-azo-fallback, arial, sans-serif;
+  --font-display:
+    druk-bold, "Druk Web", "League Gothic Druk", league-gothic-druk-fallback, "Arial Black",
+    sans-serif;
+  --font-cubano: cubano, "Lilita Cubano", sans-serif;
+  --font-a750: "A750-Sans", "Public Sans A750", arial, helvetica, sans-serif;
 
-  /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
+  /* colours */
+  --custom-yellow: #dfdf00;
+  --dark-green: #005d55;
+  --green-900: #004a43;
+  --green-800: #004f48;
+  --lime: #69be28;
+  --teal: #0d7d89;
+  --yellow: #dfdf00;
+  --cyan: #00a8e1;
+  --cyan-dark: #0096c8;
+  --cyan-hover: #0084b1;
+  --link-blue: #113dcb;
+  --navy: #1b274d;
+  --text: #343434;
+  --gray: #707070;
+  --white: #fff;
 
-  /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
+  /* layout */
+  --container: 1190px;
 
-  /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
-
-  /* nav height */
-  --nav-height: 64px;
+  /* overlay chrome (#108): the mobile header is fixed and the desktop header absolute over
+     the hero, so nothing is reserved in flow */
+  --nav-height: 0px;
 }
 
-/* fallback fonts */
-@font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
-  src: local('Arial');
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@font-face {
-  font-family: roboto-fallback;
-  size-adjust: 99.529%;
-  src: local('Arial');
-}
-
-@media (width >= 900px) {
-  :root {
-    /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
-
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
-    --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
-  }
+/* styles_core.css html { overflow-y: scroll } + css_main.css body { overflow-x: hidden } —
+   the source clips sideways overflow on the body site-wide */
+html {
+  font-size: 62.5%;
+  text-size-adjust: 100%;
+  overflow-y: scroll;
 }
 
 body {
   display: none;
   margin: 0;
-  background-color: var(--background-color);
-  color: var(--text-color);
-  font-family: var(--body-font-family);
-  font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  overflow-x: hidden;
+  background: var(--white);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  -webkit-font-smoothing: antialiased;
 }
 
 body.appear {
   display: block;
 }
 
+/* chrome reservation (boilerplate structural layer) — overlay chrome reserves 0 */
 header {
   height: var(--nav-height);
 }
@@ -103,47 +124,64 @@ h2,
 h3,
 h4,
 h5,
-h6 {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
-  font-family: var(--heading-font-family);
-  font-weight: 600;
-  line-height: 1.25;
-  scroll-margin: 40px;
-}
-
-h1 { font-size: var(--heading-font-size-xxl); }
-h2 { font-size: var(--heading-font-size-xl); }
-h3 { font-size: var(--heading-font-size-l); }
-h4 { font-size: var(--heading-font-size-m); }
-h5 { font-size: var(--heading-font-size-s); }
-h6 { font-size: var(--heading-font-size-xs); }
-
+h6,
 p,
-dl,
-ol,
 ul,
-pre,
+ol,
+figure,
 blockquote {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+  margin: 0;
 }
 
-code,
-pre {
-  font-size: var(--body-font-size-s);
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 400;
 }
 
-pre {
-  padding: 16px;
-  border-radius: 8px;
-  background-color: var(--light-color);
-  overflow-x: auto;
-  white-space: pre;
+ul,
+ol {
+  padding: 0;
+  list-style: none;
 }
 
-main > div {
-  margin: 40px 16px;
+/* canon img reset + height:auto for pipeline <img width/height> (#36); the source keeps
+   images inline (vertical-align: middle), so no display:block here */
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.5s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+/* styles_core.css a, a:active, a:hover { outline: none } / a:focus { outline: thin dotted } */
+a,
+a:active,
+a:hover {
+  outline: none;
+}
+
+a:focus {
+  outline: thin dotted;
+}
+
+/* css_main.css a:focus, a:hover { color: #343434 } + a:hover { text-decoration: none } —
+   element specificity so class rules keep their live wins */
+a:where(:hover, :focus) {
+  color: #343434;
+}
+
+a:where(:hover) {
+  text-decoration: none;
 }
 
 input,
@@ -153,173 +191,211 @@ button {
   font: inherit;
 }
 
-/* links */
-a:any-link {
-  color: var(--link-color);
-  text-decoration: none;
-  overflow-wrap: break-word;
-}
-
-a:hover {
-  color: var(--link-hover-color);
-  text-decoration: underline;
-}
-
-/* buttons */
-p.button-wrapper {
-  margin: 12px 0;
-}
-
-a.button:any-link,
-button.button {
-  box-sizing: border-box;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  max-width: 100%;
-  margin: 0;
-  border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
-  font: inherit;
-  font-weight: 500;
-  line-height: 1.25;
-  text-decoration: none;
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
   cursor: pointer;
+}
+
+sup {
+  position: relative;
+  top: -0.5em;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+.d-none {
+  display: none !important;
+}
+
+html.u-lock-page,
+body.noscroll {
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
-a.button[aria-disabled="true"],
-button.button:disabled {
-  cursor: not-allowed;
-  pointer-events: none;
-}
-
-a.button.primary,
-button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
-}
-
-a.button.primary:hover,
-a.button.primary:focus-visible,
-button.button.primary:hover,
-button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
-}
-
-a.button.primary[aria-disabled="true"],
-a.button.primary[aria-disabled="true"]:hover,
-a.button.primary[aria-disabled="true"]:focus-visible,
-button.button.primary:disabled,
-button.button.primary:disabled:hover,
-button.button.primary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-a.button.secondary,
-button.button.secondary {
-  border-color: var(--text-color);
-  background-color: transparent;
-  color: var(--text-color);
-}
-
-a.button.secondary:hover,
-a.button.secondary:focus-visible,
-button.button.secondary:hover,
-button.button.secondary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-a.button.secondary[aria-disabled="true"],
-a.button.secondary[aria-disabled="true"]:hover,
-a.button.secondary[aria-disabled="true"]:focus-visible,
-button.button.secondary:disabled,
-button.button.secondary:disabled:hover,
-button.button.secondary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-/* high-impact call-to-action */
-a.button.accent,
-button.button.accent {
-  border-color: var(--link-color);
-  background-color: var(--link-color);
-  color: var(--background-color);
-}
-
-a.button.accent:hover,
-a.button.accent:focus-visible,
-button.button.accent:hover,
-button.button.accent:focus-visible {
-  border-color: var(--link-hover-color);
-  background-color: var(--link-hover-color);
-}
-
-a.button.accent[aria-disabled="true"],
-a.button.accent[aria-disabled="true"]:hover,
-a.button.accent[aria-disabled="true"]:focus-visible,
-button.button.accent:disabled,
-button.button.accent:disabled:hover,
-button.button.accent:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-main img {
-  max-width: 100%;
-  width: auto;
-  height: auto;
-}
-
+/* icons (decorateIcons → span.icon > img) */
 .icon {
   display: inline-block;
-  height: 24px;
   width: 24px;
+  height: 24px;
 }
 
 .icon img {
-  height: 100%;
   width: 100%;
+  height: 100%;
 }
 
-/* sections */
-main > .section {
-  margin: 40px 0;
+/* Font Awesome 4.7 — the source's fa-angle-right glyph (styles/fonts.css, subset) */
+.fa {
+  display: inline-block;
+  /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword -- icon font */
+  font: normal normal normal 14px/1 FontAwesome;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
 }
 
-main > .section > div {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 24px;
+.fa-angle-right::before {
+  content: "\f105";
 }
 
-main > .section:first-of-type {
-  margin-top: 0;
+/* chevron replacing the source's Font Awesome fa-angle-right in content */
+.chev::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 4px;
+  border-top: 2px solid currentcolor;
+  border-right: 2px solid currentcolor;
+  transform: translateY(-2px) rotate(45deg);
 }
 
-@media (width >= 900px) {
-  main > .section > div {
-    padding: 0 32px;
+/* ---------- buttons — the source's outline CTA (.cta / .cta.cta__white) ----------
+   <strong><a> → a.button.primary  = dark-green outline (.cta)
+   <em><a>     → a.button.secondary = white outline for dark grounds (.cta.cta__white)
+   <em><strong><a> → a.button.accent = cyan fill (the chrome's Sign Up look) */
+p.button-wrapper {
+  margin: 0;
+}
+
+a.button:any-link,
+button.button,
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 5px 10px;
+  border: 1px solid var(--dark-green);
+  background-color: transparent;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+a.button:any-link:hover,
+button.button:hover,
+.cta:hover {
+  background-color: var(--dark-green);
+  color: var(--white);
+}
+
+a.button.secondary:any-link,
+.cta.cta-white {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+a.button.secondary:any-link:hover,
+.cta.cta-white:hover {
+  background-color: var(--white);
+  color: var(--dark-green);
+}
+
+a.button.accent:any-link {
+  border-color: var(--cyan);
+  background-color: var(--cyan);
+  color: var(--white);
+}
+
+a.button.accent:any-link:hover {
+  border-color: var(--cyan-hover);
+  background-color: var(--cyan-hover);
+  color: var(--white);
+}
+
+@media (width >= 768px) {
+  a.button:any-link,
+  button.button,
+  .cta {
+    padding: 5px 23px;
   }
 }
 
-/* section metadata */
-main .section.light,
-main .section.highlight {
-  background-color: var(--light-color);
+/* Experience Workspace edit mode (EW3/EW6): repaint CTAs from their authored marks — only
+   matches inside the da.live inline editor, zero cost on published pages */
+.prosemirror-editor p > :is(strong, em) > a:any-link,
+.prosemirror-editor p > a:any-link:has(> :is(strong, em):only-child) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 5px 10px;
+  border: 1px solid var(--dark-green);
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.prosemirror-editor p > a:any-link > :is(strong, em) {
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.prosemirror-editor p > em > a:any-link,
+.prosemirror-editor p > a:any-link:has(> em:only-child) {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.prosemirror-editor p > em > strong > a:any-link,
+.prosemirror-editor p > strong > em > a:any-link {
+  border-color: var(--cyan);
+  background-color: var(--cyan);
+  color: var(--white);
+}
+
+a .prosemirror-editor a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- sections — the source's modules are full-bleed and carry their own caps
+   (DESIGN.json extensions.breakpoints: module caps 1136–1286 px, no shell cap except the
+   static template's 1200 px .l-grid), so the scaffold adds no max-width or gutter ---------- */
+main > .section {
   margin: 0;
-  padding: 40px 0;
+}
+
+main > .section > div {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* the page-metadata section is left empty after the pipeline folds it into <head> */
+main .section:empty {
+  display: none;
+}
+
+/* static template (theme header-alt) — the source page's inline style
+   `a { color: #113dcb; text-decoration: underline }`, global on that page; zero
+   specificity so every class rule (chrome, blocks) keeps winning, and it stands down on
+   hover/focus as live (css_main's a:hover / a:focus beats it there) */
+:where(body.header-alt) a:where(:not(:hover, :focus)) {
+  color: var(--link-blue);
+}
+
+:where(body.header-alt) a:where(:not(:hover)) {
+  text-decoration: underline;
 }

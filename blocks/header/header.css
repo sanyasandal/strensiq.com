@@ -1,273 +1,823 @@
-/* header and nav layout */
-header .nav-wrapper {
-  background-color: var(--background-color);
-  width: 100%;
-  z-index: 2;
+/* stylelint-disable no-descending-specificity -- the canon's source order IS the gated
+   cascade (stardust/prototypes/canon.css); reordering to satisfy the rule would change it */
+
+/*
+ * header — strensiq.com chrome (replica canon, stardust/prototypes/canon.css): the mobile
+ * header (< 1024, fixed, scroll morph + side nav), the desktop header (>= 1024, absolute over
+ * the hero), the floating sub-nav (< 1024), the fixed side rail (>= 1366) and the
+ * cookie-disclaimer bar. Canon BEM/camelCase class names are kebab-cased (stylelint);
+ * the values are the canon's. Body-class variants come from page metadata `theme`:
+ * anniversary (home), header-alt (white interior header), how-strensiq-works.
+ */
+
+/* ---------- mobile header (< 1024) — fixed; scroll morph: -visible (up) / -hidden (down) ---------- */
+.header .mobile-header {
   position: fixed;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  /* styles_main.css header.mobile-header — every page; the green bar is home's (anniversary) */
+  background: transparent linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%) 0% 0% no-repeat
+    padding-box;
+  transition: all 200ms ease-in-out;
 }
 
-header nav {
-  box-sizing: border-box;
+.header .mobile-header.mobile-header-hidden {
+  top: -100%;
+}
+
+.header .mobile-header.mobile-header-visible {
+  background: none;
+  background-color: var(--white);
+  box-shadow: 0 0 10px 5px rgb(52 52 52 / 10%);
+}
+
+.header .top-nav-mobile {
   display: grid;
-  grid-template:
-    'hamburger brand tools' var(--nav-height)
-    'sections sections sections' 1fr / auto 1fr auto;
+  grid-template-columns: repeat(4, 1fr);
   align-items: center;
-  gap: 0 24px;
-  margin: auto;
-  max-width: 1248px;
-  height: var(--nav-height);
-  padding: 0 24px;
-  font-family: var(--body-font-family);
+  padding: 10px 0;
+  background-color: #e3e3e3;
+  font-family: var(--font-azo);
+  text-align: center;
 }
 
-header nav[aria-expanded='true'] {
-  grid-template:
-    'hamburger brand' var(--nav-height)
-    'sections sections' 1fr
-    'tools tools' var(--nav-height) / auto 1fr;
-  overflow-y: auto;
-  min-height: 100dvh;
+.header .top-nav-mobile li {
+  position: relative;
 }
 
-@media (width >= 900px) {
-  header .nav-wrapper {
-    position: relative;
-  }
-
-  header nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 32px;
-    max-width: 1264px;
-    padding: 0 32px;
-  }
+.header .top-nav-mobile a {
+  display: block;
+  padding: 0 5px;
+  color: var(--cyan-dark);
+  font-size: 11px;
+  line-height: 14px;
 }
 
-header nav p {
-  margin: 0;
-  line-height: 1;
+.header .top-nav-mobile li:not(:last-of-type) a {
+  border-right: 1px solid var(--gray);
 }
 
-header nav a:any-link {
-  color: currentcolor;
+.header .top-nav-mobile .top-nav-mobile-hcp {
+  display: none;
 }
 
-/* hamburger */
-header nav .nav-hamburger {
-  grid-area: hamburger;
-  height: 22px;
+.header .mobile-header-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding-left: 30px;
+}
+
+.header .mobile-header .left-content,
+.header .mobile-header .right-content {
   display: flex;
   align-items: center;
 }
 
-header nav .nav-hamburger button {
-  height: 22px;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-  background-color: var(--background-color);
-  color: inherit;
-  overflow: initial;
-  text-overflow: initial;
-  white-space: initial;
+/* styles_anniversary.css (max-width: 1023px): body.anniversary header.mobile-header — home only */
+body.anniversary .header .mobile-header {
+  border-bottom: 1px solid var(--white);
+  background: linear-gradient(180deg, #002b27 0%, #005a52 100%);
 }
 
-header nav .nav-hamburger-icon,
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  box-sizing: border-box;
+body.anniversary .header .mobile-header .right-content {
+  padding-right: 10px;
+}
+
+.header .mobile-header-toggle {
   display: block;
+}
+
+.header .mobile-header-toggle .icon-bar {
+  display: block;
+  width: 25px;
+  height: 2px;
+  margin: 5px 0;
+  background-color: var(--white);
+  transition: all 0.3s ease;
+}
+
+.header .mobile-header-visible .icon-bar {
+  background-color: var(--dark-green);
+}
+
+.header .mobile-header-toggle[aria-expanded="true"] .icon-bar:nth-child(1) {
   position: relative;
-  width: 20px;
-}
-
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  content: '';
-  position: absolute;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon,
-header nav[aria-expanded='false'] .nav-hamburger-icon::before,
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  height: 2px;
-  border-radius: 2px;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::before {
-  top: -6px;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
   top: 6px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon {
-  height: 22px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::before,
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: 3px;
-  left: 1px;
   transform: rotate(45deg);
-  transform-origin: 2px 1px;
-  width: 24px;
-  height: 2px;
-  border-radius: 2px;
 }
 
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: unset;
-  bottom: 3px;
-  transform: rotate(-45deg);
+.header .mobile-header-toggle[aria-expanded="true"] .icon-bar:nth-child(2) {
+  display: none;
 }
 
-@media (width >= 900px) {
-  header nav .nav-hamburger {
-    display: none;
-    visibility: hidden;
-  }
+.header .mobile-header-toggle[aria-expanded="true"] .icon-bar:nth-child(3) {
+  position: relative;
+  top: -1px;
+  transform: rotate(-40deg);
 }
 
-/* brand */
-header .nav-brand {
-  grid-area: brand;
-  flex-basis: 128px;
-  font-size: var(--heading-font-size-s);
-  font-weight: 700;
-  line-height: 1;
-}
-
-header nav .nav-brand img {
-  width: 128px;
+/* live renders 102 × 60 (width="167" capped by max-width 102px, core.css img height auto) */
+.header .mobile-header-logo {
+  display: block;
+  width: 102px;
+  max-width: 102px;
   height: auto;
 }
 
-/* sections */
-header nav .nav-sections {
-  grid-area: sections;
-  flex: 1 1 auto;
+.header .mobile-header-logo.green {
   display: none;
-  visibility: hidden;
 }
 
-header nav[aria-expanded='true'] .nav-sections {
+.header .mobile-header-visible .mobile-header-logo.white {
+  display: none;
+}
+
+.header .mobile-header-visible .mobile-header-logo.green {
   display: block;
-  visibility: visible;
-  align-self: start;
 }
 
-header nav .nav-sections ul {
-  list-style: none;
-  padding-left: 0;
-  font-size: var(--body-font-size-s);
+.header .mobile-header-signup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 40px;
+  padding: 9px 8px 6px;
+  border: 1px solid var(--cyan);
+  background: var(--cyan);
+  color: var(--white);
+  font-family: var(--font-azo);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: 1.12px;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
-header nav .nav-sections ul > li {
-  font-weight: 500;
+.header .mobile-header-signup.events-button {
+  margin-left: 8px;
+  border-color: var(--yellow);
+  background: var(--yellow);
+  color: var(--dark-green);
 }
 
-header nav .nav-sections .nav-drop > button {
-  all: unset;
-  display: inline-block;
-  position: relative;
-  padding-right: 16px;
-  cursor: pointer;
-}
-
-header nav .nav-sections .nav-drop > button::after {
-  content: '';
+.header .mobile-header-sidenav {
   position: absolute;
-  top: 0.5em;
-  right: 2px;
-  transform: rotate(135deg);
-  width: 6px;
-  height: 6px;
-  border: 2px solid currentcolor;
-  border-radius: 0 1px 0 0;
-  border-width: 2px 2px 0 0;
+  top: 70px;
+  left: -100%;
+  width: 100%;
+  height: calc(100vh - 70px);
+  padding: 30px 30px 150px;
+  overflow-y: auto;
+  background: var(--dark-green);
+  text-align: left;
+  transition: left 0.3s ease;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='true']::after {
-  top: unset;
-  bottom: 0.5em;
-  transform: rotate(315deg);
+.header .mobile-header-sidenav.mobile-header-sidenav-opened {
+  left: 0;
 }
 
-header nav .nav-sections .nav-drop > button:focus-visible {
-  outline: 2px solid currentcolor;
-  outline-offset: 2px;
+.header .sidenav-menu-item:not(:last-of-type),
+.header .sidenav-menu-group {
+  border-bottom: 1px solid hsl(0deg 0% 91% / 50%);
 }
 
-header nav .nav-sections ul > li > ul {
-  margin-top: 0;
+.header .sidenav-menu-item a {
+  display: block;
+  padding: 25px 0;
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-header nav .nav-sections ul > li > ul > li {
-  font-weight: 400;
+.header .sidenav-menu > .sidenav-menu-item:last-of-type a {
+  font-weight: 700;
 }
 
-header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
+.header .sidenav-menu .menu-item-active {
+  color: var(--yellow) !important;
+  font-weight: 700 !important;
+}
+
+.header .sidenav-menu-group > a {
+  display: block;
+  padding: 25px 0 10px;
+  color: hsl(0deg 0% 100% / 55%);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.header .sidenav-menu-subgroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 315px;
+}
+
+.header .sidenav-menu-subgroup .sidenav-menu-item {
+  border: none;
+}
+
+.header .sidenav-menu-subgroup .sidenav-menu-item a {
+  padding: 10px 0;
+  font-weight: 500;
+  text-transform: none;
+}
+
+.header .sidenav-menu-subgroup .sidenav-menu-item:last-of-type a {
+  padding: 10px 0 25px;
+}
+
+.header .mobile-header-container.mobile-header-container-menu-opened {
+  background-color: var(--dark-green);
+}
+
+.header .mobile-header-container-menu-opened .right-content {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (width >= 375px) {
+  .header .mobile-header-signup.events-button {
+    margin-left: 16px;
+  }
+}
+
+@media (width >= 481px) {
+  .header .top-nav-mobile a {
+    font-size: 12px;
+  }
+}
+
+@media (width >= 768px) {
+  .header .top-nav-mobile {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .header .top-nav-mobile .top-nav-mobile-hcp {
+    display: block;
+  }
+
+  .header .sidenav-menu > .sidenav-menu-item:last-of-type {
+    display: none;
+  }
+
+  .header .sidenav-menu > .sidenav-menu-group:last-of-type {
+    border: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .header .mobile-header {
+    display: none;
+  }
+}
+
+/* ---------- desktop header (>= 1024) — absolute over the hero, black → transparent ---------- */
+.header .site-header {
   display: none;
 }
 
-@media (width >= 900px) {
-  header nav .nav-sections {
+/* the authored utility labels carry the mobile line breaks ("Important <br>Safety Info") */
+.header .topmenu br {
+  display: none;
+}
+
+@media (width >= 1024px) {
+  .header .site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
     display: block;
-    visibility: visible;
+    width: 100%;
+    background: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0%) 100%);
+    font-family: var(--font-azo);
+  }
+
+  .header .site-header .container {
+    display: flex;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding-left: 15px;
+  }
+
+  .header .site-header .logo {
+    flex: 0 0 auto;
+    width: 167px;
+    margin-left: -12px;
+    padding: 17px 0;
+  }
+
+  .header .site-header .logo img {
+    display: block;
+    width: 167px;
+  }
+
+  .header .site-header .hedright {
+    flex: 1 1 auto;
+  }
+
+  .header .topmenu {
+    height: 39px;
+    padding-top: 13px;
+    text-align: right;
+  }
+
+  .header .topmenu ul {
+    display: inline-flex;
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .header .topmenu li {
+    margin-left: 10px;
+    padding-left: 15px;
+  }
+
+  .header .topmenu li:first-child {
+    margin-left: 0;
+  }
+
+  .header .topmenu li.hcp-site {
+    padding-left: 38px;
+  }
+
+  .header .topmenu a {
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .header .topmenu .hcp-site a {
+    font-weight: 700;
+  }
+
+  /* css/main.css .hcp-site .fa — cyan 16px chevron, 7px lead */
+  .header .topmenu .hcp-site .fa {
+    position: relative;
+    top: 2px;
+    padding-left: 7px;
+    color: var(--cyan);
+    font-size: 16px;
+  }
+
+  .header .navrow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .header .nav {
+    display: inline-flex;
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  /* css/main.css .navbar-collapse .nav li { line-height: 65px } with an INLINE label: 18px
+     strut + 14px label in one 65px line box → the live row is 67px */
+  .header .nav > li {
+    position: relative;
+    margin-right: 40px;
+    line-height: 65px;
+  }
+
+  .header .nav > li > a {
+    display: inline;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 65px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
     white-space: nowrap;
   }
 
-  header nav .nav-sections ul {
+  .header .subnav {
+    position: absolute;
+    top: 67px;
+    right: 0;
+    z-index: 10;
     display: flex;
-    gap: 24px;
-    margin: 0;
+    flex-direction: column;
+    width: 100%;
+    min-width: 315px;
+    max-height: 0;
+    padding: 10px 30px;
+    overflow: hidden;
+    border-radius: 30px 0;
+    background-color: var(--white);
+    box-shadow: 0 0 2px 2px rgb(52 52 52 / 5%);
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      max-height 0.5s ease-in-out,
+      opacity 0.3s ease;
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li {
-    flex: 0 1 auto;
+  .header .has-sub-nav:hover .subnav,
+  .header .has-sub-nav:focus-within .subnav {
+    z-index: 5;
+    max-height: 50vh;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .header .subnav a {
     position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul {
-    display: none;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > button[aria-expanded='true'] + ul {
     display: block;
-    position: absolute;
-    left: -24px;
-    width: 200px;
-    top: 150%;
-    padding: 16px;
-    background-color: var(--light-color);
-    white-space: initial;
+    padding: 15px 0;
+    color: var(--dark-green);
+    font-size: 16px;
+    line-height: 20px;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.5s ease;
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > ul::before {
-    content: '';
-    position: absolute;
-    top: -8px;
-    left: 16px;
-    width: 0;
-    height: 0;
-    border-left: 8px solid transparent;
-    border-right: 8px solid transparent;
-    border-bottom: 8px solid var(--light-color);
+  .header .has-sub-nav:hover .subnav a,
+  .header .has-sub-nav:focus-within .subnav a {
+    opacity: 1;
+    transform: translateX(0);
   }
 
-  header nav .nav-sections .default-content-wrapper > ul > li > ul > li {
-    padding: 8px 0;
+  /* core.css .hasSubNav .subnav li a.active { font-weight: 700 } — the current page */
+  .header .subnav a.active {
+    font-weight: 700;
+  }
+
+  /* styles_main.css .in-flex .activeli:after (>= 992) — the current section's yellow underline */
+  .header .nav > li.activeli::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #dfdf00;
+    transition: all 0.3s ease;
+  }
+
+  .header .get-cta {
+    display: flex;
+  }
+
+  .header .get-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 37px;
+    padding: 9px 8px 6px;
+    background-color: var(--cyan);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .header .get-cta a.events-button {
+    margin-left: 20px;
+    background-color: var(--yellow);
+    color: var(--dark-green);
+  }
+
+  .header .get-cta a:hover {
+    background: var(--cyan-hover) !important;
+  }
+
+  /* how-strensiq-works.css (>= 992): .site-header .container .d-flex.jcnt-end .logo */
+  body.how-strensiq-works .header .site-header .logo {
+    margin-left: -5px;
   }
 }
 
-/* tools */
-header nav .nav-tools {
-  grid-area: tools;
+/* .hpp-dtc-p-how-strensiq-works .jcnt-end.align-items-center (>= 1366) { width: 1020px } —
+   the logo column shrinks to the rest of the 1190 px container: 160 px */
+@media (width >= 1366px) {
+  body.how-strensiq-works .header .site-header .hedright {
+    flex: 0 0 1020px;
+    width: 1020px;
+  }
+
+  body.how-strensiq-works .header .site-header .logo {
+    flex: 0 1 auto;
+    width: 160px;
+  }
+
+  body.how-strensiq-works .header .site-header .logo img {
+    width: 160px;
+  }
+}
+
+/* ---------- fixed side rail (>= 1366) ---------- */
+.header .hpp-dtc-m-sidebar {
+  display: none;
+}
+
+@media (width >= 1366px) {
+  .header .hpp-dtc-m-sidebar {
+    position: fixed;
+    top: 193.5px;
+    right: 0;
+    z-index: 999;
+    display: block;
+    width: 48px;
+
+    /* styles_main.css (>= 992) 36.6rem; header.js sets the first .hero-box height */
+    height: 366px;
+    padding: 38px 0 42px;
+    background-color: var(--cyan);
+  }
+
+  .header .hpp-dtc-m-sidebar ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .header .hpp-dtc-m-sidebar li {
+    display: flex;
+    justify-content: center;
+    height: 49px;
+  }
+
+  .header .hpp-dtc-m-sidebar a {
+    display: flex;
+    align-items: center;
+  }
+
+  .header .hpp-dtc-m-sidebar img {
+    display: block;
+    width: 26px;
+    height: 26px;
+    color: var(--cyan);
+    transition: color 0.2s ease-out;
+  }
+
+  .header .hpp-dtc-m-sidebar a:hover img {
+    color: var(--lime);
+  }
+}
+
+/* ---------- floating sub-nav (< 1024) — opened on scroll-down while the flag is up ---------- */
+.header .floating-subnav {
+  position: fixed;
+  top: -100%;
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 2px 25px;
+  background-color: var(--white);
+  box-shadow: 0 0 5px 5px rgb(52 52 52 / 15%);
+  transition: all 200ms ease;
+}
+
+.header .floating-subnav.floating-subnav-opened {
+  top: 0;
+}
+
+.header .floating-subnav-left-section {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.header .floating-subnav-left-section :is(h3, p) {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.header .floating-subnav .dropdown-button {
+  width: 36px;
+  height: 36px;
+  padding: 2.5px;
+  border: none;
+  outline: none;
+  background-color: var(--white);
+  transition: transform 200ms ease-in-out;
+}
+
+.header .floating-subnav .dropdown-button.dropdown-button-opened {
+  transform: rotate(180deg);
+}
+
+.header .floating-subnav-signup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82px;
+  height: 40px;
+  padding: 9px 8px 6px;
+  border: 1px solid var(--cyan);
+  background: var(--cyan);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.header .floating-subnav-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 0;
+  padding: 0 25px;
+  overflow: hidden;
+  background-color: var(--white);
+  box-shadow: 0 20px 20px 0 rgb(52 52 52 / 10%);
+  transition: all 200ms ease-in-out;
+}
+
+.header .floating-subnav-menu.floating-subnav-menu-opened {
+  height: auto;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  overflow: auto;
+}
+
+.header .floating-subnav-menu a {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 25px 0;
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.header .floating-subnav-menu a:not(:last-of-type) {
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* styles_main.css section.floating-subnav .floating-subnav__menu a.active — in-view jump link */
+.header .floating-subnav .floating-subnav-menu a.active {
+  color: #d0d023;
+  transition: all 0.3s ease;
+}
+
+@media (width >= 1024px) {
+  .header .floating-subnav {
+    display: none;
+  }
+}
+
+/* ---------- cookie-disclaimer bar (first child of both headers on pages whose nav document
+   carries it); shown by header.js until a [data-cookie] click ---------- */
+.header .cookie-disclaimer {
+  display: none;
+  width: 100%;
+  background: #00a8e1;
+}
+
+.header .cookie-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 10px;
+  color: var(--white);
+  font-family: var(--font-azo);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.header .cookie-banner .t-white,
+.header .cookie-banner .t-white p {
+  color: var(--white);
+}
+
+.header .cookie-banner .t-white a {
+  color: var(--white) !important;
+  text-decoration: underline !important;
+}
+
+.header .cookie-closer {
+  min-width: 35px;
+  margin-left: 5px;
+  text-align: center;
+}
+
+.header .cookie-closer a {
+  color: var(--white);
+  font-size: 25px;
+  line-height: 32px;
+}
+
+/* ---------- white-header chrome variant (body.header-alt) — on the source a page-level
+   stylesheet (important-safety-information.css); here page metadata theme → body class ---------- */
+body.header-alt .header .mobile-header {
+  border-bottom: 0;
+  background: none;
+}
+
+body.header-alt .header .mobile-header .mobile-header-logo.white,
+body.header-alt .header .mobile-header.mobile-header-menu-opened .mobile-header-logo.green {
+  display: none;
+}
+
+body.header-alt .header .mobile-header .mobile-header-logo.green,
+body.header-alt .header .mobile-header.mobile-header-menu-opened .mobile-header-logo.white {
+  display: block;
+}
+
+body.header-alt .header .mobile-header .icon-bar {
+  background-color: var(--dark-green);
+}
+
+body.header-alt .header .mobile-header.mobile-header-menu-opened .icon-bar {
+  background-color: var(--white);
+}
+
+/* the page's inline link rule would underline the sidenav group labels, which live keeps plain */
+body.header-alt .header .sidenav-menu-group > a {
+  text-decoration: none;
+}
+
+@media (width >= 1024px) {
+  body.header-alt .header .site-header {
+    background: none;
+    background-color: var(--white);
+  }
+
+  /* logo-alt at 167px shrinks to 165.64px beside the hedright row; margin-left 0 (>= 992) */
+  body.header-alt .header .site-header .logo {
+    width: 165.64px;
+    margin-left: 0;
+  }
+
+  body.header-alt .header .site-header .logo img {
+    width: 100%;
+  }
+
+  body.header-alt .header .topmenu li a,
+  body.header-alt .header .site-header .nav > li > a {
+    color: var(--dark-green);
+  }
+
+  /* the green row wraps "LIFE WITH STRENSIQ" onto a second 67px row */
+  body.header-alt .header .site-header .navrow {
+    justify-content: space-around;
+  }
+
+  body.header-alt .header .site-header .navbar-collapse {
+    flex: 0 1 auto;
+    min-width: 0;
+    text-align: right;
+  }
+
+  body.header-alt .header .site-header .nav {
+    flex-wrap: wrap;
+  }
+
+  body.header-alt .header .site-header .nav > li {
+    height: 67px;
+  }
+
+  body.header-alt .header .site-header .get-cta {
+    flex: 0 0 auto;
+  }
 }

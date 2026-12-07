@@ -10,6 +10,8 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
+  toClassName,
 } from './aem.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
@@ -35,6 +37,20 @@ if (window.trustedTypes && window.trustedTypes.createPolicy) {
     createScriptURL: (input) => input,
     createScript: (input) => input,
   });
+}
+
+/**
+ * Loads the page template's stylesheet: page metadata `template` → body class (stock
+ * decorateTemplateAndTheme) + /templates/<name>/<name>.css. Template CSS carries the
+ * section `style` vocabulary of that template's default-content sections, owned by the
+ * template's cluster (outside the frozen foundation). A missing file is ignored.
+ * @returns {Promise}
+ */
+function loadTemplateStyles() {
+  const template = getMetadata('template').split(',')[0].trim();
+  if (!template) return Promise.resolve();
+  const name = toClassName(template);
+  return loadCSS(`${window.hlx.codeBasePath}/templates/${name}/${name}.css`).catch(() => {});
 }
 
 /**
@@ -74,6 +90,25 @@ function buildWidgetAutoBlocks(main) {
 }
 
 /**
+ * Appends the ISI chrome (tray + in-page Important Safety Information) as the page's last
+ * section: an `isi` block whose only cell is the fragment path. Page metadata `isi` = `off`
+ * suppresses it (the ISI page itself, as live); `tray-off` keeps the tray below the viewport
+ * (site-map, as live; 404 does so on its own); `/path` points at another fragment.
+ * Runs for the page <main> only — never inside fragments (nav, footer, the ISI itself).
+ * @param {Element} main The container element
+ */
+function buildIsiBlock(main) {
+  if (main !== document.querySelector('main')) return;
+  if (main.querySelector('div.isi')) return;
+  const value = getMetadata('isi').trim();
+  if (['off', 'none', 'false', 'no'].includes(value.toLowerCase())) return;
+  const path = value.startsWith('/') ? value : '/fragments/isi';
+  const section = document.createElement('div');
+  section.append(buildBlock('isi', [[path]]));
+  main.append(section);
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */
@@ -97,6 +132,7 @@ function buildAutoBlocks(main) {
       });
     }
     buildWidgetAutoBlocks(main);
+    buildIsiBlock(main);
   } catch (error) {
     // eslint-disable-next-line no-console
     console.error('Auto Blocking failed', error);
@@ -162,9 +198,11 @@ export function decorateMain(main) {
 async function loadEager(doc) {
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
+  const templateStyles = loadTemplateStyles();
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    await templateStyles;
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
   }
@@ -188,6 +226,9 @@ async function loadLazy(doc) {
 
   const main = doc.querySelector('main');
   await loadSections(main);
+  // chrome state machines (header sub-nav flag, side rail, ISI) observe page sections
+  document.body.dataset.sectionsLoaded = 'true';
+  document.dispatchEvent(new CustomEvent('sections:loaded'));
 
   const { hash } = window.location;
   const element = hash ? doc.getElementById(hash.substring(1)) : false;
@@ -205,7 +246,8 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
-  // load anything that can be postponed to the latest here
+  // exit-link interstitial + external-link targets
+  import('./delayed.js');
 }
 
 async function loadPage() {
