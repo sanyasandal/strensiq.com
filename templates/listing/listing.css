@@ -867,9 +867,32 @@ body.listing main .hero-split.events .hero-text p {
 }
 
 @media (width >= 992px) {
+  .hero-split.resources .hero-bg {
+    z-index: 1;
+  }
+
+  /* the live content ends 30 px over the white curve + shadow (live .row.mx-0::after, 100 px,
+     radius 100) that closes the photo at ~y 607 under the jump button (fix round 3) */
   .hero-split.resources .content {
-    margin-bottom: 140px;
+    margin-bottom: 30px;
     padding: 0 15px;
+  }
+
+  /* live 24 px: the row's two flex lines share the slack, so this sets the curve's y */
+  .hero-split.resources .pre-title {
+    margin-top: 24px;
+  }
+
+  .hero-split.resources .hero-row::after {
+    content: "";
+    position: relative;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100px;
+    border-top-left-radius: 100px;
+    background: var(--white);
+    box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
   }
 
   .hero-split.resources .hero-box {
