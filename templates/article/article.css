@@ -610,3 +610,1664 @@ body.article .quote-band.article .description br {
     top: 12rem;
   }
 }
+
+/* how-to-use */
+
+/* ---------- /life-with-strensiq/how-to-use-strensiq — section styles `htu-*` (live
+   .how-to-use page CSS, values measured on the live page at 1440 / 360). Append-only group:
+     htu-hero           hero-split (what-is-hpp) deltas: image set, box, caption, video line
+     htu-dosed          "How STRENSIQ is dosed" (live section.howitsdosed)
+     htu-video          video-promo-band deltas (image set ≥ 993 | 768–992 | < 768)
+     htu-self-injection "Preparing for self-injection" head + icon-columns + pill-callout
+     htu-quote          quote-band (article) — no deltas beyond the shared look
+     htu-tips           "Tips for smooth injection" (grey ground, icon list + injection sites)
+     htu-isr            "Resources for ISRs" (two lists, figure, brochure CTA, two cards)
+     htu-resources      "STRENSIQ injection resources" (grey ground, figure, pill-callout)
+     htu-courage        video-promo-band, box on the left (live .hero-box-finding)
+     htu-more-tips      cta-band (live .looking-for-strensiq) ---------- */
+
+/* hero: 1 = ≥ 993, 2 = 768–992, 3 = < 768 (live <source> set; the live 1100–1365 source is a
+   broken ".pngg" URL — the build shows the photo there, inconsistency fixed) */
+@media (width <= 767px) {
+  body.article main .section.htu-hero .hero-split .hero-bg-count-3 .hero-bg-item-1,
+  body.article main .section.htu-hero .hero-split .hero-bg-count-3 .hero-bg-item-2 {
+    display: none;
+  }
+
+  body.article main .section.htu-hero .hero-split .hero-bg-count-3 .hero-bg-item-3 {
+    display: block;
+  }
+}
+
+@media (width >= 768px) and (width <= 992px) {
+  body.article main .section.htu-hero .hero-split .hero-bg-count-3 .hero-bg-item-3 {
+    display: none;
+  }
+
+  body.article main .section.htu-hero .hero-split .hero-bg-count-3 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+/* the play line (live .video-link-container: 45 px cyan disc + copy) — a plain link here */
+body.article main .section.htu-hero .hero-split .hero-text p:has(> a[href*="wistia"]) {
+  position: relative;
+  min-height: 47px;
+  margin-top: 18px;
+  padding-left: 63px;
+}
+
+body.article main .section.htu-hero .hero-split .hero-text p:has(> a[href*="wistia"])::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 47px;
+  height: 47px;
+  border-radius: 50%;
+  background-color: var(--cyan);
+}
+
+body.article main .section.htu-hero .hero-split .hero-text p:has(> a[href*="wistia"])::after {
+  content: "";
+  position: absolute;
+  top: 13.5px;
+  left: 20px;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 12px solid var(--white);
+}
+
+body.article main .section.htu-hero .hero-split .hero-text a:any-link {
+  color: var(--white);
+  text-decoration: none;
+}
+
+@media (width <= 413px) {
+  body.article main .section.htu-hero .hero-split.what-is-hpp .content {
+    margin-top: 17rem;
+  }
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-hero .hero-split .hero-text p:has(> a[href*="wistia"]) {
+    margin-top: 24px;
+    padding-left: 69px;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.htu-hero .hero-split.what-is-hpp .content {
+    margin-top: 14.1rem;
+  }
+
+  body.article main .section.htu-hero .hero-split.what-is-hpp .hero-box {
+    max-width: 600px;
+  }
+
+  body.article main .section.htu-hero .hero-split .pre-title {
+    margin-left: 40px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0.28px;
+  }
+
+  body.article main .section.htu-hero .hero-split .pre-title br {
+    display: none;
+  }
+}
+
+/* shared section-head type of the htu sections (live .t-headline) */
+body.article main .section:is(.htu-dosed, .htu-self-injection, .htu-tips, .htu-isr, .htu-resources)
+  .default-content-wrapper h2 {
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 1.57px;
+  text-transform: uppercase;
+}
+
+body.article main .section:is(.htu-dosed, .htu-self-injection, .htu-tips, .htu-isr, .htu-resources)
+  .default-content-wrapper p {
+  font-family: var(--font-body);
+  font-size: 16.09px;
+  line-height: 26.55px;
+}
+
+@media (width >= 768px) {
+  body.article main .section:is(.htu-dosed, .htu-self-injection, .htu-tips, .htu-isr, .htu-resources)
+    .default-content-wrapper h2 {
+    font-size: 45px;
+  }
+
+  body.article main .section:is(.htu-dosed, .htu-self-injection, .htu-tips, .htu-isr, .htu-resources)
+    .default-content-wrapper p {
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+}
+
+/* ---------- htu-dosed (live section.howitsdosed > .l-ten.t-center) ---------- */
+body.article main .section.htu-dosed .default-content-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper h2 {
+  padding-bottom: 25px;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper p {
+  padding: 0 12px;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper p:has(> strong:only-child) {
+  margin-top: 30px;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper p:has(> picture, > img) {
+  margin: 30px 0;
+  padding: 0;
+  line-height: 0;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper p:has(> picture, > img) img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* the desktop chart ≥ 768, the stacked phone chart below (live u-hide--sm / u-show--sm) */
+body.article main .section.htu-dosed .default-content-wrapper p:has(> picture, > img):has(+ p > strong:only-child) {
+  display: none;
+}
+
+body.article main .section.htu-dosed .default-content-wrapper a:any-link {
+  color: var(--cyan);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-dosed .default-content-wrapper p:has(> picture, > img):has(+ p > strong:only-child) {
+    display: block;
+  }
+
+  body.article main .section.htu-dosed .default-content-wrapper p:has(> strong:only-child) + p:has(> picture, > img) {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.htu-dosed {
+    padding: 89px 0 63.6px;
+  }
+
+  body.article main .section.htu-dosed .default-content-wrapper {
+    padding: 0;
+  }
+
+  body.article main .section.htu-dosed .default-content-wrapper h2 {
+    padding-bottom: 20px;
+  }
+
+  body.article main .section.htu-dosed .default-content-wrapper p {
+    margin-top: 30px;
+    padding: 0;
+  }
+
+  body.article main .section.htu-dosed .default-content-wrapper p:has(> strong:only-child) {
+    display: none;
+  }
+}
+
+/* ---------- htu-video / htu-courage (video-promo-band deltas) ---------- */
+
+/* injection video: 1 = ≥ 993 and < 768, 2 = 768–992 (live <source> set) */
+@media (width <= 767px) {
+  body.article main .section.htu-video .video-promo-band .hero-bg-count-2 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.article main .section.htu-video .video-promo-band .hero-bg-count-2 .hero-bg-item-2 {
+    display: none;
+  }
+}
+
+@media (width >= 768px) and (width <= 992px) {
+  body.article main .section.htu-video .video-promo-band .hero-bg-count-2 .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.article main .section.htu-video .video-promo-band .hero-bg-count-2 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width <= 652px) {
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .content {
+    margin-top: 237px;
+  }
+}
+
+@media (width <= 767px) {
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .hero-box {
+    padding: 30px 30px 40px;
+  }
+
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .hero-box .header {
+    font-size: 42px;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .hero-box {
+    max-width: 528px;
+  }
+
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .hero-box .header {
+    margin-bottom: 0;
+  }
+
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .hero-box p {
+    margin-bottom: 17px;
+  }
+
+  body.article main .section.htu-video .video-promo-band {
+    min-height: 73.2rem;
+  }
+
+  body.article main .section.htu-video .video-promo-band .content {
+    margin-bottom: 164px;
+  }
+
+  /* live .hero-box-finding: the box sits on the left of the photo */
+  body.article main .section.htu-courage .video-promo-band .content {
+    margin-top: 250px;
+    margin-bottom: 187px;
+    padding: 0 15px;
+  }
+
+  body.article main .section.htu-courage .video-promo-band .hero-box {
+    align-self: flex-start;
+  }
+}
+
+/* ---------- htu-self-injection (live section.howitsdosed.pb-5 + #selfinjection icon panels +
+   section.record medical-alert card) ---------- */
+body.article main .section.htu-self-injection {
+  padding: 60.9px 30px 50px;
+}
+
+body.article main .section.htu-self-injection .default-content-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+body.article main .section.htu-self-injection .default-content-wrapper h2 {
+  padding-bottom: 25px;
+}
+
+body.article main .section.htu-self-injection .default-content-wrapper p {
+  margin-bottom: 15px;
+  font-family: var(--font-azo);
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.18px;
+}
+
+body.article main .section.htu-self-injection .icon-columns,
+body.article main .section.htu-self-injection .icon-columns .icon-columns-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+body.article main .section.htu-self-injection .icon-columns .content-holder {
+  margin: 0;
+  padding: 0;
+}
+
+body.article main .section.htu-self-injection .icon-columns .content-holder-child {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0;
+  text-align: center;
+}
+
+body.article main .section.htu-self-injection .icon-columns .image-holder img {
+  width: 160px;
+  height: 160px;
+  margin: 5px 0 20px;
+}
+
+body.article main .section.htu-self-injection .icon-columns .title {
+  margin: 15px 0 20px;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 22px;
+  letter-spacing: 1.29px;
+  text-transform: uppercase;
+}
+
+body.article main .section.htu-self-injection .icon-columns .description p {
+  padding-bottom: 40px;
+  font-size: 16px;
+  line-height: 26.4px;
+  letter-spacing: 0.18px;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout-wrapper {
+  margin-top: 82px;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-container {
+  padding: 0;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  padding: 22px 30px 44px;
+  text-align: center;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-logo {
+  max-width: none;
+  margin: 0 0 15px;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-logo img {
+  width: 75px;
+  height: 75px;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-description {
+  padding: 0;
+  text-align: center;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout h3 {
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0.16px;
+}
+
+body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout h3 a:any-link {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill {
+    display: flex;
+    max-width: 960px;
+    padding: 34px 44px;
+    text-align: left;
+  }
+
+  body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-logo {
+    margin: 0 25px 0 0;
+  }
+
+  body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-logo img {
+    width: 84px;
+    height: 84px;
+  }
+
+  body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout .callout-fill-description {
+    text-align: left;
+  }
+
+  body.article main .section:is(.htu-self-injection, .htu-resources) .pill-callout h3 {
+    font-size: 20px;
+    letter-spacing: 0.18px;
+  }
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-self-injection .default-content-wrapper p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.article main .section.htu-self-injection .icon-columns .description p {
+    padding-bottom: 0;
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.article main .section.htu-self-injection {
+    padding: 63.6px 20px 83.6px;
+  }
+
+  body.article main .section.htu-self-injection .default-content-wrapper {
+    padding-bottom: 15px;
+  }
+
+  body.article main .section.htu-self-injection .default-content-wrapper h2 {
+    padding-bottom: 20px;
+  }
+
+  body.article main .section.htu-self-injection .icon-columns .content-holder {
+    flex-wrap: nowrap;
+  }
+
+  body.article main .section.htu-self-injection .icon-columns .content-holder-child {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+    padding: 30px 20px;
+  }
+
+  body.article main .section.htu-self-injection .icon-columns .title {
+    font-size: 22px;
+    letter-spacing: normal;
+  }
+
+  body.article main .section.htu-self-injection .pill-callout-wrapper {
+    margin-top: 63.6px;
+  }
+}
+
+/* ---------- htu-tips (live #injectiontips.smooth-injection-background: copy + icon list on
+   the left, the injection-sites figure on the right; the safety note under the list) ---------- */
+body.article main .section.htu-tips {
+  padding: 81px 30px 59px;
+  background-color: #f2f2f2;
+}
+
+body.article main .section.htu-tips .default-content-wrapper h2 {
+  margin-bottom: 30.9px;
+  text-align: center;
+}
+
+body.article main .section.htu-tips .default-content-wrapper p {
+  margin-bottom: 30px;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: left;
+}
+
+body.article main .section.htu-tips .icon-columns,
+body.article main .section.htu-tips .icon-columns .icon-columns-content,
+body.article main .section.htu-tips .icon-columns .content-holder {
+  margin: 0;
+  padding: 0;
+}
+
+body.article main .section.htu-tips .icon-columns .content-holder-child {
+  display: flex;
+  flex: 0 0 100%;
+  align-items: center;
+  max-width: 100%;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+body.article main .section.htu-tips .icon-columns .content-holder-child:first-child {
+  align-items: flex-start;
+}
+
+body.article main .section.htu-tips .icon-columns .content-holder-child:nth-child(3) {
+  margin-bottom: 30px;
+}
+
+body.article main .section.htu-tips .icon-columns .image-holder {
+  flex: none;
+  line-height: 0;
+}
+
+body.article main .section.htu-tips .icon-columns .image-holder img {
+  width: 47px;
+  height: 47px;
+  margin: 5px 0 20px;
+}
+
+body.article main .section.htu-tips .icon-columns .content {
+  padding-right: 30px;
+}
+
+body.article main .section.htu-tips .icon-columns .description p {
+  padding-left: 20px;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: left;
+}
+
+body.article main .section.htu-tips .icon-columns .description p + p {
+  margin-top: 22px;
+}
+
+/* the safety note (no icon): live mobile copy 270 px wide, 50.9 px under it */
+body.article main .section.htu-tips .icon-columns .content-holder-child:not(:has(.image-holder)) {
+  margin-bottom: 0;
+  padding-bottom: 50.9px;
+}
+
+body.article main .section.htu-tips .icon-columns .content-holder-child:not(:has(.image-holder)) p {
+  padding-left: 0;
+}
+
+body.article main .section.htu-tips .default-content-wrapper:last-child {
+  text-align: center;
+}
+
+body.article main .section.htu-tips .default-content-wrapper:last-child p:has(> picture, > img) {
+  margin: 0;
+  line-height: 0;
+  text-align: center;
+}
+
+body.article main .section.htu-tips .default-content-wrapper:last-child img {
+  width: 100%;
+  max-width: 367px;
+  height: auto;
+}
+
+/* the phone figure only 375–767 (live <source media="(min-width:375px)">) */
+body.article main .section.htu-tips .default-content-wrapper:last-child p:has(> picture, > img) + p:has(> picture, > img) {
+  display: none;
+}
+
+body.article main .section.htu-tips .default-content-wrapper:last-child h3 {
+  margin-top: 50px;
+  padding: 0 20px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21.7px;
+  letter-spacing: 0.14px;
+}
+
+body.article main .section.htu-tips .default-content-wrapper:last-child p:not(:has(> picture, > img)) {
+  margin: 0;
+  padding: 0 20px;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: 0.14px;
+  text-align: center;
+}
+
+@media (width >= 375px) and (width <= 767px) {
+  body.article main .section.htu-tips .default-content-wrapper:last-child p:has(> picture, > img):has(+ p > :is(picture, img)) {
+    display: none;
+  }
+
+  body.article main .section.htu-tips .default-content-wrapper:last-child p:has(> picture, > img) + p:has(> picture, > img) {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-tips .default-content-wrapper p,
+  body.article main .section.htu-tips .icon-columns .description p {
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.article main .section.htu-tips .icon-columns .description p {
+    line-height: 30px;
+    letter-spacing: 0.18px;
+  }
+
+  body.article main .section.htu-tips .default-content-wrapper:last-child p:not(:has(> picture, > img)) {
+    font-size: 14px;
+    line-height: 23.1px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.article main .section.htu-tips {
+    display: grid;
+    grid-template-columns: minmax(0, 564px) minmax(0, 564px);
+    column-gap: 40px;
+    justify-content: center;
+    margin-bottom: 53.6px;
+    padding: 84px 15px 0;
+  }
+
+  body.article main .section.htu-tips > .default-content-wrapper:first-child {
+    grid-area: 1 / 1;
+  }
+
+  body.article main .section.htu-tips > .icon-columns-wrapper {
+    grid-area: 2 / 1;
+  }
+
+  body.article main .section.htu-tips > .default-content-wrapper:last-child {
+    grid-area: 1 / 2 / span 2;
+    margin-top: 75.6px;
+  }
+
+  body.article main .section.htu-tips .default-content-wrapper h2 {
+    margin-bottom: 33.6px;
+    text-align: left;
+  }
+
+  body.article main .section.htu-tips .icon-columns .image-holder img {
+    width: 48px;
+    height: 48px;
+  }
+
+  body.article main .section.htu-tips .icon-columns .content-holder-child:first-child img {
+    width: 57px;
+    height: 57px;
+  }
+
+  body.article main .section.htu-tips .icon-columns .content {
+    padding-right: 56.4px;
+  }
+
+  body.article main .section.htu-tips .icon-columns .content-holder-child:not(:has(.image-holder)) {
+    padding-bottom: 104px;
+  }
+
+  body.article main .section.htu-tips .icon-columns .content-holder-child:not(:has(.image-holder)) .content {
+    padding-right: 0;
+  }
+
+  body.article main .section.htu-tips .default-content-wrapper:last-child h3 {
+    margin-top: 50px;
+  }
+}
+
+/* ---------- htu-isr (live #resources.resources-injection-site + the ISR cards) ---------- */
+body.article main .section.htu-isr {
+  padding: 82px 30px 0;
+}
+
+body.article main .section.htu-isr .default-content-wrapper h2 {
+  text-align: center;
+  text-transform: none;
+}
+
+body.article main .section.htu-isr .default-content-wrapper > p {
+  margin-top: 21px;
+  padding-right: 10px;
+  font-size: 16px;
+  line-height: 26.4px;
+  letter-spacing: 0.16px;
+}
+
+body.article main .section.htu-isr .default-content-wrapper h3 {
+  margin-top: 21px;
+  color: #69be28;
+  font-family: var(--font-a750);
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 0.2px;
+}
+
+body.article main .section.htu-isr ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+body.article main .section.htu-isr .default-content-wrapper li {
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0.16px;
+}
+
+/* the ISR figure shows beside the lists from 768 (live: not rendered on phones) */
+body.article main .section.htu-isr .default-content-wrapper > p:has(> picture, > img) {
+  display: none;
+  margin: 30px 0 0;
+  line-height: 0;
+}
+
+body.article main .section.htu-isr .default-content-wrapper img {
+  width: 273px;
+  height: auto;
+}
+
+body.article main .section.htu-isr .default-content-wrapper > p.button-wrapper {
+  margin-top: 0;
+  padding: 10px 30px 30px;
+  text-align: center;
+}
+
+body.article main .section:is(.htu-isr, .htu-resources) a.button:any-link {
+  position: relative;
+  height: auto;
+  margin-top: 30.9px;
+  padding: 10px 20px;
+  border-width: 2px;
+  font-size: 16px;
+  line-height: 26.55px;
+}
+
+body.article main .section:is(.htu-isr, .htu-resources) a.button:any-link::after {
+  content: "";
+  flex: none;
+  width: 17px;
+  height: 17px;
+  margin-left: 12px;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M8.5 1v10M4 7l4.5 4.5L13 7M1 12v4h15v-4' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+body.article main .section.htu-isr a.button:any-link {
+  display: flex;
+  width: 240px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+}
+
+/* the two ISR cards (live .what-to-do / .managing-isrs): full-bleed on phones */
+body.article main .section.htu-isr .icon-columns-wrapper {
+  margin: 40px -30px 0;
+}
+
+body.article main .section.htu-isr .icon-columns,
+body.article main .section.htu-isr .icon-columns .icon-columns-content,
+body.article main .section.htu-isr .icon-columns .content-holder {
+  margin: 0;
+  padding: 0;
+}
+
+body.article main .section.htu-isr .icon-columns .content-holder-child {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 50px 40px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  letter-spacing: 0.18px;
+}
+
+body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child {
+  padding: 50px 40px 20px;
+  background-color: var(--white);
+  color: var(--text);
+}
+
+body.article main .section.htu-isr .icon-columns .title {
+  padding-right: 60px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0.84px;
+  text-transform: uppercase;
+}
+
+body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child .title {
+  padding-right: 0;
+  color: #005d55;
+  font-size: 30px;
+}
+
+body.article main .section.htu-isr .icon-columns .description p {
+  margin: 20px 0 15px;
+  font-size: 16px;
+  line-height: 26.4px;
+}
+
+body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child .description p {
+  margin: 25px 0 15px;
+  font-size: 16.09px;
+  line-height: 26.55px;
+  letter-spacing: 0.16px;
+}
+
+body.article main .section.htu-isr .icon-columns .description li {
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.16px;
+}
+
+body.article main .section.htu-isr .icon-columns .description a:any-link {
+  color: var(--cyan);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-isr .default-content-wrapper > p {
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper > p:has(> picture, > img) {
+    display: block;
+  }
+
+  body.article main .section.htu-isr .icon-columns-wrapper {
+    margin: 33px 0 0;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder {
+    gap: 40px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child,
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child {
+    border-radius: 35px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child {
+    padding: 50px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child {
+    padding: 50px 50px 30px;
+    background-color: #f2f2f2;
+  }
+
+  body.article main .section.htu-isr .icon-columns .title,
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child .title {
+    margin-bottom: 15px;
+    padding-right: 0;
+    font-size: 28px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .description p,
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child .description p {
+    margin: 0 0 15px;
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child .description p {
+    letter-spacing: 0.84px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .description li {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0.18px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.article main .section.htu-isr {
+    padding: 0 15px;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper {
+    display: grid;
+    grid-template-columns: 302px 383px 1fr;
+    max-width: 1168px;
+    margin: 0 auto;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper > * {
+    grid-column: 1 / 3;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper h2 {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper > p,
+  body.article main .section.htu-isr .default-content-wrapper h3 {
+    margin-top: 24px;
+    padding-right: 0;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper h3 {
+    margin-bottom: 25px;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper ul {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper ul + ul {
+    grid-column: 2;
+    padding-left: 100px;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper > p:has(> picture, > img) {
+    grid-area: 2 / 3 / 5;
+    justify-self: end;
+    margin: 30px 85px 0 0;
+  }
+
+  body.article main .section.htu-isr .default-content-wrapper > p.button-wrapper {
+    grid-row: 5;
+    margin-top: 6px;
+    padding: 0 0 0 6px;
+    text-align: left;
+  }
+
+  body.article main .section.htu-isr a.button:any-link {
+    display: inline-flex;
+    width: auto;
+    margin: 33.6px 0 0;
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .icon-columns-content {
+    max-width: 1168px;
+    margin: 0 auto;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder {
+    flex-wrap: nowrap;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child {
+    flex: 0 0 564px;
+  }
+
+  body.article main .section.htu-isr .icon-columns .content-holder-child + .content-holder-child {
+    flex: 0 0 443px;
+  }
+}
+
+/* ---------- htu-resources (live .strensiq-injection-background + .one-source-section) ---------- */
+body.article main .section.htu-resources {
+  margin-top: 30px;
+  padding: 0 30px 50px;
+  background-color: #f2f2f2;
+}
+
+body.article main .section.htu-resources .default-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+body.article main .section.htu-resources .default-content-wrapper > p:has(> picture, > img) {
+  order: -1;
+  line-height: 0;
+}
+
+body.article main .section.htu-resources .default-content-wrapper img {
+  width: 100%;
+  height: auto;
+}
+
+body.article main .section.htu-resources .default-content-wrapper h2 {
+  margin-top: 31px;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+body.article main .section.htu-resources .default-content-wrapper h3 {
+  margin: 20.9px 0 5px;
+  color: #69be28;
+  font-family: var(--font-a750);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 56px;
+  letter-spacing: 0.2px;
+}
+
+body.article main .section.htu-resources .default-content-wrapper > p.button-wrapper {
+  text-align: center;
+}
+
+body.article main .section.htu-resources .pill-callout-wrapper {
+  margin: 60.9px -18px 0 -2px;
+}
+
+body.article main .section.htu-resources .pill-callout .callout-fill {
+  padding: 34px;
+}
+
+body.article main .section.htu-resources .pill-callout h3 {
+  line-height: 30px;
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-resources .pill-callout h3 {
+    line-height: 26px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.article main .section.htu-resources {
+    margin-top: 33px;
+    padding: 0 15px 100px;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper {
+    display: grid;
+    grid-template-columns: minmax(0, 564px) minmax(0, 564px);
+    column-gap: 40px;
+    justify-content: center;
+    text-align: left;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper > * {
+    grid-column: 1;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper > p:has(> picture, > img) {
+    grid-area: 1 / 2 / span 6;
+    margin-top: 25px;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper h2 {
+    margin-top: 0;
+    padding-top: 60px;
+    font-size: 45px;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper h3 {
+    margin-top: 23.6px;
+    line-height: 32px;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper > p:not(.button-wrapper) {
+    padding-right: 50px;
+  }
+
+  body.article main .section.htu-resources .default-content-wrapper > p.button-wrapper {
+    text-align: left;
+  }
+
+  body.article main .section.htu-resources a.button:any-link {
+    margin-top: 33.6px;
+    line-height: 24px;
+  }
+
+  body.article main .section.htu-resources .pill-callout-wrapper {
+    margin: 63.6px 0 0;
+  }
+
+  body.article main .section.htu-resources .pill-callout .callout-fill {
+    padding: 34px 44px;
+  }
+}
+
+/* ---------- htu-more-tips (cta-band; live .looking-for-strensiq) ---------- */
+body.article main .section.htu-more-tips {
+  margin-top: 52px;
+}
+
+body.article main .section.htu-more-tips .cta-band .cta-content {
+  padding: 50px 0;
+}
+
+body.article main .section.htu-more-tips .cta-band .green-bar-section {
+  left: 0;
+  width: 100%;
+  padding: 0 30px;
+}
+
+body.article main .section.htu-more-tips .cta-band .title {
+  margin-bottom: 20px;
+  padding: 0;
+}
+
+body.article main .section.htu-more-tips .cta-band .description {
+  width: 100%;
+  max-width: 958px;
+  margin: 0 0 35px;
+  padding: 0;
+}
+
+body.article main .section.htu-more-tips .cta-band .description p {
+  line-height: 26px;
+  letter-spacing: 0.16px;
+}
+
+body.article main .section.htu-more-tips .cta-band .button-holder a.button:any-link {
+  max-width: none;
+  padding: 5px 13px;
+  letter-spacing: 1.4px;
+}
+
+@media (width >= 768px) {
+  body.article main .section.htu-more-tips {
+    margin-top: 0;
+  }
+
+  body.article main .section.htu-more-tips .cta-band .cta-content {
+    padding: 80px 0 80px 80px;
+  }
+
+  body.article main .section.htu-more-tips .cta-band .green-bar-section {
+    padding: 0;
+  }
+
+  body.article main .section.htu-more-tips .cta-band .button-holder a.button:any-link {
+    padding: 5px 23px;
+    letter-spacing: 1.6px;
+  }
+}
+
+/* phone rhythm: the live sub-nav overlaps the hero by 15 px and sits 30 px above the dosing
+   head; the live video boxes overhang their band by 13 px */
+@media (width <= 767px) {
+  /* flow-root keeps this margin out of the sub-nav jump button collapse (-100 px) */
+  body.article main .section.htu-hero {
+    display: flow-root;
+  }
+
+  body.article main .section.htu-hero > .hero-split-wrapper {
+    margin-bottom: -25px;
+  }
+
+  body.article main .section:is(.htu-video, .htu-courage) .video-promo-band .content {
+    margin-bottom: -13px;
+  }
+}
+
+@media (width <= 991px) {
+  body.article main .section.htu-dosed {
+    margin-top: -30px;
+  }
+}
+
+/* htu-quote (quote-band article) on phones: the live photo keeps its 17 / 40 px padding and the
+   band 40 px under the attribution */
+@media (width <= 767px) {
+  body.article main .section.htu-quote .quote-band .image-holder img {
+    margin-bottom: 0;
+    padding: 17px 0 40px;
+  }
+
+  body.article main .section.htu-quote .quote-band {
+    padding-bottom: 40px;
+  }
+}
+
+/* tips */
+
+/* ---------- /life-with-strensiq/tips-for-using-strensiq — section styles `tips-*` (live
+   .tips-for-using-strensiq page CSS, values measured on the live page at 1440 / 360). Append-only:
+     tips-hero    hero-split (what-is-hpp) deltas: image set ≥ 993 | < 993, box, offsets
+     tips-store   "How to store STRENSIQ" head + do-dont + pill-callout (live .tips-callout)
+     tips-video   video-promo-band deltas (live .live-with-confidence-hero.tips…, image set
+                  ≥ 993 and < 768 | 768–992)
+     tips-travel  "Traveling with STRENSIQ" head + icon-columns (live .hpp-dtc-icons-panel)
+     tips-cta     cta-band (live .hpp-dtc-looking-for-resources) ---------- */
+
+/* hero: 1 = ≥ 993, 2 = < 993 (live <source> set: hero-1920.jpg / her-tablet-1x.jpg) */
+@media (width <= 992px) {
+  body.article main .section.tips-hero .hero-split .hero-bg-count-2 .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.article main .section.tips-hero .hero-split .hero-bg-count-2 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width <= 767px) {
+  /* live: the sub-nav starts 10 px above the hero bottom (611 / 621 at 360) */
+  body.article main .section.tips-hero {
+    display: flow-root;
+  }
+
+  body.article main .section.tips-hero > .hero-split-wrapper {
+    margin-bottom: -20px;
+  }
+
+  body.article main .section.tips-hero .hero-split.what-is-hpp .content {
+    margin-top: 190px;
+  }
+
+  body.article main .section.tips-hero .hero-split .hero-box {
+    padding: 45px 35px 30px 30px;
+  }
+
+  body.article main .section.tips-hero .hero-split .hero-box .header {
+    font-size: 42px;
+  }
+
+  body.article main .section.tips-hero .hero-split .hero-text p {
+    margin: 0 0 12px;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.tips-hero .hero-split.what-is-hpp .content {
+    margin-top: 141px;
+    margin-bottom: 40px;
+  }
+
+  body.article main .section.tips-hero .hero-split.what-is-hpp .hero-box {
+    max-width: 580px;
+    padding: 57px 55px 50px 80px;
+  }
+
+  body.article main .section.tips-hero .hero-split .hero-box .header {
+    margin-bottom: 14px;
+  }
+
+  body.article main .section.tips-hero .hero-split .pre-title {
+    margin-top: 35px;
+  }
+}
+
+/* ---------- tips-store (live section.howtostorestrensiq: centred head, DO / DO NOT, callout) ---------- */
+body.article main .section:is(.tips-store, .tips-travel) .default-content-wrapper {
+  text-align: center;
+}
+
+body.article main .section:is(.tips-store, .tips-travel) .default-content-wrapper h2 {
+  margin: 0;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 41.18px;
+  font-weight: 400;
+  line-height: 41.18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+body.article main .section.tips-store .default-content-wrapper {
+  padding: 0 30px;
+}
+
+body.article main .section.tips-store .default-content-wrapper h2 {
+  margin-bottom: 15px;
+}
+
+body.article main .section.tips-store .default-content-wrapper p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16.09px;
+  line-height: 26.55px;
+}
+
+body.article main .section.tips-store .do-dont-wrapper {
+  margin-top: 30.9px;
+}
+
+/* the single-use callout (live .tips-callout .hpp-dtc-callout-fill) */
+body.article main .section.tips-store .pill-callout .callout-container {
+  padding: 0 30px;
+}
+
+body.article main .section.tips-store .pill-callout .callout-fill {
+  width: 100%;
+  margin: 38px 0 0;
+  padding: 20px 20px 30px;
+}
+
+body.article main .section.tips-store .pill-callout .callout-fill-logo {
+  margin: 0 auto 11px;
+}
+
+body.article main .section.tips-store .pill-callout .callout-fill-description {
+  padding: 0;
+}
+
+body.article main .section.tips-store .pill-callout .callout-fill-description p {
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.2px;
+}
+
+@media (width >= 768px) {
+  body.article main .section:is(.tips-store, .tips-travel) .default-content-wrapper h2 {
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  body.article main .section.tips-store .default-content-wrapper p {
+    font-size: 18px;
+    line-height: 29.7px;
+  }
+
+  body.article main .section.tips-store .pill-callout .callout-fill {
+    padding: 22px 35px 23px;
+  }
+
+  body.article main .section.tips-store .pill-callout .callout-fill-logo {
+    margin: 0 26px 0 0;
+  }
+
+  body.article main .section.tips-store .pill-callout .callout-fill-description {
+    text-align: left;
+  }
+
+  body.article main .section.tips-store .pill-callout .callout-fill-description p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.tips-store .default-content-wrapper {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  body.article main .section.tips-store .do-dont-wrapper {
+    margin-top: 33.6px;
+  }
+
+  /* live .tips-callout: 1160 px, 15 px left inset, pulled 20 px left of the 1200 px column */
+  body.article main .section.tips-store .pill-callout .callout-container {
+    max-width: 1200px;
+    padding: 0 40px 0 15px;
+  }
+
+  body.article main .section.tips-store .pill-callout .callout-fill {
+    max-width: 958px;
+    margin: 62px auto 0;
+  }
+}
+
+/* phone: the live third DO item keeps a trailing empty paragraph (27 px under its copy) */
+@media (width <= 767px) {
+  body.article main .section.tips-store .do-dont .dd-col-1 .dd-item-3 .dd-text {
+    padding-bottom: 27px;
+  }
+
+  body.article main .section.tips-store .default-content-wrapper {
+    padding-top: 1px;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.tips-store .default-content-wrapper {
+    padding-top: 3.6px;
+  }
+}
+
+/* ---------- tips-video (video-promo-band; live .live-with-confidence-hero.tips…) ---------- */
+
+/* travel video: 1 = ≥ 993 and < 768, 2 = 768–992 (live <source> set) */
+@media (width <= 767px) {
+  body.article main .section.tips-video .video-promo-band .hero-bg-count-2 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-bg-count-2 .hero-bg-item-2 {
+    display: none;
+  }
+
+  body.article main .section.tips-video {
+    margin-top: 25px;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-bg img {
+    top: 20px;
+  }
+
+  body.article main .section.tips-video .video-promo-band .content {
+    margin-top: 135px;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-box .header {
+    padding-left: 25px;
+    font-size: 42px;
+    letter-spacing: 1.22px;
+  }
+}
+
+@media (width >= 768px) and (width <= 992px) {
+  body.article main .section.tips-video .video-promo-band .hero-bg-count-2 .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-bg-count-2 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.tips-video {
+    margin-top: 63px;
+  }
+
+  /* the box sits at the top right of the 1200 px column, shrink-wrapped (live max 628 px) */
+  body.article main .section.tips-video .video-promo-band .content {
+    display: block;
+    max-width: 1200px;
+    margin: 140px auto 312px;
+    padding: 0 15px;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-box {
+    width: fit-content;
+    max-width: 628px;
+    margin-left: auto;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-box .header {
+    font-size: 42px;
+    line-height: 42px;
+    letter-spacing: 1.22px;
+  }
+
+  body.article main .section.tips-video .video-promo-band .hero-box p {
+    margin: 0 0 17px;
+    padding-top: 15px;
+  }
+}
+
+/* ---------- tips-travel (live #travelwithstrensiq .hpp-dtc-icons-panel.traveling-with-strensiq) ---------- */
+body.article main .section.tips-travel {
+  margin-top: 60px;
+  padding-bottom: 54px;
+}
+
+body.article main .section.tips-travel .default-content-wrapper {
+  padding: 25px 24px 0;
+}
+
+body.article main .section.tips-travel .default-content-wrapper h2 {
+  font-size: 45px;
+  line-height: 45px;
+}
+
+body.article main .section.tips-travel .default-content-wrapper p {
+  margin: 18px 0 0;
+  padding: 0 15px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+}
+
+body.article main .section.tips-travel .icon-columns-wrapper {
+  padding: 0 39px;
+}
+
+body.article main .section.tips-travel .icon-columns,
+body.article main .section.tips-travel .icon-columns .icon-columns-content {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.article main .section.tips-travel .icon-columns .content-holder {
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+/* phone: stacked cards, each closed by a 1 px grey rule */
+body.article main .section.tips-travel .icon-columns .content-holder-child {
+  max-width: none;
+  padding: 40px 0;
+  border-bottom: 1px solid #c5c5c5;
+  text-align: center;
+}
+
+body.article main .section.tips-travel .icon-columns .content-holder-child:last-child {
+  padding-bottom: 0;
+}
+
+body.article main .section.tips-travel .icon-columns .image-holder {
+  line-height: 0;
+}
+
+body.article main .section.tips-travel .icon-columns .image-holder img {
+  display: block;
+  width: 164px;
+  height: auto;
+  margin: 0 auto 34px;
+}
+
+body.article main .section.tips-travel .icon-columns .title :is(h2, h3, h4) {
+  margin: 0 0 20px;
+  color: #005d55;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+body.article main .section.tips-travel .icon-columns .description p {
+  margin: 0;
+  color: #343434;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+}
+
+body.article main .section.tips-travel .icon-columns .description a:any-link {
+  color: var(--cyan);
+}
+
+@media (width >= 768px) {
+  body.article main .section.tips-travel .default-content-wrapper h2 br {
+    display: none;
+  }
+}
+
+@media (width >= 992px) {
+  body.article main .section.tips-travel {
+    margin-top: 0;
+    padding-bottom: 100px;
+  }
+
+  body.article main .section.tips-travel .default-content-wrapper {
+    max-width: 1190px;
+    margin: 0 auto;
+    padding: 100px 0 0;
+  }
+
+  body.article main .section.tips-travel .default-content-wrapper h2 {
+    padding: 0 180px;
+  }
+
+  body.article main .section.tips-travel .default-content-wrapper p {
+    max-width: 790px;
+    margin: 34px auto 0;
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.article main .section.tips-travel .icon-columns-wrapper {
+    max-width: 1220px;
+    margin: 50px auto 0;
+    padding: 0;
+  }
+
+  body.article main .section.tips-travel .icon-columns .content-holder {
+    flex-flow: row nowrap;
+  }
+
+  body.article main .section.tips-travel .icon-columns .content-holder-child {
+    flex: 1 1 0;
+    padding: 0 0 0 15px;
+    border-bottom: 0;
+  }
+
+  body.article main .section.tips-travel .icon-columns .image-holder img {
+    width: 184px;
+    margin-bottom: 26px;
+    padding: 17px 0;
+    box-sizing: content-box;
+  }
+
+  body.article main .section.tips-travel .icon-columns .title :is(h2, h3, h4) {
+    margin-bottom: 16px;
+    font-size: 22px;
+    line-height: 22px;
+    letter-spacing: 0.44px;
+  }
+
+  body.article main .section.tips-travel .icon-columns .description p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+/* ---------- tips-cta (cta-band; live .hpp-dtc-looking-for-resources) ---------- */
+body.article main .section.tips-cta .cta-band {
+  padding: 0;
+}
+
+/* the block's .cta-row pulls 15 px out on both sides */
+body.article main .section.tips-cta .cta-band .cta-content {
+  padding: 60px 29px;
+}
+
+body.article main .section.tips-cta .cta-band .green-bar-section {
+  left: 0;
+  width: 100%;
+  padding: 0;
+}
+
+body.article main .section.tips-cta .cta-band .title {
+  margin-bottom: 20px;
+  padding: 0 16px;
+  font-size: 42px;
+  line-height: 42px;
+  letter-spacing: 2px;
+}
+
+body.article main .section.tips-cta .cta-band .description {
+  margin: 30px 0;
+  padding: 0 17px;
+}
+
+body.article main .section.tips-cta .cta-band .description p {
+  letter-spacing: 0.1px;
+}
+
+@media (width >= 768px) {
+  body.article main .section.tips-cta .cta-band .cta-content {
+    padding: 80px;
+  }
+
+  body.article main .section.tips-cta .cta-band .title {
+    margin-bottom: 25px;
+    padding: 0;
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  body.article main .section.tips-cta .cta-band .description {
+    margin: 0 0 30px;
+    padding: 0;
+    text-align: left;
+  }
+
+  /* live: the copy break shows from 768 (d-none d-md-block) */
+  body.article main .section.tips-cta .cta-band .description br {
+    display: inline;
+  }
+}
+
+/* live: 10 % left inset, 1140 px column (title x 255 at 1440; band padding 0 here) */
+@media (width >= 1200px) {
+  body.article main .section.tips-cta .cta-band .cta-content {
+    max-width: none;
+    margin: 0;
+    padding: 80px 60px 80px 270px;
+  }
+}
