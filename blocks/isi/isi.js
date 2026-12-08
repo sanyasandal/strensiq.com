@@ -91,12 +91,24 @@ export default async function decorate(block) {
   block.id = 'ISI';
   block.replaceChildren(sticky, head, wrap);
 
-  new IntersectionObserver(([entry]) => {
-    const reached = entry.isIntersecting || entry.boundingClientRect.top < 0;
-    if (!sticky.classList.contains('isi-sticky-full')) {
-      sticky.classList.toggle('isi-sticky-hidden', reached);
-    }
-  }).observe(head);
+  // hidden once the in-page header is in view or scrolled past. Position-based (like the source's
+  // scroll handler): an IntersectionObserver alone never fires on an instant jump from below the
+  // header to above it (Home key, back-to-top), which left the tray hidden at the top of the page.
+  let queued = false;
+  const update = () => {
+    queued = false;
+    if (sticky.classList.contains('isi-sticky-full')) return;
+    sticky.classList.toggle('isi-sticky-hidden', head.getBoundingClientRect().top < window.innerHeight);
+  };
+  const schedule = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(update);
+  };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  new IntersectionObserver(schedule).observe(head);
+  schedule();
 
   toggle.addEventListener('click', () => {
     const full = sticky.classList.toggle('isi-sticky-full');
