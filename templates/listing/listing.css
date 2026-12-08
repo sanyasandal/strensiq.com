@@ -791,3 +791,549 @@ body.listing main .hero-split.events .hero-text p {
     animation: none;
   }
 }
+
+/* ======================= resources sibling (fix round 2, 2026-12-08) =======================
+   Values measured on the live /getting-started-on-strensiq/resources at 360 / 1440 (consent
+   accepted) + the source rules (styles_main .resources-hero, .hpp-dtc-m-hpp-patient-support-form,
+   .hpp-dtc-p-resources .hpp-dtc-life-with, .hpp-dtc-pharmacy-support; css_tablet). */
+
+/* ---------- hero-split.resources (live .internal-hero.resources-hero) ---------- */
+
+/* image set: 1 = >= 993, 2 = 768-992 (tablet), 3 = < 768 (mobile), as the live <picture> */
+@media (width <= 992px) {
+  .hero-split.resources .hero-bg-count-3 .hero-bg-item-1 {
+    display: none;
+  }
+
+  .hero-split.resources .hero-bg-count-3 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width <= 767px) {
+  .hero-split.resources .hero-bg-count-3 .hero-bg-item-2 {
+    display: none;
+  }
+
+  .hero-split.resources .hero-bg-count-3 .hero-bg-item-3 {
+    display: block;
+  }
+
+  /* the live photo sits 40 px down, anchored top-right */
+  .hero-split.resources .hero-bg img {
+    top: 40px;
+    object-position: 100% 0;
+  }
+
+  /* the live content block is 140 px down; the pre-title and box then carry the live rendered
+     relative offsets (+58 / +53 at 360), and the row ends 100 px under the content */
+  .hero-split.resources .content {
+    margin-top: 140px;
+    padding: 0 22px;
+  }
+
+  .hero-split.resources .pre-title {
+    position: relative;
+    top: 58px;
+    left: -3px;
+  }
+
+  .hero-split.resources .hero-box {
+    top: 53px;
+    padding: 45px 58px 30px 30px;
+  }
+
+  .hero-split.resources .hero-box .header {
+    font-size: 42px;
+    line-height: 44px;
+    letter-spacing: 1.22px;
+  }
+
+  .hero-split.resources .hero-box .header::before {
+    top: 10px;
+  }
+
+  .hero-split.resources .hero-row::after {
+    content: "";
+    flex: 0 0 100%;
+    height: 100px;
+  }
+}
+
+@media (width >= 768px) {
+  .hero-split.resources .hero-box {
+    padding-right: 105px;
+  }
+}
+
+@media (width >= 992px) {
+  .hero-split.resources .content {
+    margin-bottom: 140px;
+    padding: 0 15px;
+  }
+
+  .hero-split.resources .hero-box {
+    max-width: 680px;
+    padding: 57px 105px 50px 88px;
+  }
+}
+
+@media (width >= 992px) and (width <= 1200px) {
+  .hero-split.resources .hero-box {
+    max-width: 580px;
+    padding-right: 55px;
+    padding-left: 70px;
+  }
+}
+
+/* ---------- page-subnav.resources: 40 px over the jump button, 50 px under (live) ---------- */
+.page-subnav.resources {
+  margin: 40px 0 50px;
+}
+
+@media (width >= 992px) {
+  .page-subnav.resources {
+    margin: 0;
+  }
+}
+
+/* the two card-grid sections end 54 px under their content below 768 (live) */
+@media (width <= 767px) {
+  body.listing main .card-grid-container {
+    padding-bottom: 54px;
+  }
+}
+
+/* ---------- resources: support-form section (live .hpp-dtc-m-hpp-patient-support-form) ----------
+   live col (padding 0 30 / 0 10 >= 992) + form (padding 0 40 / 0 85 0 25 >= 992) = one .sc-form */
+body.listing main .sign-up-form.resources {
+  padding: 56px 0 0;
+  background-color: transparent;
+}
+
+body.listing main .sign-up-form.resources .sc-form {
+  padding: 0 70px;
+}
+
+body.listing main .sign-up-form.resources .title {
+  margin-bottom: 32px;
+  padding: 0 25px;
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 0.6px;
+}
+
+body.listing main .sign-up-form.resources .subtitle {
+  margin: 18px 0 26px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 26px;
+}
+
+body.listing main .sign-up-form.resources .instructions {
+  width: auto;
+  margin: 0 0 30px;
+}
+
+body.listing main .sign-up-form.resources .instructions a:any-link {
+  color: var(--cyan);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+body.listing main .sign-up-form.resources .required-text {
+  margin: 25px 0 30px;
+}
+
+/* live .form-container is a flex column: no margin collapse between its rows */
+body.listing main .sign-up-form.resources .form-container {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px 0 25px;
+}
+
+body.listing main .sign-up-form.resources .form-row {
+  margin: 0 -5px 15px;
+}
+
+body.listing main .sign-up-form.resources .form-group,
+body.listing main .sign-up-form.resources .container-checkbox .form-group {
+  margin: 21px 0 13px;
+}
+
+body.listing main .sign-up-form.resources .container-checkbox {
+  margin: 26px 0 13px;
+}
+
+body.listing main .sign-up-form.resources .form-check {
+  padding: 0 0 17px;
+}
+
+body.listing main .sign-up-form.resources .form-check .form-check {
+  padding: 0;
+}
+
+body.listing main .sign-up-form.resources .form-check-pr {
+  padding-right: 30px;
+}
+
+body.listing main .sign-up-form.resources .form-check-label {
+  margin: 0 0 0 29px;
+  padding-right: 10px;
+  line-height: 21px;
+}
+
+body.listing main .sign-up-form.resources .form-check-label.form-check-age {
+  padding-right: 7px;
+}
+
+body.listing main .sign-up-form.resources .form-check-label::before {
+  left: -35px;
+}
+
+body.listing main .sign-up-form.resources .form-check-input:checked + .form-check-label::after {
+  left: -26px;
+}
+
+body.listing main .sign-up-form.resources .submit-row {
+  text-align: center;
+}
+
+body.listing main .sign-up-form.resources .submit-btn {
+  max-width: 220px;
+  height: 44px;
+  padding: 10px 21px;
+  background-color: var(--white);
+  font-weight: 600;
+}
+
+/* the OneSource™ + STRENSIQ logo after the form (live img.onesource-strensiq-logo in the col) */
+body.listing main .support-form > .default-content-wrapper {
+  padding: 0 30px 65px;
+}
+
+body.listing main .support-form > .default-content-wrapper p {
+  margin: 0;
+  line-height: 0;
+}
+
+body.listing main .support-form > .default-content-wrapper img {
+  display: block;
+  width: 100%;
+  max-width: 315px;
+  margin: 55px auto 0;
+}
+
+@media (width >= 768px) {
+  body.listing main .sign-up-form.resources .sc-form {
+    padding: 0 calc(87px + 5%);
+  }
+
+  body.listing main .sign-up-form.resources .title {
+    padding: 0;
+    font-size: 45px;
+    letter-spacing: 1.575px;
+  }
+
+  body.listing main .sign-up-form.resources .subtitle {
+    margin: 0 0 34px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  body.listing main .sign-up-form.resources .instructions {
+    margin-bottom: 20px;
+  }
+
+  body.listing main .sign-up-form.resources .required-text {
+    margin: 30px 0 38px;
+    line-height: 30px;
+  }
+
+  body.listing main .sign-up-form.resources .form-container {
+    padding: 0 45px;
+  }
+
+  body.listing main .sign-up-form.resources .form-row {
+    margin-bottom: 0;
+  }
+
+  body.listing main .sign-up-form.resources .form-row .form-group {
+    margin-bottom: 25px;
+  }
+
+  body.listing main .sign-up-form.resources .container-checkbox {
+    margin: 58px 0 30px;
+  }
+
+  body.listing main .sign-up-form.resources .form-check-pr {
+    padding-right: 0;
+  }
+
+  body.listing main .sign-up-form.resources .form-check-label {
+    width: 93%;
+    padding-right: 0;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  body.listing main .support-form > .default-content-wrapper img {
+    max-width: 500px;
+    margin-top: 84px;
+  }
+}
+
+@media (width >= 992px) {
+  body.listing main .sign-up-form.resources {
+    padding-top: 88px;
+  }
+
+  body.listing main .sign-up-form.resources .sc-form {
+    padding: 0 95px 0 35px;
+  }
+
+  body.listing main .sign-up-form.resources .subtitle {
+    margin: 0 50px 34px;
+  }
+
+  body.listing main .sign-up-form.resources .instructions {
+    margin-bottom: 24px;
+  }
+
+  body.listing main .sign-up-form.resources .required-text {
+    margin: 30px 0 48px;
+  }
+
+  body.listing main .sign-up-form.resources .form-container {
+    padding: 0 36px;
+  }
+
+  body.listing main .sign-up-form.resources .form-row {
+    justify-content: space-between;
+  }
+
+  body.listing main .sign-up-form.resources .form-row .form-group {
+    flex: 0 0 48%;
+    max-width: 48%;
+  }
+
+  body.listing main .sign-up-form.resources .container-checkbox {
+    margin: 20px 0 63px;
+  }
+
+  body.listing main .sign-up-form.resources .container-checkbox .form-group {
+    margin: 21px 0 0;
+  }
+
+  body.listing main .sign-up-form.resources .form-check {
+    padding-bottom: 20px;
+  }
+
+  body.listing main .sign-up-form.resources .container-checkbox .form-group:last-child .form-check {
+    padding-bottom: 0;
+  }
+
+  body.listing main .sign-up-form.resources .form-check-label {
+    width: 90%;
+    margin-left: 32px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  body.listing main .sign-up-form.resources .form-check-label.form-check-age {
+    padding-right: 37px;
+  }
+
+  body.listing main .support-form > .default-content-wrapper {
+    padding: 0 0 137px;
+  }
+
+  body.listing main .support-form > .default-content-wrapper img {
+    max-width: 520px;
+    margin-top: 97px;
+  }
+}
+
+/* ---------- resources: quote-band (live .hpp-dtc-p-resources .hpp-dtc-life-with), < 768 ---------- */
+@media (width <= 767px) {
+  body.listing main .quote-band .image-holder img {
+    padding: 0 0 21px;
+  }
+
+  body.listing main .quote-band .title {
+    font-size: 42px;
+    line-height: 42px;
+    letter-spacing: 1.47px;
+  }
+
+  body.listing main .quote-band .description {
+    margin: 0 10px 15px 0;
+    padding: 0 5px 0 55px;
+  }
+
+  body.listing main .quote-band .description::before {
+    top: 155px;
+    font-size: 160px;
+  }
+
+  body.listing main .quote-band .quote-by {
+    padding-left: 55px;
+  }
+}
+
+/* ---------- resources: pharmacy section (live .hpp-dtc-pharmacy-support) ----------
+   default content: h2, lead <p><strong>, copy <p>, welcome-letter <p> (link), logo <p>, contact <ul> */
+body.listing main .section.pharmacy {
+  padding: 60px 15px;
+}
+
+body.listing main .section.pharmacy .default-content-wrapper {
+  max-width: 1190px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+body.listing main .section.pharmacy h2 {
+  margin: 0 0 32px;
+  padding: 0 25px;
+  color: var(--dark-green);
+  font-family: var(--font-display);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+body.listing main .section.pharmacy p {
+  max-width: 90%;
+  margin: 0 auto;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+}
+
+body.listing main .section.pharmacy p:has(> strong) {
+  margin: 30px auto;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: normal;
+}
+
+body.listing main .section.pharmacy p > strong {
+  font-weight: 700;
+}
+
+body.listing main .section.pharmacy p:has(> a) {
+  max-width: 80%;
+  margin: 30px auto;
+}
+
+body.listing main .section.pharmacy p a:any-link {
+  color: var(--cyan);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+body.listing main .section.pharmacy p:has(> picture) {
+  max-width: none;
+  line-height: 0;
+}
+
+body.listing main .section.pharmacy p:has(> picture) img {
+  display: inline-block;
+  width: 240px;
+  vertical-align: top;
+}
+
+body.listing main .section.pharmacy ul {
+  margin: 50px 0 0;
+}
+
+body.listing main .section.pharmacy li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+body.listing main .section.pharmacy li:first-child {
+  margin-top: 0;
+}
+
+body.listing main .section.pharmacy li img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  margin-right: 20px;
+}
+
+body.listing main .section.pharmacy li a:any-link {
+  color: var(--dark-green);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0.1px;
+  text-decoration: none;
+}
+
+@media (width >= 768px) {
+  body.listing main .section.pharmacy {
+    padding: 120px 15px;
+  }
+
+  body.listing main .section.pharmacy h2 {
+    padding: 0;
+    font-size: 45px;
+    letter-spacing: 1.575px;
+  }
+
+  body.listing main .section.pharmacy p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.listing main .section.pharmacy p:has(> strong) {
+    max-width: none;
+    margin: 20px 0 50px;
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  body.listing main .section.pharmacy p:not(:has(> strong, > a, > picture)) {
+    max-width: 70%;
+  }
+
+  body.listing main .section.pharmacy p:has(> a) {
+    max-width: none;
+    margin: 40px 0 50px;
+  }
+
+  body.listing main .section.pharmacy p:has(> picture) img {
+    width: 185px;
+    margin-right: 50px;
+    padding: 17px 0;
+  }
+
+  body.listing main .section.pharmacy ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 60%;
+    margin: 50px auto 0;
+  }
+
+  body.listing main .section.pharmacy li {
+    margin: 0;
+  }
+
+  body.listing main .section.pharmacy li a:any-link {
+    line-height: 30px;
+  }
+}

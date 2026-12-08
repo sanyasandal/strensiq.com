@@ -432,6 +432,26 @@ body.form main .video-promo-band.tips .hero-bg-count-3 .hero-bg-item-3 {
   }
 }
 
+/* ---------- cta-band (peer-connects "NOT QUITE READY…", the default variant) < 768 ----------
+   live /peer-connects .hpp-dtc-looking-for-resources at 360: title 300 wide, CTA one line
+   (16 px, 1.6 px tracking, 5 / 10 padding), 15 px under the copy */
+@media (width <= 767px) {
+  body.form main .cta-band:not(.support) .title {
+    padding: 0 10px;
+  }
+
+  body.form main .cta-band:not(.support) .description {
+    margin: 30px 0 15px;
+  }
+
+  body.form main .cta-band:not(.support) .button-holder a.button:any-link {
+    max-width: none;
+    padding: 5px 10px;
+    font-size: 16px;
+    letter-spacing: 1.6px;
+  }
+}
+
 /* ---------- cta-band (support) — "LOOKING FOR HPP SUPPORT?" (no l-ten offset column) ---------- */
 body.form main .cta-band.support .cta-content {
   max-width: 1190px;
@@ -866,8 +886,14 @@ body.form main .hero-split.quote.paying-it-forward .hero-text p:has(strong) {
     padding: 0;
   }
 
+  /* live hero-1920 is top-anchored (object-position 50% 0) on /hpp-star */
+  body.form main .hero-split.quote.paying-it-forward .hero-bg img {
+    object-position: 50% 0;
+  }
+
+  /* live box: y 155, min-height 366 (the content sits at 90 + the live 48.5 px relative top) */
   body.form main .hero-split.quote.paying-it-forward .content {
-    margin: 155px auto 0;
+    margin: 139px auto 0;
   }
 
   body.form main .hero-split.quote.paying-it-forward .pre-title {
@@ -875,6 +901,7 @@ body.form main .hero-split.quote.paying-it-forward .hero-text p:has(strong) {
   }
 
   body.form main .hero-split.quote.paying-it-forward .hero-box {
+    min-height: 366px;
     max-width: 650px;
     padding: 48px 0 32px 33px;
     background-position: 73px 114px;
@@ -967,7 +994,10 @@ body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .require
   font-size: 16px;
 }
 
+/* live .form-container is a flex column: its rows and checkbox block never collapse margins */
 body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-container {
+  display: flex;
+  flex-direction: column;
   padding: 0 20px 0 25px;
 }
 
@@ -981,6 +1011,15 @@ body.form main .sign-up-form:is(.newsletter, .hpp-star) .form-group {
 
 body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .container-checkbox {
   margin: 26px 0 13px;
+}
+
+/* live .form-check: 17 px under each consent (one level — the age wrapper adds none) */
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check {
+  padding-bottom: 17px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check .form-check {
+  padding-bottom: 0;
 }
 
 body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
@@ -1026,8 +1065,9 @@ body.form main .sign-up-form.peer-connects .title {
   letter-spacing: 2px;
 }
 
+/* live gap under the lead is 52 px (its 30 + the legend's 22 do not collapse on the source) */
 body.form main .sign-up-form.peer-connects .required-text {
-  margin-top: 22px;
+  margin-top: 52px;
 }
 
 body.form main .sign-up-form.peer-connects .submit-btn {
@@ -1069,6 +1109,7 @@ body.form main .sign-up-form.hpp-star .required-text {
   }
 
   body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
+    width: 93%;
     padding-right: 0;
   }
 
@@ -1128,7 +1169,22 @@ body.form main .sign-up-form.hpp-star .required-text {
     margin: 20px 0 63px;
   }
 
+  /* live >= 992: 20 px under a consent, none under the last; groups 21 px apart */
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .container-checkbox .form-group {
+    margin: 21px 0 0;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check {
+    padding-bottom: 20px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check .form-check,
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .container-checkbox .form-group:last-child .form-check {
+    padding-bottom: 0;
+  }
+
   body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
+    width: 90%;
     margin: 0 0 0 32px;
     padding-right: 0;
     line-height: 18px;
@@ -1155,8 +1211,13 @@ body.form main .sign-up-form.hpp-star .required-text {
     margin-bottom: 15px;
   }
 
+  /* /peer-connects keeps 12 px under the last consent (live) */
+  body.form main .sign-up-form.peer-connects .container-checkbox .form-group:last-child {
+    margin-bottom: 12px;
+  }
+
   body.form main .sign-up-form.peer-connects .required-text {
-    margin-top: 22px;
+    margin-top: 52px;
   }
 
   body.form main .sign-up-form.hpp-star {
