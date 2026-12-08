@@ -529,3 +529,265 @@ body.listing main .journey-timeline-container .default-content-wrapper p > stron
 body.listing main .events-list-container {
   position: relative;
 }
+
+/* ---------- events: hero-split.events (live /events HeroModule `how-sq-helps hero` +
+   css/events-page.css .hero__green-box-container) — sibling delta (2026-12-08). The unmask
+   logo is authored inside the <h1> (live .hero__green-box-header: title + logo side by side);
+   the live next-event overlay spinner (feed-driven, dynamics #14 interim) is the box's
+   ::after. ---------- */
+body.listing main .hero-split.events {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0;
+  background: var(--white);
+}
+
+body.listing main .hero-split.events .hero-bg {
+  position: relative;
+  width: 100%;
+  height: calc(300px + (364 * (100vw - 320px) / 780));
+  max-height: 770px;
+  min-height: 0;
+}
+
+body.listing main .hero-split.events .hero-bg img {
+  height: 100%;
+  max-height: none;
+  object-position: top left;
+}
+
+body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-1 {
+  display: none;
+}
+
+body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-3 {
+  display: block;
+}
+
+body.listing main .hero-split.events .hero-row {
+  z-index: 1;
+  width: 100%;
+  max-width: 90%;
+  margin: -80px auto 0;
+}
+
+body.listing main .hero-split.events .content {
+  display: block;
+  flex: none;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.listing main .hero-split.events .pre-title {
+  display: block;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 2px;
+  text-align: end;
+}
+
+body.listing main .hero-split.events .hero-box {
+  min-height: 0;
+  max-width: none;
+  margin: 0;
+  padding: 20px 12px;
+}
+
+body.listing main .hero-split.events .hero-box::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border: 16px solid #f3f3f3;
+  border-top-color: #3498db;
+  border-radius: 50%;
+  animation: events-spin 2s linear infinite;
+}
+
+body.listing main .hero-split.events .hero-box .header {
+  margin-bottom: 20px;
+  color: #dfdf00;
+  font-size: 42px;
+  line-height: 40px;
+  letter-spacing: 0.8px;
+}
+
+body.listing main .hero-split.events .hero-box .header::before {
+  content: none;
+}
+
+/* the title column leaves the logo's width free (live flex space-between) */
+body.listing main .hero-split.events .header :is(h1, h2) {
+  position: relative;
+  padding-right: 92px;
+}
+
+body.listing main .hero-split.events .header img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 92px;
+  height: auto;
+}
+
+body.listing main .hero-split.events .hero-text p {
+  margin: 0 0 20px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 27.2px;
+  letter-spacing: normal;
+}
+
+@keyframes events-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (width >= 375px) {
+  body.listing main .hero-split.events .hero-box {
+    padding: 26px 20px;
+  }
+}
+
+@media (width >= 700px) {
+  body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-3 {
+    display: none;
+  }
+
+  body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-2 {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  body.listing main .hero-split.events .hero-row {
+    max-width: 676px;
+  }
+
+  body.listing main .hero-split.events .pre-title {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  body.listing main .hero-split.events .hero-box {
+    padding: 60px 32px 32px;
+  }
+
+  body.listing main .hero-split.events .hero-box .header {
+    font-size: 72px;
+    line-height: 72px;
+  }
+
+  body.listing main .hero-split.events .header :is(h1, h2) {
+    padding-right: 190px;
+  }
+
+  body.listing main .hero-split.events .header img {
+    width: 190px;
+  }
+}
+
+@media (width >= 1024px) {
+  body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-2 {
+    display: none;
+  }
+
+  body.listing main .hero-split.events .hero-bg-count-3 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.listing main .hero-split.events .hero-bg img {
+    position: static;
+  }
+}
+
+@media (width >= 1100px) {
+  body.listing main .hero-split.events {
+    display: block;
+  }
+
+  body.listing main .hero-split.events .hero-bg {
+    height: calc(664px + (106 * (100vw - 1100px) / 340));
+  }
+
+  /* the white curve over the photo's foot (live .internal-hero::before; ::after here so it paints over the photo) */
+  body.listing main .hero-split.events::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 63px;
+    border-top-left-radius: 120px;
+    background: var(--white);
+  }
+
+  body.listing main .hero-split.events .hero-row {
+    position: absolute;
+    right: 15px;
+    bottom: 74px;
+    width: calc(100vw - 65px);
+    max-width: none;
+    margin: 0;
+  }
+
+  body.listing main .hero-split.events .content {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  body.listing main .hero-split.events .pre-title {
+    position: static;
+    align-self: flex-end;
+    order: 0;
+    margin: 0;
+    font-size: 33.76px;
+    line-height: 34.69px;
+    letter-spacing: 0.94px;
+    text-align: left;
+  }
+
+  body.listing main .hero-split.events .hero-box {
+    order: 1;
+    max-width: 620px;
+    padding: 24px;
+  }
+}
+
+@media (width >= 1200px) {
+  body.listing main .hero-split.events .hero-box {
+    max-width: 676px;
+  }
+}
+
+@media (width >= 1366px) {
+  body.listing main .hero-split.events::after {
+    height: 95px;
+  }
+
+  body.listing main .hero-split.events .hero-row {
+    right: 124px;
+    bottom: 110px;
+    width: calc(100vw - 248px);
+  }
+
+  body.listing main .hero-split.events .hero-box {
+    padding-top: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.listing main .hero-split.events .hero-box::after {
+    animation: none;
+  }
+}

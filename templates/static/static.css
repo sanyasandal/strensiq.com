@@ -99,6 +99,47 @@ body.static main .section.isi-details li::before {
   font-size: 16px;
 }
 
+/* ---------- site-map (sibling, 2026-12-08) — one section, style `sitemap`: <h1> + link <ul>.
+   Live: section.content-banner (margin-top 80) > .container (1190 cap; padding 0 15 / 0 0 0 15
+   at 1440) > .col-md-6.content (padding-top 70) > h2.title (Druk 20/20, 2 px tracking, #343433),
+   then section.disease-content (centred, margin-bottom 20) > ul.sitemap-list > li > a.nav-link
+   (block, padding 5 10, azo 18/22 #343434). ---------- */
+body.static main .section.sitemap {
+  padding: 150px 0 20px;
+}
+
+body.static main .section.sitemap .default-content-wrapper {
+  max-width: 1190px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+body.static main .section.sitemap h1 {
+  max-width: calc(50% - 15px);
+  color: #343433;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 2px;
+}
+
+body.static main .section.sitemap ul {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 22px;
+  list-style: none;
+  text-align: center;
+}
+
+body.static main .section.sitemap li a {
+  display: block;
+  padding: 5px 10px;
+  color: #343434;
+}
+
 /* Experience Workspace edit mode: the foundation CTA repaint matches every p > strong > a; the
    Prescribing Information link sits inside a bold sentence and is not a CTA (foundation
    request filed) — keep it an inline link while editing */
@@ -150,5 +191,17 @@ body.static main .section.isi-indication .prosemirror-editor a:any-link {
 
   body.static main .section:is(.isi-lead, .isi-details, .isi-indication) p {
     font-size: 18px;
+  }
+}
+
+@media (width < 768px) {
+  body.static main .section.sitemap h1 {
+    max-width: none;
+  }
+}
+
+@media (width >= 1200px) {
+  body.static main .section.sitemap .default-content-wrapper {
+    padding: 0 0 0 15px;
   }
 }

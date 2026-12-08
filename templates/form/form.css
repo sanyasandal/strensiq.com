@@ -501,3 +501,673 @@ body.form main .cta-band.support .description p {
     line-height: 30px;
   }
 }
+
+/* ======================= siblings: sign-up / peer-connects / hpp-star (2026-12-08) =======================
+   Values measured on the live pages at 1440 / 768 / 360 (stardust/.work/rollout/form-siblings/live-*.json).
+   hero-split.quote + sign-up | here-for-you | paying-it-forward = live .hero-box.quote heroes
+   (.sign-up-hero / .here-for-you-hero / .hpp-star-section); page-subnav.jump-only = the live
+   PageSubnav that holds only the jump button (nav-only-desktop); sign-up-form.newsletter |
+   .peer-connects | .hpp-star = the one-column .hpp-dtc-m-hpp-patient-support-form frames. */
+
+/* ---------- hero-split.quote ---------- */
+body.form main .hero-split.quote .hero-box {
+  min-height: 0;
+  background-image: url("hero-quote.png");
+  background-repeat: no-repeat;
+  background-size: 38px 32px;
+}
+
+body.form main .hero-split.quote .hero-text p {
+  margin: 0;
+}
+
+body.form main .hero-split.quote .hero-text strong {
+  font-weight: 800;
+}
+
+body.form main .hero-split.quote .hero-bg-count-3 .hero-bg-item-1 {
+  display: none;
+}
+
+body.form main .hero-split.quote .hero-bg-count-3 .hero-bg-item-3 {
+  display: block;
+}
+
+/* sign-up < 768 */
+body.form main .hero-split.quote.sign-up .content {
+  margin: 185px 0 20px;
+}
+
+body.form main .hero-split.quote.sign-up .hero-box {
+  padding: 43px 35px 30px 30px;
+  background-position: 10% 48%;
+}
+
+body.form main .hero-split.quote.sign-up .hero-text p {
+  padding-left: 47px;
+}
+
+body.form main .hero-split.quote.sign-up .hero-text p:has(strong) {
+  margin-top: 22px;
+}
+
+/* here-for-you (peer-connects) < 768 */
+body.form main .hero-split.quote.here-for-you .hero-bg img {
+  top: 56px;
+}
+
+body.form main .hero-split.quote.here-for-you .content {
+  margin: 190px 0 20px;
+  padding: 0 10px;
+}
+
+body.form main .hero-split.quote.here-for-you .pre-title {
+  position: relative;
+  left: -25px;
+  margin-top: 16px;
+}
+
+body.form main .hero-split.quote.here-for-you .hero-box {
+  margin: 9px 25px 25px;
+  padding: 43px 38px 0 30px;
+  background-position: 30px 153px;
+}
+
+body.form main .hero-split.quote.here-for-you .hero-box .header {
+  margin-bottom: -5px;
+  font-size: 42px;
+}
+
+body.form main .hero-split.quote.here-for-you .hero-text p {
+  padding: 21px 21px 0 47px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+body.form main .hero-split.quote.here-for-you .hero-text p:has(strong) {
+  margin-top: 15px;
+  padding: 0 0 40px 47px;
+}
+
+/* paying-it-forward (hpp-star) < 768 */
+body.form main .hero-split.quote.paying-it-forward .content {
+  margin: 180px 0 20px;
+}
+
+body.form main .hero-split.quote.paying-it-forward .hero-box {
+  padding: 48px 0 15px 33px;
+  background-position: 33px 112px;
+}
+
+body.form main .hero-split.quote.paying-it-forward .hero-box .header {
+  margin-bottom: 20px;
+  font-size: 42px;
+  letter-spacing: 1.22px;
+}
+
+body.form main .hero-split.quote.paying-it-forward .hero-text {
+  padding: 0 17px 0 54px;
+}
+
+body.form main .hero-split.quote.paying-it-forward .hero-text p {
+  margin-bottom: 15px;
+  letter-spacing: 0.1px;
+}
+
+body.form main .hero-split.quote.paying-it-forward .hero-text p:has(strong) {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+/* the heading's line break shows below 576 only (live br.d-sm-none) */
+@media (width >= 576px) {
+  body.form main .hero-split.quote .header br {
+    display: none;
+  }
+}
+
+@media (width >= 768px) {
+  body.form main .hero-split.quote .hero-bg-count-3 .hero-bg-item-3 {
+    display: none;
+  }
+
+  body.form main .hero-split.quote :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-1 {
+    display: none;
+  }
+
+  body.form main .hero-split.quote :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-2 {
+    display: block;
+  }
+
+  body.form main .hero-split.quote .hero-bg img {
+    top: 45px;
+  }
+
+  /* the attribution's line break shows below 768 only (live br.d-md-none) */
+  body.form main .hero-split.quote .hero-text br {
+    display: none;
+  }
+
+  body.form main .hero-split.quote .pre-title {
+    line-height: 18px;
+  }
+
+  body.form main .hero-split.quote .hero-text p {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.form main .hero-split.quote.sign-up .content {
+    margin: 280px 0 20px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-box {
+    min-height: 373px;
+    padding: 44px 103px 30px 30px;
+    background-position: 97px 135px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-box .header {
+    margin-bottom: 45px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-text p {
+    margin-bottom: 15px;
+    padding-left: 118px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-bg img {
+    top: 46px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .content {
+    margin: 200px 0 0;
+  }
+
+  body.form main .hero-split.quote.here-for-you .pre-title {
+    left: 0;
+    margin-top: 60px;
+    padding: 0 50px;
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-box {
+    min-height: 0;
+    margin: 20px 50px;
+    padding: 44px 85px 20px 60px;
+    background-position: 110px 182px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-box .header {
+    margin-bottom: 45px;
+    font-size: 56px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-text p {
+    margin-bottom: 10px;
+    padding: 0 0 20px 118px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-text p:has(strong) {
+    margin-top: 0;
+    padding: 0 0 20px 118px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .content {
+    margin: 270px 0 20px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .pre-title {
+    margin-top: 40px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-box {
+    min-height: 0;
+    margin-top: 16px;
+    padding: 48px 53px 32px 60px;
+    background-position: 60px 129px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-box .header {
+    margin-bottom: 25px;
+    font-size: 56px;
+    letter-spacing: 1px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-text {
+    padding: 0 8px 0 114px;
+  }
+}
+
+@media (width >= 992px) {
+  body.form main .hero-split.quote .hero-bg-count-3 .hero-bg-item-1,
+  body.form main .hero-split.quote .hero-bg-count-2 .hero-bg-item-1 {
+    display: block;
+  }
+
+  body.form main .hero-split.quote :is(.hero-bg-count-2, .hero-bg-count-3) .hero-bg-item-2 {
+    display: none;
+  }
+
+  body.form main .hero-split.quote .hero-bg img {
+    top: 0;
+    object-position: left;
+  }
+
+  body.form main .hero-split.quote .hero-row {
+    position: relative;
+    align-items: flex-start;
+  }
+
+  /* box first, caption under it (column-reverse packed to the top) */
+  body.form main .hero-split.quote .content {
+    justify-content: flex-end;
+    padding: 0 15px;
+  }
+
+  body.form main .hero-split.quote .pre-title {
+    position: static;
+    margin-left: 0;
+    padding: 0;
+    font-size: 28px;
+  }
+
+  body.form main .hero-split.quote .pre-title br {
+    display: none;
+  }
+
+  body.form main .hero-split.quote .hero-box {
+    width: 100%;
+    min-height: 366px;
+    margin: 0;
+    background-size: 48px 42px;
+  }
+
+  body.form main .hero-split.quote .hero-box .header {
+    margin-bottom: 20px;
+    font-size: 65px;
+    line-height: 62px;
+  }
+
+  body.form main .hero-split.quote .hero-box .header::before {
+    top: 20px;
+    left: -205px;
+    width: 180px;
+  }
+
+  body.form main .hero-split.quote .hero-text p {
+    margin-bottom: 11px;
+    letter-spacing: 0.2px;
+  }
+
+  /* the white curve under the photo (.row.mx-0:after, >= 1024 on the live pages) */
+  body.form main .hero-split.quote .hero-row::after {
+    content: "";
+    position: absolute;
+    top: 595px;
+    left: 0;
+    z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100px;
+    border-top-left-radius: 100px;
+    background: var(--white);
+    box-shadow: 0 -50px 50px 0 rgb(0 0 0 / 49%);
+  }
+
+  body.form main .hero-split.quote.sign-up .content {
+    margin: 141px auto 0;
+  }
+
+  body.form main .hero-split.quote.sign-up .pre-title {
+    margin-top: 40px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-box {
+    max-width: 722px;
+    padding: 64px 80px 50px 153px;
+    background-position: 74px 124px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-box .header {
+    margin-bottom: 20px;
+  }
+
+  body.form main .hero-split.quote.sign-up .hero-text p {
+    margin-bottom: 11px;
+    padding: 0 30px 0 0;
+  }
+
+  body.form main .hero-split.quote.here-for-you .content {
+    margin: 150px auto 0;
+  }
+
+  body.form main .hero-split.quote.here-for-you .pre-title {
+    margin-top: 30px;
+    line-height: 24px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-box {
+    max-width: 614px;
+    margin: 0;
+    padding: 64px 85px 50px 113px;
+    background-position: 45px 124px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-box .header {
+    margin-bottom: 20px;
+    font-size: 65px;
+  }
+
+  body.form main .hero-split.quote.here-for-you .hero-text p,
+  body.form main .hero-split.quote.here-for-you .hero-text p:has(strong) {
+    margin: 0 0 11px;
+    padding: 0;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .content {
+    margin: 155px auto 0;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .pre-title {
+    margin-top: 36px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-box {
+    max-width: 650px;
+    padding: 48px 0 32px 33px;
+    background-position: 73px 114px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-box .header {
+    margin: 0 0 25px 113px;
+    font-size: 65px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-text {
+    padding: 0 50px 0 113px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-text p {
+    margin-bottom: 15px;
+  }
+
+  body.form main .hero-split.quote.paying-it-forward .hero-row::after {
+    top: 605px;
+  }
+}
+
+@media (width <= 1023px) {
+  body.form main .hero-split.quote .hero-row::after {
+    content: none;
+  }
+}
+
+/* ---------- page-subnav.jump-only — only the jump button, >= 1024 (live nav-only-desktop) ---------- */
+body.form main .page-subnav.jump-only {
+  display: none;
+}
+
+@media (width >= 1024px) {
+  body.form main .page-subnav.jump-only {
+    display: block;
+    min-height: 112px;
+  }
+
+  body.form main .page-subnav.jump-only .pagesubnav-stickpoint {
+    display: none;
+  }
+
+  body.form main .page-subnav.jump-only.sign-up {
+    border-top-left-radius: 40px;
+    background-color: var(--white);
+  }
+
+  body.form main .page-subnav.jump-only.sign-up .jumpbtn {
+    margin: -60px auto 0;
+  }
+
+  body.form main .page-subnav.jump-only.here-for-you {
+    border-top-left-radius: 50px;
+    background-color: var(--white);
+  }
+
+  body.form main .page-subnav.jump-only.here-for-you .jumpbtn {
+    margin: -80px auto 10px;
+  }
+
+  body.form main .page-subnav.jump-only.paying-it-forward .jumpbtn {
+    margin: -100px auto 10px;
+  }
+}
+
+/* ---------- sign-up-form one-column frames (live .hpp-dtc-m-hpp-patient-support-form) ---------- */
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) {
+  background-color: var(--white);
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .sc-form {
+  padding: 0 30px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .title {
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 1.47px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .subtitle {
+  margin: 30px 0;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .required-text {
+  margin: 0 0 30px;
+  font-size: 16px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-container {
+  padding: 0 20px 0 25px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-row {
+  margin: 0 -5px 15px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .hpp-star) .form-group {
+  margin: 21px 0 13px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .container-checkbox {
+  margin: 26px 0 13px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
+  margin: 0 0 0 29px;
+  padding-right: 10px;
+  line-height: 21px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .submit-btn {
+  display: block;
+  height: 46px;
+  padding: 10px 20px;
+  background-color: transparent;
+  font-size: 14px;
+  letter-spacing: 1.4px;
+}
+
+body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .submit-btn:hover {
+  background-color: var(--dark-green);
+  color: var(--white);
+}
+
+body.form main .sign-up-form:is(.peer-connects, .hpp-star) .submit-row {
+  text-align: center;
+}
+
+body.form main .sign-up-form:is(.peer-connects, .hpp-star) .submit-btn {
+  display: inline-block;
+  max-width: 220px;
+}
+
+body.form main .sign-up-form.newsletter {
+  padding: 20px 0 65px;
+}
+
+body.form main .sign-up-form.peer-connects {
+  padding: 0;
+}
+
+body.form main .sign-up-form.peer-connects .title {
+  font-size: 45px;
+  line-height: 45px;
+  letter-spacing: 2px;
+}
+
+body.form main .sign-up-form.peer-connects .required-text {
+  margin-top: 22px;
+}
+
+body.form main .sign-up-form.peer-connects .submit-btn {
+  margin-bottom: 130px;
+}
+
+body.form main .sign-up-form.hpp-star {
+  padding: 56px 0 65px;
+}
+
+body.form main .sign-up-form.hpp-star .subtitle {
+  margin: 30px 0 0;
+}
+
+body.form main .sign-up-form.hpp-star .required-text {
+  margin: 30px 0;
+}
+
+@media (width >= 768px) {
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .subtitle {
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .hpp-star) .form-container {
+    padding: 0 45px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .hpp-star) .form-row {
+    margin: 0 -5px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .hpp-star) .form-group {
+    margin: 21px 0 25px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .hpp-star) .container-checkbox {
+    margin: 58px 0 30px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
+    padding-right: 0;
+  }
+
+  body.form main .sign-up-form.peer-connects .sc-form {
+    padding: 0 60px;
+  }
+
+  body.form main .sign-up-form.peer-connects .title {
+    font-size: 45px;
+  }
+
+  body.form main .sign-up-form.peer-connects .form-label {
+    font-size: 16px;
+  }
+
+  body.form main .sign-up-form.peer-connects .form-check-label {
+    font-size: 14px;
+    line-height: 21px;
+  }
+}
+
+@media (width >= 992px) {
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .sc-form {
+    padding: 0 10px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .hpp-star) .title {
+    font-size: 45px;
+    letter-spacing: 1.575px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .subtitle {
+    margin: 30px 0;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .required-text {
+    margin: 0 0 30px;
+    font-size: 18px;
+    line-height: 30px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-container {
+    padding: 0 36px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-row {
+    justify-content: space-between;
+    margin: 0 -5px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-row .form-group {
+    flex: 0 0 48%;
+    max-width: 48%;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .container-checkbox {
+    margin: 20px 0 63px;
+  }
+
+  body.form main .sign-up-form:is(.newsletter, .peer-connects, .hpp-star) .form-check-label {
+    margin: 0 0 0 32px;
+    padding-right: 0;
+    line-height: 18px;
+  }
+
+  body.form main .sign-up-form.newsletter {
+    padding: 38px 0 100px;
+  }
+
+  body.form main .sign-up-form.newsletter .next-steps-container {
+    max-width: 1100px;
+  }
+
+  body.form main .sign-up-form.peer-connects .next-steps-container {
+    max-width: none;
+    padding: 0;
+  }
+
+  body.form main .sign-up-form.peer-connects .next-steps-row {
+    margin: 0;
+  }
+
+  body.form main .sign-up-form.peer-connects .form-row {
+    margin-bottom: 15px;
+  }
+
+  body.form main .sign-up-form.peer-connects .required-text {
+    margin-top: 22px;
+  }
+
+  body.form main .sign-up-form.hpp-star {
+    padding: 0 0 137px;
+  }
+
+  body.form main .sign-up-form.hpp-star .subtitle {
+    margin: 30px 0 0;
+  }
+
+  body.form main .sign-up-form.hpp-star .required-text {
+    margin: 48px 0 30px;
+  }
+}

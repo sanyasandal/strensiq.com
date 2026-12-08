@@ -176,7 +176,14 @@ export default function decorate(block) {
   const first = links.querySelector('.accordion-panel a');
   const jump = document.createElement('a');
   jump.className = 'jumpbtn';
-  jump.href = first ? first.getAttribute('href') : '#';
+  // a jump-only sub-nav (no links: sign-up / peer-connects / hpp-star) targets the first later
+  // section that carries a section-metadata `id` (live a.jumpbtn href="#speak"); none = '#'
+  const section = block.closest('.section');
+  const siblings = section ? [...section.parentElement.children] : [];
+  const later = siblings.slice(siblings.indexOf(section) + 1)
+    .find((s) => s.matches('.section[data-id]'));
+  if (first) jump.href = first.getAttribute('href');
+  else jump.href = later ? `#${later.dataset.id}` : '#';
   const icon = document.createElement('img');
   icon.src = `${window.hlx?.codeBasePath || ''}/blocks/page-subnav/jump-btn.svg`;
   icon.alt = 'Jump Btn'; // verbatim live alt (a.jumpbtn > img)
