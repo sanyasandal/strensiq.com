@@ -16,3 +16,8 @@ helix-importer-ui
 .env
 .env.*
 # <<< stardust
+# walk-the-talk (generated data, secrets, deps)
+wtt/.out/
+wtt/.cache/
+wtt/node_modules/
+wtt/.env

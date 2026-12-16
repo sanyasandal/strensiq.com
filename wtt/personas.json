@@ -1,0 +1,43 @@
+{
+  "$comment": "Instinct Test Drive personas for strensiq.com. mustSee: the in-page Important Safety Information (fair balance) should be on screen for at least a second during the visit.",
+  "data": [
+    {
+      "id": "caregiver-starter-kit",
+      "persona": "A parent whose 6-year-old was just prescribed STRENSIQ; not medical, a bit overwhelmed",
+      "task": "Request the free STRENSIQ patient starter kit",
+      "device": "desktop",
+      "start": "/",
+      "successPage": "/getting-started-on-strensiq/request-a-starter-kit",
+      "successText": "Take the next step",
+      "mustSee": ".isi-in-page-wrap"
+    },
+    {
+      "id": "adult-what-is-hpp",
+      "persona": "An adult who was just diagnosed with hypophosphatasia (HPP) and had never heard of it",
+      "task": "Understand what HPP is and what its symptoms are",
+      "device": "mobile",
+      "start": "/",
+      "successPage": "/what-is-hpp",
+      "mustSee": ".isi-in-page-wrap"
+    },
+    {
+      "id": "caregiver-injection-video",
+      "persona": "A caregiver about to give the first STRENSIQ injection at home",
+      "task": "Find a video that shows how to give the injection",
+      "device": "desktop",
+      "start": "/",
+      "successPage": "/getting-started-on-strensiq/strensiq-videos",
+      "successText": "INJECTION VIDEOS",
+      "mustSee": ".isi-in-page-wrap"
+    },
+    {
+      "id": "doctor-prescribing-info",
+      "persona": "A doctor who needs the full US prescribing information for STRENSIQ",
+      "task": "Open the full Prescribing Information document",
+      "device": "desktop",
+      "start": "/",
+      "successPage": "https://alexion.com/documents/strensiq_uspi.pdf",
+      "mustSee": ""
+    }
+  ]
+}

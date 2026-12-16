@@ -1,0 +1,25 @@
+{
+  "name": "walk-the-talk",
+  "private": true,
+  "type": "module",
+  "description": "Walk the Talk compiler, pilot decision service and Test Drive. Not served by EDS (listed in .hlxignore).",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "compile": "node --env-file-if-exists=.env compiler/compile.mjs",
+    "actions": "node --env-file-if-exists=.env compiler/actions.mjs",
+    "serve": "node --env-file-if-exists=.env service/hosts/node.mjs",
+    "test": "node --test \"service/**/*.test.mjs\" \"shared/**/*.test.mjs\" \"test-drive/**/*.test.mjs\"",
+    "test:browser": "node --test \"browser-tests/**/*.test.mjs\"",
+    "test-drive": "node --env-file-if-exists=.env test-drive/run.mjs",
+    "audit-log": "node --env-file-if-exists=.env compiler/audit-log.mjs"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "playwright": "^1.55.0"
+  }
+}

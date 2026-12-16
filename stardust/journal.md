@@ -39,7 +39,7 @@ Finding counts: A2 · CR5 · F6 · I18N1 · M2 · T4 · V1 · X1.
 - The I18N row is noise: locale strings in cookie-policy help links.
 
 ## triage — 20 curated rows, regulated forms blocked, 9 named assumptions (2026-12-07) [site-scope]
-`dynamics-plan.mjs --target-origin https://main--strensiq.com--sanyasandal.aem.page` found 0 host-bound rows, because the site has no first-party APIs. I curated the result into `stardust/dynamic-features.md` and `stardust/dynamic-features-plan.md`.
+`dynamics-plan.mjs --target-origin https://main--strensiq-com--sanyasandal.aem.page` found 0 host-bound rows, because the site has no first-party APIs. I curated the result into `stardust/dynamic-features.md` and `stardust/dynamic-features-plan.md`.
 - **Forms.** All six Sitecore forms are `regulated-pii`: they collect name, email, ZIP and phone, plus a Caregiver / living-with-HPP disclosure or a prescription starter-kit request. The UI is rebuilt and submission blocked (A1).
 - **Added rows.** ISI tray, exit-link interstitial, home carousel and quiz, URL-form redirects and empty stubs, none of which the detector covered.
 - **Hands-off assumptions A1–A9.** Interim tiers ship. Nothing is decided-out.

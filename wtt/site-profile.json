@@ -1,0 +1,65 @@
+{
+  "$comment": "Walk the Talk site profile for strensiq.com, written by the walk-the-talk skill from blocks/*/*.js and wtt/.out/coverage-local.md. Generic ARIA rules cover the rest.",
+  "scrollOffset": "auto",
+  "overlays": [
+    {
+      "selector": ".isi-sticky",
+      "note": "isi: sticky Important Safety Information tray at the bottom of every page; expanding it locks page scroll (html.u-lock-page)"
+    }
+  ],
+  "affordances": [
+    {
+      "selector": ".lets-connect .lc-cards [role=button]",
+      "kind": "option",
+      "label": "text",
+      "note": "lets-connect quiz cards: pressable() adds role=button; aria-pressed appears only after the first click"
+    },
+    {
+      "selector": ".sign-up-form .submit-btn",
+      "kind": "submit",
+      "label": "text",
+      "note": "sign-up-form: the submit is a div[role=button] whose label varies by page (CONNECT, Request a STRENSIQ Patient Starter Kit); always visitor-only"
+    }
+  ],
+  "visitorOnly": [
+    ".sign-up-form .submit-btn",
+    ".lets-connect .btn-submit",
+    ".lets-connect input[type=checkbox]",
+    ".sign-up-form input[type=checkbox]"
+  ],
+  "ignore": [
+    ".page-subnav .accordion-title",
+    ".exit-modal",
+    "[data-cookie]"
+  ],
+  "hover": [
+    {
+      "selector": "header li.has-sub-nav",
+      "note": "desktop nav: CSS :hover dropdowns (ul.subnav)"
+    }
+  ],
+  "close": [
+    {
+      "selector": ".starter-kit-modal .close",
+      "note": "starter-kit hotspot card"
+    },
+    {
+      "selector": ".wistia-popover-close",
+      "note": "faq / video-promo-band video popover"
+    },
+    {
+      "selector": ".skeleton-hotspots [aria-label=Close]",
+      "note": "skeleton-hotspots callout panel"
+    },
+    {
+      "selector": "header a.icon-close",
+      "note": "header: mobile menu close (an <a> with no href, glyph ×)"
+    }
+  ],
+  "notes": [
+    "page-subnav .accordion-title is a mobile-only accordion header (role=button, no aria-expanded); on desktop the jump links are always visible, so it is ignored.",
+    "sign-up-form and lets-connect validate on submit and never send (data-submission=blocked); the pilot never submits anyway.",
+    "Off-site links open the exit-modal interstitial (delayed.js); the pilot asks the visitor before leaving the site.",
+    "faq answers are always open (no toggles): passages cover them."
+  ]
+}

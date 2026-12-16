@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "skill": "walk-the-talk",
+  "updatedAt": "2026-12-11T12:24:47.516Z",
+  "choices": {
+    "modes": [
+      "A"
+    ],
+    "host": "node",
+    "model": "jam"
+  },
+  "files": {
+    "wtt/README.md": {
+      "sha256": "e831a523e653220833e6b39f8ec036aac0998980beb705a3bc90a2d9336ff635"
+    },
+    "wtt/browser-tests/actions.test.mjs": {
+      "sha256": "6d7c71f16070b31e8fee1cd4b6031d168b32eb90c116fd14375dc6d9f5b60013"
+    },
+    "wtt/compiler/actions.mjs": {
+      "sha256": "9ce110d52be4755ffded20941a44d2e5ccecdd91119b9b651fafb4ac55ff4fa2"
+    },
+    "wtt/compiler/browser-config.mjs": {
+      "sha256": "1f9ea54aadd275a4345b902e0575d529c10d3f2602fb771e2f4e50142ca9dabb"
+    },
+    "wtt/compiler/compile.mjs": {
+      "sha256": "7d3f0f9f3a0cafb5ada540fb95ee2f51517da0e63859e7126aeffd8e1c2b346a"
+    },
+    "wtt/compiler/intents.mjs": {
+      "sha256": "92461d1f1b7e329fdc4d769b5174a1005dde5b7afc96c608d6311a9e94f68b94"
+    },
+    "wtt/compiler/llm.mjs": {
+      "sha256": "4f5f2ce19d023dc9b790eb7898362f23ec7a5057ab3768ae5d8de638ffeff8c1"
+    },
+    "wtt/compiler/probe.mjs": {
+      "sha256": "b7e2c9b35b2313cd0f89af70820217dfc6c483b1cd71371345c67c710b90fef6"
+    },
+    "wtt/compiler/store.mjs": {
+      "sha256": "f3d4bb93e57dde996eeade84497d0613628be462c4e8f05e8949fdcfacc9c5cc"
+    },
+    "wtt/package.json": {
+      "sha256": "71584167c53daf7f7b177175d0f26eeac471588a15a1c58013779d25c020d001"
+    },
+    "wtt/service/clients/decision-client.mjs": {
+      "sha256": "afdf2691b7dde555d3020dc01efd7e8c379e9888cf04ac7f09609353e170a0f0"
+    },
+    "wtt/service/clients/jam.mjs": {
+      "sha256": "a8287162dae039b2d00266b35f273034a6e147cddcc0c8dc2406f69efa3ee379"
+    },
+    "wtt/service/clients/jam.test.mjs": {
+      "sha256": "25d9dcdd4ecfbed4f5c897127fc5e6cedae806fe41b317b82e6dd8dc7726533c"
+    },
+    "wtt/service/clients/jev.mjs": {
+      "sha256": "ea8fcbd7b54d5a68781a76a3b4b89c56aa5bff3874fb291fa4d261d722235bbc"
+    },
+    "wtt/service/clients/llm-baseline.mjs": {
+      "sha256": "bbe57974736e45fced95b85cc2e33f6be6f70d16e807c01abd4adc10f1efbedf"
+    },
+    "wtt/service/clients/mock.mjs": {
+      "sha256": "04f68096dfa341995e87fa2c0efbe88754e90e7b35f4e40c10599689c9bb281a"
+    },
+    "wtt/service/core.mjs": {
+      "sha256": "83a616395d40c458d311417facafdc9566744f6af65e28a96fddd8832c01c6e7"
+    },
+    "wtt/service/core.test.mjs": {
+      "sha256": "1e9040a8516b6a024078babc156fe682e59d18a11dadf6458f2194ccc54fa723"
+    },
+    "wtt/service/fill.mjs": {
+      "sha256": "e9fb374696a6f50ab081ab0d99755cbb5799602f28848da28e38b8d3aa21a3a8"
+    },
+    "wtt/service/fill.test.mjs": {
+      "sha256": "e9806f214a557872e0ba6eefb2bec80c04a9c9afc6c8be25caf962e9e7185bb0"
+    },
+    "wtt/service/fixture.mjs": {
+      "sha256": "f266be087eb1dfa451fe626beaa740831198cf7e829f7826d8dd81bfac282116"
+    },
+    "wtt/service/hosts/node.mjs": {
+      "sha256": "a2cf5a1dcb2a4171d3b55e7c7b85cb69b139c5f9402ff5e46dd01e890f009485"
+    },
+    "wtt/service/http.mjs": {
+      "sha256": "c9b23bd7fe077adc15ebe77f98e12212e23c40543dda9bd7fa03272a45caa57c"
+    },
+    "wtt/service/narrow.mjs": {
+      "sha256": "32b68131c11f41233822fe410b911e8dc992744ff8d41e3d7ec7942197ae13e7"
+    },
+    "wtt/service/pii.mjs": {
+      "sha256": "33dde13b9e5f397a08f057be7668258a72fa71e7fecc4cc01aa96d918e7a4fea"
+    },
+    "wtt/service/planner.mjs": {
+      "sha256": "cd0529bbf5eca55929abb162071c25d2eda745076e46cace079194485d0b5806"
+    },
+    "wtt/service/planner.test.mjs": {
+      "sha256": "7223296c5b7eb7065221f931235b1009e0e0e9a049164083df4c0cb61a8c5c7c"
+    },
+    "wtt/service/targets.mjs": {
+      "sha256": "336e6f2c82b215a1689923e02d0c39a6ffe243b75f162204ead0d1ee81c54f5a"
+    },
+    "wtt/service/validate-request.mjs": {
+      "sha256": "101b62e5a0c24aea92d379ed3aff056c166f1bdf4c414990ba1b8fcf1059328f"
+    },
+    "wtt/service/validate-request.test.mjs": {
+      "sha256": "aefd4de4b4b9dbdc4ca59238baa0573f58846bfce4d4cf8cf95213324424cf40"
+    },
+    "wtt/shared/browser.mjs": {
+      "sha256": "7f3544a41a91f88d8e7c4decf37c4e9eec66a06616c9c2ca49aab7c67e9d4c16"
+    },
+    "wtt/shared/config.mjs": {
+      "sha256": "801533b04b9b5cda73e8e9ef081ead69312d364276b5e9a2ac1c31fdbd809e34"
+    },
+    "wtt/shared/grammar.test.mjs": {
+      "sha256": "6748751e79d13be5e3e8b90d7ff330732f1785a83c014fdfa934507a58c09d37"
+    },
+    "wtt/shared/pack-schema.mjs": {
+      "sha256": "80c4750c769b8bfe38097837e34171120754944f89326642d0ec3f63cc77d9e2"
+    },
+    "wtt/shared/text.mjs": {
+      "sha256": "3ba7bc83746fa1b0e0bd206c84e0d9ab12848870a620f7a024798aa6d148127f"
+    },
+    "wtt/shared/validate.mjs": {
+      "sha256": "f373311b2c1f311eed27df72e75287086605e5693d1c317135f91df52af985da"
+    },
+    "wtt/shared/validate.test.mjs": {
+      "sha256": "499f23e33d57db63de7d2f715d57f60e6552ae653798bcbc1978d95faa1d6a22"
+    },
+    "wtt/test-drive/persona-agent.mjs": {
+      "sha256": "753b9509e9c24e65391641fdfe954bc8a3886a792656c6efd7c2121391a71005"
+    },
+    "wtt/test-drive/persona-agent.test.mjs": {
+      "sha256": "56035ee176f0d593e45673a8d831851986f3da52e41617c384e7cd7ee827dfca"
+    },
+    "wtt/test-drive/report.mjs": {
+      "sha256": "072dea864a681fe5631b684afc3749b4dc12a0a50911ab00e8d49ad2c19f1ab2"
+    },
+    "wtt/test-drive/run.mjs": {
+      "sha256": "2ef0c3b72022d794bbaa05944a628ebedd2d33c2edf0a8b5b0da25e7eb18aac4"
+    },
+    "wtt/.env.example": {
+      "sha256": "2a2e7c4877b2a42de9bd9d8e5b4a4f3e8070772e28c820135cee55db00fb0c30"
+    },
+    "scripts/wtt-affordances.js": {
+      "sha256": "09e1028e6b4c8914691bc59a1add202c7e5a86288c08ff3c1e54cd49d05e3db6"
+    },
+    "scripts/wtt-actions.js": {
+      "sha256": "6aac16ad89105ade6655695ac57ff0d03bde8dede197a057fb297d32a68dd8c4"
+    },
+    "scripts/wtt-grammar.js": {
+      "sha256": "174b53ce7eab0ba143d58cbcc39a6010b9c1c85cfb487c617008d1ea7591af02"
+    },
+    "scripts/wtt-pilot.js": {
+      "sha256": "a92ad315582ea94c8dea58994aa075c1cffe8987c3c4a7eda3b55e078fd7acf5"
+    },
+    "styles/wtt.css": {
+      "sha256": "1a2ea4b5e1df2b6100b1ec9ff26d4b4209819b705def4a5087c6e97a290814bf"
+    },
+    "tools/wtt/test-drive.html": {
+      "sha256": "0bb8271385a12004913f223ded764ba497938a8f6df80dfc9dc44852b3703bc0"
+    },
+    "tools/wtt/test-drive.js": {
+      "sha256": "b4a291c1f4c5480928544ace1b92ae0a83d5f00e182217497353f18b4f3dd5e3"
+    },
+    "tools/wtt/test-drive.css": {
+      "sha256": "e1cbb0a0e5967d9be4c275cfe57dc0367cd954034ac2f0f94bd115d45231019e"
+    }
+  }
+}
