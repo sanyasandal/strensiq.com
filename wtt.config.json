@@ -1,0 +1,38 @@
+{
+  "site": {
+    "org": "sanyasandal",
+    "site": "strensiq.com",
+    "ref": "main",
+    "previewOrigin": "https://main--strensiq-com--sanyasandal.aem.page",
+    "liveOrigin": null,
+    "localOrigin": "http://localhost:3000"
+  },
+  "scopes": { "pilot": ["/"] },
+  "compile": {
+    "exclude": ["/wtt/**", "/nav", "/nav-isi", "/footer", "/fragments/**", "/drafts/**"],
+    "device": "desktop",
+    "probe": true
+  },
+  "runModes": ["A"],
+  "pack": { "store": "file", "dir": "wtt/.out/packs", "env": "local" },
+  "service": {
+    "host": "node",
+    "port": 8787,
+    "path": "/wtt",
+    "publicUrls": {
+      "http://localhost:3000": "http://localhost:8787/wtt"
+    },
+    "allowedOrigins": ["http://localhost:3000"]
+  },
+  "decision": { "model": "jam", "timeoutMs": 10000 },
+  "thresholds": { "act": 0.55, "choose": 0.15, "fill": 0.6 },
+  "pilot": { "fillText": true, "onDevice": true, "position": "right" },
+  "testDrive": {
+    "personas": "wtt/personas.json",
+    "runs": 10,
+    "maxSteps": 12,
+    "concurrency": 3,
+    "panelRuns": true
+  },
+  "gaps": { "log": "wtt/.out/gaps.jsonl" }
+}

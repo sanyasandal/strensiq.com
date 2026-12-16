@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--strensiq.com--sanyasandal.aem.page/
-- Live: https://main--strensiq.com--sanyasandal.aem.live/
+- Preview: https://main--strensiq-com--sanyasandal.aem.page/
+- Live: https://main--strensiq-com--sanyasandal.aem.live/
 
 ## Documentation
 

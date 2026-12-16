@@ -1,0 +1,511 @@
+/* Walk the Talk Pilot: a small round mic button that opens a compact card. A thin line on top of
+   the card shows progress: moving while it thinks, filling step by step while it acts.
+   Brand it by overriding the custom properties in the site's own styles. */
+.wtt-pilot {
+  --wtt-accent: #1a5fb4;
+  --wtt-accent-2: #6d4aff;
+  --wtt-accent-ink: #fff;
+  --wtt-surface: rgb(255 255 255 / 86%);
+  --wtt-field: rgb(0 0 0 / 5%);
+  --wtt-line: rgb(0 0 0 / 8%);
+  --wtt-ink: #1d1d1f;
+  --wtt-muted: #6b6b76;
+  --wtt-live: #e5484d;
+  --wtt-on: #30c76b;
+  --wtt-bottom: 24px;
+  --wtt-side: 24px;
+  --wtt-progress: 0%;
+  --wtt-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  position: fixed;
+  right: calc(var(--wtt-side) + var(--wtt-vv-right, 0px));
+  bottom: var(--wtt-bottom);
+  z-index: 2147483000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font: 15px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--wtt-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wtt-pilot[data-theme='dark'] {
+  --wtt-surface: rgb(28 28 32 / 88%);
+  --wtt-field: rgb(255 255 255 / 8%);
+  --wtt-line: rgb(255 255 255 / 10%);
+  --wtt-ink: #f2f2f5;
+  --wtt-muted: #a5a5b0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .wtt-pilot[data-theme='auto'] {
+    --wtt-surface: rgb(28 28 32 / 88%);
+    --wtt-field: rgb(255 255 255 / 8%);
+    --wtt-line: rgb(255 255 255 / 10%);
+    --wtt-ink: #f2f2f5;
+    --wtt-muted: #a5a5b0;
+  }
+}
+
+.wtt-pilot[data-position='left'] {
+  right: auto;
+  left: calc(var(--wtt-side) + var(--wtt-vv-left, 0px));
+  align-items: flex-start;
+}
+
+.wtt-pilot button {
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wtt-pilot svg {
+  width: 20px;
+  height: 20px;
+  fill: currentcolor;
+}
+
+.wtt-pilot-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- the launcher: one round mic button ---------------------------------------------------- */
+.wtt-pilot-launcher {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--wtt-accent);
+  background: linear-gradient(135deg, var(--wtt-accent), var(--wtt-accent-2));
+  color: var(--wtt-accent-ink);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 22%), 0 1px 3px rgb(0 0 0 / 18%);
+  transition: transform 0.2s var(--wtt-ease), box-shadow 0.2s;
+}
+
+.wtt-pilot-launcher svg {
+  width: 24px;
+  height: 24px;
+}
+
+.wtt-pilot-launcher:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 26px rgb(0 0 0 / 26%), 0 2px 4px rgb(0 0 0 / 18%);
+}
+
+.wtt-pilot.is-open .wtt-pilot-launcher {
+  display: none;
+}
+
+/* Hands-free: a green ring that breathes, so the visitor always sees the mic is on. */
+.wtt-pilot.is-hands-free .wtt-pilot-launcher::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border: 2px solid var(--wtt-on);
+  border-radius: 50%;
+  animation: wtt-breathe 2.4s ease-in-out infinite;
+}
+
+/* Waiting for the mic (the browser refused a restart; it is retried): the ring stops breathing. */
+.wtt-pilot.is-hands-free-paused .wtt-pilot-launcher::after {
+  border-style: dashed;
+  animation: none;
+  opacity: 0.6;
+}
+
+/* ---- the card ------------------------------------------------------------------------------- */
+.wtt-pilot-panel {
+  position: relative;
+  width: min(360px, calc(100vw - 2 * var(--wtt-side)));
+  padding: 10px;
+  overflow: hidden;
+  border: 1px solid var(--wtt-line);
+  border-radius: 22px;
+  background: var(--wtt-surface);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 18%), 0 2px 8px rgb(0 0 0 / 8%);
+  backdrop-filter: blur(18px) saturate(1.6);
+  transform-origin: bottom right;
+  animation: wtt-in 0.22s var(--wtt-ease);
+}
+
+.wtt-pilot[data-position='left'] .wtt-pilot-panel {
+  transform-origin: bottom left;
+}
+
+.wtt-pilot-panel[hidden] {
+  display: none;
+}
+
+/* Progress: a hairline along the top edge. */
+.wtt-pilot-progress {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  overflow: hidden;
+  background: transparent;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.wtt-pilot-progress span {
+  display: block;
+  width: var(--wtt-progress);
+  height: 100%;
+  border-radius: 0 3px 3px 0;
+  background: linear-gradient(90deg, var(--wtt-accent), var(--wtt-accent-2));
+  transition: width 0.35s var(--wtt-ease);
+}
+
+.wtt-pilot.is-busy .wtt-pilot-progress,
+.wtt-pilot.has-progress .wtt-pilot-progress {
+  opacity: 1;
+  background: var(--wtt-field);
+}
+
+.wtt-pilot.is-busy .wtt-pilot-progress span {
+  width: 35%;
+  border-radius: 3px;
+  animation: wtt-indeterminate 1.1s var(--wtt-ease) infinite;
+}
+
+.wtt-pilot-form {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 3px 3px 14px;
+  border-radius: 16px;
+  background: var(--wtt-field);
+}
+
+.wtt-pilot-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+}
+
+.wtt-pilot-input::placeholder {
+  color: var(--wtt-muted);
+}
+
+.wtt-pilot-form:focus-within {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--wtt-accent) 45%, transparent);
+}
+
+.wtt-pilot-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--wtt-muted);
+  transition: background-color 0.15s, color 0.15s, transform 0.15s;
+}
+
+.wtt-pilot-icon:hover {
+  background: var(--wtt-line);
+  color: var(--wtt-ink);
+}
+
+.wtt-pilot-icon[hidden] {
+  display: none;
+}
+
+.wtt-pilot-send {
+  background: linear-gradient(135deg, var(--wtt-accent), var(--wtt-accent-2));
+  color: var(--wtt-accent-ink);
+}
+
+.wtt-pilot-send:hover {
+  background: linear-gradient(135deg, var(--wtt-accent), var(--wtt-accent-2));
+  color: var(--wtt-accent-ink);
+  transform: scale(1.06);
+}
+
+.wtt-pilot-close svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* While it acts: Stop takes Go's place. */
+.wtt-pilot.is-running .wtt-pilot-send,
+.wtt-pilot.is-busy .wtt-pilot-send {
+  display: none;
+}
+
+.wtt-pilot-stop {
+  background: var(--wtt-ink);
+  color: var(--wtt-surface);
+}
+
+.wtt-pilot-stop:hover {
+  background: var(--wtt-live);
+  color: #fff;
+}
+
+.wtt-pilot-stop svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Listening: the mic turns red with a soft pulse. */
+.wtt-pilot-mic[aria-pressed='true'] {
+  background: var(--wtt-live);
+  color: #fff;
+  animation: wtt-pulse 1.4s ease-out infinite;
+}
+
+.wtt-pilot-status {
+  min-height: 0;
+  margin: 0;
+  padding: 0 6px;
+  font-size: 14px;
+  color: var(--wtt-muted);
+}
+
+.wtt-pilot-status:not(:empty) {
+  margin-top: 8px;
+}
+
+/* A voice level while listening. */
+.wtt-pilot.is-listening .wtt-pilot-status::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  margin-right: 8px;
+  background:
+    linear-gradient(var(--wtt-live), var(--wtt-live)) 0 50% / 2px 100% no-repeat,
+    linear-gradient(var(--wtt-live), var(--wtt-live)) 6px 50% / 2px 100% no-repeat,
+    linear-gradient(var(--wtt-live), var(--wtt-live)) 12px 50% / 2px 100% no-repeat;
+  animation: wtt-level 0.9s ease-in-out infinite alternate;
+}
+
+.wtt-pilot-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+.wtt-pilot-options[hidden] {
+  display: none;
+}
+
+.wtt-pilot-options p {
+  flex-basis: 100%;
+  margin: 0 2px;
+  font-size: 14px;
+  color: var(--wtt-ink);
+}
+
+.wtt-pilot-option {
+  min-height: 34px;
+  padding: 5px 14px;
+  border: 1px solid var(--wtt-line);
+  border-radius: 999px;
+  background: var(--wtt-field);
+  color: var(--wtt-ink);
+  font-size: 14px;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.wtt-pilot-option:hover {
+  border-color: var(--wtt-accent);
+}
+
+.wtt-pilot-option.is-primary {
+  border-color: transparent;
+  background: var(--wtt-accent);
+  color: var(--wtt-accent-ink);
+}
+
+.wtt-pilot-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+.wtt-pilot-handsfree {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 3px 10px;
+  border: 1px solid var(--wtt-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--wtt-muted);
+  font-size: 13px;
+}
+
+.wtt-pilot-handsfree::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentcolor;
+  opacity: 0.4;
+}
+
+.wtt-pilot-handsfree[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--wtt-on) 50%, transparent);
+  color: var(--wtt-ink);
+}
+
+.wtt-pilot-handsfree[aria-pressed='true']::before {
+  background: var(--wtt-on);
+  opacity: 1;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--wtt-on) 25%, transparent);
+}
+
+.wtt-pilot-handsfree[hidden] {
+  display: none;
+}
+
+.wtt-pilot-note {
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--wtt-muted);
+}
+
+.wtt-pilot :focus-visible {
+  outline: 2px solid var(--wtt-accent);
+  outline-offset: 2px;
+}
+
+.wtt-pilot-input:focus-visible {
+  outline: 0;
+}
+
+/* ---- the pilot's pointer and marks ---------------------------------------------------------- */
+.wtt-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2147482999;
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--wtt-accent, #1a5fb4) 55%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--wtt-accent, #1a5fb4) 25%, transparent), 0 4px 12px rgb(0 0 0 / 25%);
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 0.45s var(--wtt-ease, ease), opacity 0.2s;
+}
+
+.wtt-cursor.is-on {
+  opacity: 1;
+}
+
+::highlight(wtt) {
+  background-color: rgb(255 214 0 / 45%);
+}
+
+.wtt-outline {
+  outline: 3px solid #f5c211 !important;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ---- motion --------------------------------------------------------------------------------- */
+@keyframes wtt-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+}
+
+@keyframes wtt-indeterminate {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(290%); }
+}
+
+@keyframes wtt-pulse {
+  0% { box-shadow: 0 0 0 0 rgb(229 72 77 / 45%); }
+  100% { box-shadow: 0 0 0 10px rgb(229 72 77 / 0%); }
+}
+
+@keyframes wtt-breathe {
+  50% { opacity: 0.35; transform: scale(1.08); }
+}
+
+@keyframes wtt-level {
+  from { background-size: 2px 40%, 2px 100%, 2px 60%; }
+  to { background-size: 2px 100%, 2px 45%, 2px 90%; }
+}
+
+/* ---- phones --------------------------------------------------------------------------------- */
+@media (width < 600px) {
+  .wtt-pilot {
+    --wtt-side: 12px;
+  }
+
+  .wtt-pilot.is-open {
+    right: calc(var(--wtt-side) + var(--wtt-vv-right, 0px));
+    left: calc(var(--wtt-side) + var(--wtt-vv-left, 0px));
+    align-items: stretch;
+  }
+
+  .wtt-pilot-panel {
+    width: auto;
+  }
+
+  .wtt-pilot-note {
+    display: none;
+  }
+}
+
+/* ---- inside an open modal dialog: just the input row, so the dialog stays visible ----------- */
+.wtt-pilot.is-in-dialog .wtt-pilot-panel {
+  padding: 6px;
+  border-radius: 20px;
+}
+
+.wtt-pilot.is-in-dialog .wtt-pilot-foot {
+  display: none;
+}
+
+.wtt-pilot.is-in-dialog .wtt-pilot-status:not(:empty) {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wtt-pilot *,
+  .wtt-pilot *::before,
+  .wtt-pilot *::after,
+  .wtt-pilot-launcher::after,
+  .wtt-cursor {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .wtt-pilot.is-busy .wtt-pilot-progress span {
+    width: 100%;
+    opacity: 0.5;
+  }
+}

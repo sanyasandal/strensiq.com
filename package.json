@@ -8,7 +8,13 @@
     "lint:css": "stylelint \"blocks/**/*.css\" \"styles/*.css\" \"templates/**/*.css\" --allow-empty-input",
     "lint": "npm run lint:js && npm run lint:css && npm run lint:breakpoints",
     "lint:fix": "npm run lint:js -- --fix && npm run lint:css -- --fix",
-    "lint:breakpoints": "node stardust/scripts/replica/breakpoint-lint.mjs"
+    "lint:breakpoints": "node stardust/scripts/replica/breakpoint-lint.mjs",
+    "wtt:install": "npm install --prefix wtt && npx --prefix wtt playwright install chromium",
+    "wtt:compile": "npm run --prefix wtt compile --",
+    "wtt:actions": "npm run --prefix wtt actions --",
+    "wtt:serve": "npm run --prefix wtt serve",
+    "wtt:test": "npm run --prefix wtt test",
+    "wtt:test-drive": "npm run --prefix wtt test-drive --"
   },
   "repository": {
     "type": "git",

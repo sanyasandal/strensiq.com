@@ -238,6 +238,9 @@ async function loadLazy(doc) {
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
+
+  // Walk the Talk pilot: "say what you want, the site does it" (after LCP)
+  import('./wtt-pilot.js');
 }
 
 /**
